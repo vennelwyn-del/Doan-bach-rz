@@ -1,0 +1,1011 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Doãn Bách (尹柏) · Hồ sơ Nhân vật</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      /* Chế độ Sáng (Mặc định): Nắng thu ngô đồng - dễ đọc khi đăng bài */
+      --bg-page: #f2efe9;
+      --bg-glow-1: rgba(122, 146, 134, 0.14);
+      --bg-glow-2: rgba(186, 152, 108, 0.13);
+      --card-bg: rgba(253, 252, 249, 0.96);
+      --card-border: rgba(87, 111, 100, 0.22);
+      --card-shadow: 0 12px 32px rgba(34, 42, 38, 0.06);
+      --text-main: #222725;
+      --text-muted: #5d6863;
+      --accent: #4e6b5e;         /* Xám tro pha lục nhạt */
+      --accent-soft: rgba(78, 107, 94, 0.08);
+      --accent-warm: #9e7b4f;    /* Nắng thu */
+      --warn-bg: rgba(168, 76, 86, 0.07);
+      --warn-border: rgba(168, 76, 86, 0.28);
+      --warn-text: #9d3f4a;
+      --divider: rgba(87, 111, 100, 0.18);
+      --topbar-bg: rgba(250, 248, 243, 0.85);
+    }
+
+    body.dark-mode {
+      /* Chế độ Tối: Đêm tĩnh lặng */
+      --bg-page: #111414;
+      --bg-glow-1: rgba(143, 169, 158, 0.10);
+      --bg-glow-2: rgba(202, 168, 121, 0.08);
+      --card-bg: rgba(22, 26, 26, 0.96);
+      --card-border: rgba(143, 169, 158, 0.20);
+      --card-shadow: 0 14px 36px rgba(0, 0, 0, 0.45);
+      --text-main: #eae7e0;
+      --text-muted: #9aa5a0;
+      --accent: #91afa2;
+      --accent-soft: rgba(145, 175, 162, 0.10);
+      --accent-warm: #cfa976;
+      --warn-bg: rgba(255, 112, 136, 0.08);
+      --warn-border: rgba(255, 112, 136, 0.28);
+      --warn-text: #ff94a6;
+      --divider: rgba(145, 175, 162, 0.16);
+      --topbar-bg: rgba(17, 20, 20, 0.85);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: "Be Vietnam Pro", sans-serif;
+      background-color: var(--bg-page);
+      background-image:
+        radial-gradient(circle at 12% 10%, var(--bg-glow-1), transparent 45%),
+        radial-gradient(circle at 88% 85%, var(--bg-glow-2), transparent 45%);
+      background-attachment: fixed;
+      color: var(--text-main);
+      line-height: 1.6;
+      transition: background-color 0.3s ease, color 0.3s ease;
+      padding-bottom: 56px;
+    }
+
+    /* ===== TOP BAR ===== */
+    .top-bar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 10px 20px;
+      background: var(--topbar-bg);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--divider);
+      font-size: 0.82rem;
+    }
+
+    .top-link {
+      color: var(--text-muted);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .top-link:hover {
+      color: var(--accent);
+    }
+
+    .top-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .ui-btn {
+      font-family: inherit;
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--text-main);
+      background: var(--accent-soft);
+      border: 1px solid var(--card-border);
+      padding: 5px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.2s ease;
+    }
+
+    .ui-btn:hover {
+      border-color: var(--accent);
+      background: var(--accent);
+      color: #fff;
+    }
+
+    body.dark-mode .ui-btn:hover {
+      color: #111414;
+    }
+
+    /* ===== CONTAINER ===== */
+    .container {
+      max-width: 820px;
+      margin: 28px auto 0;
+      padding: 0 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+    }
+
+    /* ===== POST-READY CARD ===== */
+    .post-card {
+      position: relative;
+      overflow: hidden;
+      background: var(--card-bg);
+      border: 1px solid var(--card-border);
+      border-radius: 12px;
+      box-shadow: var(--card-shadow);
+      padding: 26px 28px;
+    }
+
+    /* Nền ảnh mờ kiểu Báo Ứng Đời Nhau */
+    .card-avatar-backdrop {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      filter: blur(26px) saturate(0.8);
+      opacity: 0.08;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    body.dark-mode .card-avatar-backdrop {
+      opacity: 0.13;
+    }
+
+    .card-inner {
+      position: relative;
+      z-index: 1;
+    }
+
+    .card-eyebrow {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      padding-bottom: 12px;
+      margin-bottom: 18px;
+      border-bottom: 1px dashed var(--divider);
+    }
+
+    .card-eyebrow span:last-child {
+      color: var(--accent-warm);
+    }
+
+    /* ===== CARD 1: PROFILE POSTER ===== */
+    .profile-grid {
+      display: grid;
+      grid-template-columns: 238px 1fr;
+      gap: 26px;
+      align-items: start;
+    }
+
+    .left-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .char-name {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 2rem;
+      font-weight: 700;
+      line-height: 1.05;
+      letter-spacing: 0.02em;
+      color: var(--text-main);
+    }
+
+    .char-hanzi {
+      font-size: 0.95rem;
+      font-weight: 500;
+      color: var(--accent);
+      margin-left: 4px;
+    }
+
+    .char-sub {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .ornament-divider {
+      font-size: 0.75rem;
+      color: var(--accent-warm);
+      margin: 8px 0 12px;
+      letter-spacing: 0.05em;
+    }
+
+    .portrait-box {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 3 / 4;
+      border-radius: 8px;
+      overflow: hidden;
+      border: 1px solid var(--card-border);
+      background: var(--accent-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .portrait-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .portrait-fallback {
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      text-align: center;
+      color: var(--text-muted);
+      gap: 8px;
+    }
+
+    .portrait-fallback .mono-badge {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.68rem;
+      padding: 3px 8px;
+      border: 1px solid var(--card-border);
+      border-radius: 4px;
+      color: var(--accent);
+    }
+
+    .portrait-fallback .hanzi-art {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 2.4rem;
+      color: var(--accent);
+      opacity: 0.75;
+      line-height: 1;
+    }
+
+    .portrait-fallback small {
+      font-size: 0.7rem;
+      opacity: 0.85;
+    }
+
+    .source-badge {
+      position: absolute;
+      bottom: 8px;
+      right: 8px;
+      font-size: 0.68rem;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(17, 20, 20, 0.72);
+      color: #f3f1ec;
+      text-decoration: none;
+      backdrop-filter: blur(4px);
+    }
+
+    .char-quote {
+      font-family: "Cormorant Garamond", serif;
+      font-style: italic;
+      font-size: 1rem;
+      line-height: 1.4;
+      color: var(--text-muted);
+      margin-top: 12px;
+      padding: 0 4px;
+    }
+
+    /* Right col Card 1 */
+    .right-col {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .section-label {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      margin-bottom: 6px;
+      text-transform: uppercase;
+    }
+
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+    }
+
+    .meta-item {
+      background: var(--accent-soft);
+      border: 1px solid var(--divider);
+      border-radius: 7px;
+      padding: 8px 11px;
+    }
+
+    .meta-k {
+      display: block;
+      font-size: 0.68rem;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    .meta-v {
+      font-size: 0.82rem;
+      font-weight: 500;
+      color: var(--text-main);
+    }
+
+    .scent-box {
+      font-size: 0.82rem;
+      padding: 9px 12px;
+      border-left: 2px solid var(--accent-warm);
+      background: var(--accent-soft);
+      border-radius: 0 6px 6px 0;
+      color: var(--text-main);
+    }
+
+    .tags-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tag-pill {
+      font-size: 0.72rem;
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid var(--card-border);
+      background: transparent;
+      color: var(--text-muted);
+    }
+
+    .warning-box {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      border-radius: 8px;
+      padding: 9px 12px;
+      font-size: 0.78rem;
+      color: var(--warn-text);
+    }
+
+    .warning-box strong {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.72rem;
+      display: block;
+      margin-bottom: 2px;
+    }
+
+    .card-actions-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-top: 2px;
+    }
+
+    .play-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      text-decoration: none;
+      font-size: 0.78rem;
+      font-weight: 500;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: var(--accent);
+      color: #fff;
+      transition: opacity 0.2s;
+    }
+
+    body.dark-mode .play-btn {
+      color: #111414;
+    }
+
+    .play-btn:hover {
+      opacity: 0.88;
+    }
+
+    /* ===== CARD 2: 3 PILLARS + TURN 1 ===== */
+    .card-heading {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 1.55rem;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 14px;
+    }
+
+    .pillars-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .pillar-box {
+      border: 1px solid var(--divider);
+      background: var(--accent-soft);
+      border-radius: 8px;
+      padding: 13px 14px;
+    }
+
+    .pillar-num {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.72rem;
+      color: var(--accent-warm);
+      font-weight: 500;
+    }
+
+    .pillar-title {
+      font-size: 0.88rem;
+      font-weight: 600;
+      margin: 4px 0 6px;
+      color: var(--text-main);
+    }
+
+    .pillar-text {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    .opening-strip {
+      margin-top: 14px;
+      padding: 11px 14px;
+      border-radius: 8px;
+      border: 1px dashed var(--card-border);
+      font-size: 0.8rem;
+      color: var(--text-main);
+      display: flex;
+      gap: 10px;
+      align-items: baseline;
+    }
+
+    .opening-time {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.72rem;
+      color: var(--accent);
+      white-space: nowrap;
+      font-weight: 500;
+    }
+
+    /* ===== CARD 3: SETTING & CAST ===== */
+    .cast-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+
+    .cast-item {
+      border: 1px solid var(--divider);
+      border-radius: 8px;
+      padding: 12px 14px;
+    }
+
+    .cast-name {
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text-main);
+      margin-bottom: 4px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .cast-role {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.66rem;
+      color: var(--accent);
+      font-weight: 400;
+    }
+
+    .cast-desc {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* ===== CARD 4: GAMEPLAY & PROFILE SHEET ===== */
+    .feature-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .feature-chip {
+      font-size: 0.76rem;
+      padding: 5px 11px;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      border: 1px solid var(--divider);
+      color: var(--text-main);
+    }
+
+    .feature-chip code {
+      font-family: "JetBrains Mono", monospace;
+      color: var(--accent-warm);
+      font-size: 0.74rem;
+    }
+
+    .template-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+    }
+
+    .template-box {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.73rem;
+      line-height: 1.55;
+      white-space: pre-wrap;
+      padding: 14px;
+      border-radius: 8px;
+      border: 1px solid var(--card-border);
+      background: var(--accent-soft);
+      color: var(--text-main);
+    }
+
+    /* ===== FOOTER ===== */
+    .page-footer {
+      text-align: center;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      margin-top: 26px;
+    }
+
+    /* ===== SNAP MODE (CHẾ ĐỘ CHỤP ẢNH ĐĂNG BÀI) ===== */
+    body.snap-mode {
+      padding-top: 24px;
+      padding-bottom: 48px;
+    }
+
+    body.snap-mode .top-bar,
+    body.snap-mode .card-actions-row,
+    body.snap-mode .btn-copy-sheet,
+    body.snap-mode .page-footer,
+    body.snap-mode .hint-upload {
+      display: none !important;
+    }
+
+    body.snap-mode .container {
+      margin-top: 0;
+      gap: 38px;
+    }
+
+    .snap-exit-btn {
+      display: none;
+      position: fixed;
+      bottom: 16px;
+      right: 16px;
+      z-index: 100;
+      opacity: 0.45;
+      transition: opacity 0.2s;
+    }
+
+    .snap-exit-btn:hover {
+      opacity: 1;
+    }
+
+    body.snap-mode .snap-exit-btn {
+      display: inline-flex;
+    }
+
+    .toast-msg {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background: var(--text-main);
+      color: var(--bg-page);
+      font-size: 0.78rem;
+      padding: 8px 16px;
+      border-radius: 999px;
+      opacity: 0;
+      pointer-events: none;
+      transition: all 0.25s ease;
+      z-index: 200;
+    }
+
+    .toast-msg.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 720px) {
+      .post-card {
+        padding: 20px 18px;
+      }
+      .profile-grid {
+        grid-template-columns: 1fr;
+      }
+      .left-col {
+        max-width: 260px;
+        margin: 0 auto;
+      }
+      .pillars-grid,
+      .cast-grid,
+      .meta-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- THANH CÔNG CỤ GỌN NHẸ -->
+  <header class="top-bar">
+    <a id="archiveLink" href="https://vennelwyn-del.github.io/Baoungdoinhau/" target="_blank" rel="noopener noreferrer" class="top-link">
+      ← Báo Ứng Đời Nhau
+    </a>
+    <div class="top-actions">
+      <label for="imgPicker" class="ui-btn" title="Thử ghép ảnh từ máy trước khi up web">
+        🖼 Thử ảnh
+      </label>
+      <input id="imgPicker" type="file" accept="image/*" hidden />
+
+      <button type="button" class="ui-btn" id="btnTheme">
+        ☾ Đêm muộn
+      </button>
+
+      <button type="button" class="ui-btn" id="btnSnap">
+        ✂ Chế độ chụp ảnh
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- =====================================================
+         CARD 1: HỒ SƠ CHÍNH (CẮT RIÊNG THẺ NÀY LÀM ẢNH BÌA)
+         ===================================================== -->
+    <section class="post-card" id="card1">
+      <div class="card-avatar-backdrop" id="cardBackdrop"></div>
+      <div class="card-inner">
+        <div class="card-eyebrow">
+          <span>DOSSIER // LỚP 11-A1 · CAO NHỊ</span>
+          <span>MÙA THU THƯỢNG HẢI 🍂</span>
+        </div>
+
+        <div class="profile-grid">
+          <!-- CỘT TRÁI -->
+          <div class="left-col">
+            <h1 class="char-name">Doãn Bách<span class="char-hanzi">尹柏</span></h1>
+            <div class="char-sub">𐚁. Lớp trưởng 11-A1 · Hàng xóm</div>
+            <div class="ornament-divider">- ˋˏ ༻ 🍂 ༺ ˎˊ -</div>
+
+            <div class="portrait-box" id="portraitBox">
+              <img id="charImg" src="./assets/doanbach.png" alt="Doãn Bách" />
+              <div class="portrait-fallback" id="portraitFallback">
+                <div class="hanzi-art">尹柏</div>
+                <div class="mono-badge">11-A1 // DOÃN BÁCH</div>
+                <small class="hint-upload">Đặt ảnh tại <b>./assets/doanbach.png</b><br>hoặc bấm <b>🖼 Thử ảnh</b> ở trên</small>
+              </div>
+              <a id="sourceLink" href="#" target="_blank" rel="noopener noreferrer" class="source-badge" style="display:none;">
+                Nguồn ảnh ♐︎
+              </a>
+            </div>
+
+            <p class="char-quote">“Cậu đừng lo cho tớ, làm thử câu hình học này trước đi…”</p>
+          </div>
+
+          <!-- CỘT PHẢI -->
+          <div class="right-col">
+            <div>
+              <div class="section-label">⋮ ⌗ ┆ HỒ SƠ CƠ BẢN</div>
+              <div class="meta-grid">
+                <div class="meta-item">
+                  <span class="meta-k">Tuổi &amp; Vị trí</span>
+                  <span class="meta-v">17 tuổi · Lớp trưởng 11-A1</span>
+                </div>
+                <div class="meta-item">
+                  <span class="meta-k">Ngoại hình</span>
+                  <span class="meta-v">1m82 · Tóc đen · Mắt xám lục</span>
+                </div>
+                <div class="meta-item">
+                  <span class="meta-k">Học lực &amp; Nghề phụ</span>
+                  <span class="meta-v">Top 1 khối · Barista tại SÈVE</span>
+                </div>
+                <div class="meta-item">
+                  <span class="meta-k">Dấu ấn nhỏ</span>
+                  <span class="meta-v">Nốt ruồi mờ dưới đuôi mắt trái</span>
+                </div>
+              </div>
+            </div>
+
+            <div>
+              <div class="section-label">🌿 MÙI HƯƠNG &amp; ẤN TƯỢNG</div>
+              <div class="scent-box">
+                Hương chanh xanh pha lá bạc hà, mùi xà phòng trà trắng trên áo sơ mi phẳng phiu — và thoang thoảng mùi thuốc sát trùng cực nhạt.
+              </div>
+            </div>
+
+            <div>
+              <div class="section-label">🏷 HASHTAGS</div>
+              <div class="tags-wrap">
+                <span class="tag-pill">#HọcĐườngThượngHải</span>
+                <span class="tag-pill">#Slowburn</span>
+                <span class="tag-pill">#NgượcTâmTrầmLắng</span>
+                <span class="tag-pill">#LớpTrưởngHàngXóm</span>
+                <span class="tag-pill">#SliceOfLife</span>
+                <span class="tag-pill">#TâmLýHọc</span>
+                <span class="tag-pill">#ThaoTúngTâmLý</span>
+              </div>
+            </div>
+
+            <div class="warning-box">
+              <strong>゛WARNING / LƯU Ý NHẸ ˎˊ˗</strong>
+              Nhịp truyện chậm (60% đời thường học đường · 40% tâm lý trầm lắng). Có yếu tố áp lực gia đình và thao túng tâm lý ngầm.
+            </div>
+
+            <div class="card-actions-row">
+              <a id="playLink" href="#" target="_blank" rel="noopener noreferrer" class="play-btn" style="display:none;">
+                Book hàng / Chơi ngay ➻❥
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CARD 2: PHÁC HỌA & MỞ MÀN (CẮT LÀM SLIDE 2)
+         ===================================================== -->
+    <section class="post-card" id="card2">
+      <div class="card-inner">
+        <div class="card-eyebrow">
+          <span>II · CHÂN DUNG &amp; MỞ MÀN</span>
+          <span>“DỊU DÀNG TĨNH LẶNG DƯỚI TÁN NGÔ ĐỒNG”</span>
+        </div>
+
+        <h2 class="card-heading">Bề mặt ôn hòa &amp; Khoảng lặng một giây</h2>
+
+        <div class="pillars-grid">
+          <div class="pillar-box">
+            <div class="pillar-num">01 · BỀ NỔI</div>
+            <div class="pillar-title">Lớp trưởng hoàn hảo</div>
+            <p class="pillar-text">Giọng trầm nhẹ ổn định, luôn kiên nhẫn giảng đề cho cả lớp. Ngoài giờ học là nhân viên pha chế nói tiếng Anh trôi chảy tại quán cà phê SÈVE.</p>
+          </div>
+
+          <div class="pillar-box">
+            <div class="pillar-num">02 · KHOẢNG LẶNG</div>
+            <div class="pillar-title">Tự trọng &amp; Kín tiếng</div>
+            <p class="pillar-text">Luôn ngồi thẳng lưng tránh chạm mạnh thành ghế, khựng nhẹ trước lòng tốt vô điều kiện và luôn khéo léo đánh lạc hướng nếu ai hỏi về chuyện riêng.</p>
+          </div>
+
+          <div class="pillar-box">
+            <div class="pillar-num">03 · KÝ ỨC</div>
+            <div class="pillar-title">Hai lần lướt qua</div>
+            <p class="pillar-text">Một lần sau tấm rèm phòng y tế, một buổi chiều lặng lẽ trong lễ tang hai tháng trước. Biết rõ cửa nhà nhau nhưng chưa từng kết bạn WeChat.</p>
+          </div>
+        </div>
+
+        <div class="opening-strip">
+          <span class="opening-time">TURN 1 · 16:20 THỨ SÁU</span>
+          <span>Đợt đổi chỗ sau kỳ Nguyệt khảo đưa bạn về chiếc bàn cuối cạnh cửa sổ — nơi Bách đã đứng sẵn, tự nhiên đỡ lấy nửa chồng sách trên tay bạn.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CARD 3: KHÔNG GIAN & NHÂN VẬT PHỤ (CẮT LÀM SLIDE 3)
+         ===================================================== -->
+    <section class="post-card" id="card3">
+      <div class="card-inner">
+        <div class="card-eyebrow">
+          <span>III · BỐI CẢNH &amp; VỆ TINH</span>
+          <span>THƯỢNG HẢI · TÂN CAO KHẢO 3+3</span>
+        </div>
+
+        <h2 class="card-heading">Nhịp sống quanh góc bàn cuối</h2>
+
+        <div class="cast-grid">
+          <div class="cast-item">
+            <div class="cast-name">Lương Hân &amp; Cao Viễn <span class="cast-role">Bàn trên</span></div>
+            <p class="cast-desc">Đôi bạn thanh mai trúc mã ở trọ cùng nhau gần trường. Hướng ngoại, biết điều, tinh ý và luôn chơi đẹp với bạn bè.</p>
+          </div>
+
+          <div class="cast-item">
+            <div class="cast-name">Trường Trọng điểm &amp; SÈVE <span class="cast-role">Không gian</span></div>
+            <p class="cast-desc">Áp lực điểm Nguyệt khảo, Đẳng cấp khảo, tiết tự học chiều muộn — đối lập với góc quầy bar yên tĩnh của quán cà phê SÈVE.</p>
+          </div>
+
+          <div class="cast-item">
+            <div class="cast-name">Hai gia đình tầng 12 <span class="cast-role">Hàng xóm</span></div>
+            <p class="cast-desc">Ba mẹ bạn ấm áp, hay bảo bạn mang đồ ăn sang. Bố Bách (Doãn Chinh) trước mặt người ngoài luôn lịch thiệp, điềm đạm.</p>
+          </div>
+
+          <div class="cast-item">
+            <div class="cast-name">Góc nhìn của {{user}} <span class="cast-role">Tùy biến</span></div>
+            <p class="cast-desc">Hỗ trợ nhân vật <b>Nữ</b> hoặc <b>Nam (Top / Bot / Switch)</b> — Bách tự động thích ứng vị trí tương ứng mà vẫn giữ nguyên tính cách gốc.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CARD 4: LỆNH & MẪU HỒ SƠ KHỞI TẠO
+         ===================================================== -->
+    <section class="post-card" id="card4">
+      <div class="card-inner">
+        <div class="card-eyebrow">
+          <span>IV · HƯỚNG DẪN &amp; MẪU HỒ SƠ</span>
+          <span>SYSTEM // XƯNG HÔ: TỚ - CẬU</span>
+        </div>
+
+        <div class="feature-row">
+          <span class="feature-chip"><code>!tomtat</code> Xem tóm tắt cốt truyện</span>
+          <span class="feature-chip"><code>!wechat</code> Mở WeChat &amp; Moments</span>
+          <span class="feature-chip">Slowburn · Bách chủ động tỏ tình khi đủ chín muồi</span>
+        </div>
+
+        <div class="template-header">
+          <div class="section-label" style="margin-bottom:0;">📋 MẪU HỒ SƠ {{USER}} (GỬI Ở LƯỢT ĐẦU)</div>
+          <button type="button" class="ui-btn btn-copy-sheet" id="btnCopy">📋 Copy mẫu</button>
+        </div>
+
+        <div class="template-box" id="templateBox">║ HỒ SƠ HỌC SINH &amp; GIA ĐÌNH — KHU CHUNG CƯ THƯỢNG HẢI ║
+- Họ và tên: [Tên của bạn]
+- Tuổi: 17 tuổi (Lớp 11-A1 / Cao nhị)
+- Giới tính &amp; Vị trí (Chọn 1):
+  + [Nữ]: Nữ
+  + [Nam]: Nam — Vị trí: [Top / Bot / Switch]
+- Ngoại hình &amp; Khí chất: [Mô tả ngắn]
+- Tính cách: [Mô tả ngắn]
+- Tổ hợp 3 môn (Đẳng cấp khảo): Học sinh bình thường | [3 môn tự chọn]
+- Ba Mẹ của bạn (Hàng xóm lâu năm): [Tên, nghề nghiệp, thái độ với nhà họ Doãn]</div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="page-footer">
+    Doãn Bách · Lớp 11-A1 Trường THPT Trọng điểm Thượng Hải
+  </footer>
+
+  <!-- Nút thoát chế độ chụp ảnh -->
+  <button type="button" class="ui-btn snap-exit-btn" id="btnExitSnap">
+    ✕ Thoát chụp ảnh (ESC)
+  </button>
+
+  <div class="toast-msg" id="toastMsg"></div>
+
+  <script>
+    /* ==========================================================
+       CẤU HÌNH NHANH — CHỈ CẦN SỬA 4 DÒNG NÀY
+       ========================================================== */
+    const CHAR_CONFIG = {
+      avatar: "./assets/doanbach.png", // Link ảnh nhân vật
+      avatarSourceUrl: "#",            // Dán link nguồn ảnh (để "#" nếu không dùng)
+      playUrl: "#",                    // Dán link chơi bot (để "#" nếu chưa gắn)
+      archiveUrl: "https://vennelwyn-del.github.io/Baoungdoinhau/"
+    };
+
+    const charImg = document.getElementById("charImg");
+    const portraitFallback = document.getElementById("portraitFallback");
+    const cardBackdrop = document.getElementById("cardBackdrop");
+    const sourceLink = document.getElementById("sourceLink");
+    const playLink = document.getElementById("playLink");
+    const archiveLink = document.getElementById("archiveLink");
+
+    function applyImage(src) {
+      charImg.style.display = "block";
+      portraitFallback.style.display = "none";
+      charImg.src = src;
+      cardBackdrop.style.backgroundImage = `url('${src}')`;
+    }
+
+    charImg.onerror = () => {
+      charImg.style.display = "none";
+      portraitFallback.style.display = "flex";
+      cardBackdrop.style.backgroundImage = "none";
+    };
+
+    applyImage(CHAR_CONFIG.avatar);
+
+    if (CHAR_CONFIG.avatarSourceUrl && CHAR_CONFIG.avatarSourceUrl !== "#") {
+      sourceLink.href = CHAR_CONFIG.avatarSourceUrl;
+      sourceLink.style.display = "inline-block";
+    }
+    if (CHAR_CONFIG.playUrl && CHAR_CONFIG.playUrl !== "#") {
+      playLink.href = CHAR_CONFIG.playUrl;
+      playLink.style.display = "inline-flex";
+    }
+    if (CHAR_CONFIG.archiveUrl) {
+      archiveLink.href = CHAR_CONFIG.archiveUrl;
+    }
+
+    /* ===== THỬ ẢNH TỪ MÁY ===== */
+    document.getElementById("imgPicker").addEventListener("change", (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const url = URL.createObjectURL(file);
+      applyImage(url);
+      showToast("Đã ghép ảnh tạm thời để xem & chụp!");
+    });
+
+    /* ===== SÁNG / TỐI ===== */
+    const btnTheme = document.getElementById("btnTheme");
+    function updateThemeBtn() {
+      btnTheme.textContent = document.body.classList.contains("dark-mode")
+        ? "☀ Nắng thu"
+        : "☾ Đêm muộn";
+    }
+    if (localStorage.getItem("doanbach_theme") === "dark") {
+      document.body.classList.add("dark-mode");
+    }
+    updateThemeBtn();
+
+    btnTheme.addEventListener("click", () => {
+      document.body.classList.toggle("dark-mode");
+      localStorage.setItem(
+        "doanbach_theme",
+        document.body.classList.contains("dark-mode") ? "dark" : "light"
+      );
+      updateThemeBtn();
+    });
+
+    /* ===== CHẾ ĐỘ CHỤP ẢNH ===== */
+    function toggleSnapMode(forceOff = false) {
+      if (forceOff) document.body.classList.remove("snap-mode");
+      else document.body.classList.toggle("snap-mode");
+
+      if (document.body.classList.contains("snap-mode")) {
+        showToast("Đã bật chế độ chụp ảnh · Nhấn ESC để thoát");
+      }
+    }
+    document.getElementById("btnSnap").addEventListener("click", () => toggleSnapMode(false));
+    document.getElementById("btnExitSnap").addEventListener("click", () => toggleSnapMode(true));
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && document.body.classList.contains("snap-mode")) {
+        toggleSnapMode(true);
+      }
+    });
+
+    /* ===== COPY HỒ SƠ ===== */
+    document.getElementById("btnCopy").addEventListener("click", () => {
+      const text = document.getElementById("templateBox").innerText;
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(() => showToast("Đã copy mẫu hồ sơ!"));
+      } else {
+        const ta = document.createElement("textarea");
+        ta.value = text;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast("Đã copy mẫu hồ sơ!");
+      }
+    });
+
+    /* ===== TOAST ===== */
+    let toastTimer;
+    function showToast(msg) {
+      const el = document.getElementById("toastMsg");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2400);
+    }
+  </script>
+</body>
+</html>
