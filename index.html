@@ -11,60 +11,60 @@
     :root {
       /* BẢNG MÀU CHÍNH */
       --veranda: #6BB1AD;
-      --veranda-deep: #397D79;
+      --veranda-deep: #357773;
       --sky-cloud: #A7BCBD;
       --lychee: #EDECDB;
       --melon: #E5A9A9;
       --cupid: #E6748E;
-      --cupid-deep: #C44B68;
+      --cupid-deep: #C24663;
 
-      /* CHẾ ĐỘ SÁNG */
+      /* CHẾ ĐỘ SÁNG: LỚP KÍNH MỜ MẶC ĐỊNH LÀM NỔI CHỮ */
       --bg-base: #EDECDB;
       --page-overlay: linear-gradient(
         135deg,
         rgba(107, 177, 173, 0.34) 0%,
         rgba(167, 188, 189, 0.28) 32%,
-        rgba(237, 236, 219, 0.62) 56%,
+        rgba(237, 236, 219, 0.58) 56%,
         rgba(229, 169, 169, 0.38) 80%,
         rgba(230, 116, 142, 0.34) 100%
       );
 
-      --scrim-card: rgba(237, 236, 219, 0.80);
-      --surface-inner: rgba(255, 255, 252, 0.76);
-      --border-soft: rgba(107, 177, 173, 0.38);
+      --scrim-block: rgba(237, 236, 219, 0.72);
+      --glass-card: rgba(255, 255, 252, 0.66);
+      --glass-topbar: rgba(237, 236, 219, 0.78);
+      --border-soft: rgba(107, 177, 173, 0.40);
       --border-pink: rgba(230, 116, 142, 0.38);
       --grid-line: rgba(107, 177, 173, 0.11);
 
-      --text-main: #203133;
-      --text-muted: #4E6466;
+      --text-main: #1E2E30;
+      --text-muted: #495F61;
       --shadow-card: 0 18px 42px rgba(45, 76, 75, 0.13);
       --grad-accent: linear-gradient(135deg, #6BB1AD 0%, #E5A9A9 55%, #E6748E 100%);
-      --grad-title: linear-gradient(135deg, #397D79 0%, #6BB1AD 45%, #E6748E 100%);
-      --topbar-bg: rgba(237, 236, 219, 0.84);
+      --grad-title: linear-gradient(135deg, #357773 0%, #6BB1AD 45%, #E6748E 100%);
     }
 
     body.dark-mode {
       --bg-base: #101C1E;
       --page-overlay: linear-gradient(
         135deg,
-        rgba(16, 33, 35, 0.85) 0%,
-        rgba(24, 41, 44, 0.80) 50%,
-        rgba(48, 26, 34, 0.82) 100%
+        rgba(16, 33, 35, 0.84) 0%,
+        rgba(24, 41, 44, 0.78) 50%,
+        rgba(48, 26, 34, 0.80) 100%
       );
 
-      --scrim-card: rgba(16, 28, 30, 0.82);
-      --surface-inner: rgba(24, 41, 44, 0.78);
-      --border-soft: rgba(107, 177, 173, 0.30);
+      --scrim-block: rgba(16, 28, 30, 0.74);
+      --glass-card: rgba(22, 39, 42, 0.68);
+      --glass-topbar: rgba(16, 28, 30, 0.80);
+      --border-soft: rgba(107, 177, 173, 0.32);
       --border-pink: rgba(229, 169, 169, 0.30);
       --grid-line: rgba(167, 188, 189, 0.06);
 
       --text-main: #EDECDB;
       --text-muted: #A7BCBD;
-      --veranda-deep: #7FC8C4;
-      --cupid-deep: #F08DA3;
+      --veranda-deep: #85D0CC;
+      --cupid-deep: #F493A9;
       --shadow-card: 0 20px 48px rgba(0, 0, 0, 0.48);
       --grad-title: linear-gradient(135deg, #6BB1AD 0%, #EDECDB 50%, #E6748E 100%);
-      --topbar-bg: rgba(16, 28, 30, 0.86);
     }
 
     * {
@@ -91,7 +91,7 @@
       transition: color 0.3s ease, background-color 0.3s ease;
     }
 
-    /* ===== NỀN TOÀN TRANG (FIX IOS & ANDROID) ===== */
+    /* ===== LỚP ẢNH NỀN TOÀN TRANG (CHUẨN IOS & ANDROID) ===== */
     .page-bg-fixed {
       position: fixed;
       inset: 0;
@@ -166,9 +166,9 @@
       justify-content: space-between;
       gap: 10px;
       flex-wrap: wrap;
-      background: var(--topbar-bg);
-      -webkit-backdrop-filter: blur(16px);
-      backdrop-filter: blur(16px);
+      background: var(--glass-topbar);
+      -webkit-backdrop-filter: blur(18px);
+      backdrop-filter: blur(18px);
       border-bottom: 1px solid var(--border-soft);
     }
 
@@ -179,7 +179,7 @@
       gap: 6px;
       font-size: 0.8rem;
       font-weight: 700;
-      padding: 8px 14px;
+      padding: 8px 15px;
       border-radius: 999px;
       background: linear-gradient(135deg, var(--veranda), var(--sky-cloud));
       color: #fff;
@@ -193,19 +193,89 @@
     .top-controls {
       display: flex;
       align-items: center;
-      gap: 7px;
+      gap: 8px;
       flex-wrap: wrap;
+    }
+
+    /* ===== RADIO ĐĨA XOAY ===== */
+    .radio-btn {
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 600;
+      min-height: 38px;
+      padding: 4px 13px 4px 6px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: var(--glass-card);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      color: var(--text-main);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+      transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+    }
+
+    .radio-btn:hover {
+      border-color: var(--cupid);
+    }
+
+    .vinyl-disc {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      flex-shrink: 0;
+      position: relative;
+      background:
+        radial-gradient(circle at center, #EDECDB 0 18%, #E6748E 19% 38%, transparent 39%),
+        repeating-radial-gradient(circle at center, #1d282a 0 2px, #354a4d 2px 4px);
+      box-shadow: 0 2px 7px rgba(0, 0, 0, 0.24);
+      animation: spinDisc 3.8s linear infinite;
+      animation-play-state: paused;
+    }
+
+    .vinyl-disc::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border-radius: 50%;
+      background: linear-gradient(125deg, rgba(255, 255, 255, 0.35) 0%, transparent 48%, rgba(255, 255, 255, 0.16) 100%);
+    }
+
+    .radio-btn.is-playing {
+      border-color: var(--cupid);
+      background: linear-gradient(135deg, rgba(107, 177, 173, 0.22), rgba(230, 116, 142, 0.24));
+      box-shadow: 0 4px 16px rgba(230, 116, 142, 0.24);
+    }
+
+    .radio-btn.is-playing .vinyl-disc {
+      animation-play-state: running;
+    }
+
+    @keyframes spinDisc {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .radio-status {
+      font-size: 0.72rem;
+      color: var(--cupid-deep);
+      font-weight: 700;
     }
 
     .ui-btn {
       font-family: inherit;
       font-size: 0.76rem;
       font-weight: 600;
-      min-height: 36px;
-      padding: 6px 12px;
+      min-height: 38px;
+      padding: 6px 13px;
       border-radius: 999px;
       border: 1px solid var(--border-soft);
-      background: var(--surface-inner);
+      background: var(--glass-card);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
       color: var(--text-main);
       cursor: pointer;
       display: inline-flex;
@@ -219,90 +289,6 @@
       border-color: var(--cupid);
       background: var(--grad-accent);
       color: #fff;
-    }
-
-    .ui-btn.is-playing {
-      background: linear-gradient(135deg, var(--cupid), var(--melon));
-      color: #fff;
-      border-color: transparent;
-    }
-
-    .eq-bars {
-      display: inline-flex;
-      align-items: flex-end;
-      gap: 2px;
-      height: 11px;
-    }
-
-    .eq-bars span {
-      width: 2.5px;
-      height: 4px;
-      background: currentColor;
-      border-radius: 2px;
-    }
-
-    .is-playing .eq-bars span {
-      animation: eqBounce 0.7s ease-in-out infinite alternate;
-    }
-    .is-playing .eq-bars span:nth-child(2) { animation-delay: 0.2s; }
-    .is-playing .eq-bars span:nth-child(3) { animation-delay: 0.4s; }
-
-    @keyframes eqBounce {
-      from { height: 3px; }
-      to { height: 11px; }
-    }
-
-    /* ===== MEDIA DRAWER ===== */
-    .media-drawer {
-      display: none;
-      width: 100%;
-      padding: 12px clamp(12px, 3.5vw, 44px);
-      background: var(--topbar-bg);
-      -webkit-backdrop-filter: blur(16px);
-      backdrop-filter: blur(16px);
-      border-bottom: 1px solid var(--border-pink);
-      position: sticky;
-      top: 57px;
-      z-index: 65;
-    }
-
-    .media-drawer.open { display: block; }
-
-    .media-drawer-inner {
-      max-width: 1360px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .media-pickers {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .media-select {
-      font-family: inherit;
-      font-size: 0.78rem;
-      min-height: 36px;
-      padding: 6px 12px;
-      border-radius: 999px;
-      border: 1px solid var(--border-soft);
-      background: var(--surface-inner);
-      color: var(--text-main);
-      outline: none;
-    }
-
-    .sr-file {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      opacity: 0;
-      pointer-events: none;
     }
 
     /* ===== THANH CHUYỂN TAB ===== */
@@ -320,9 +306,9 @@
       gap: 8px;
       padding: 7px;
       border-radius: 18px;
-      background: var(--topbar-bg);
-      -webkit-backdrop-filter: blur(14px);
-      backdrop-filter: blur(14px);
+      background: var(--glass-topbar);
+      -webkit-backdrop-filter: blur(16px);
+      backdrop-filter: blur(16px);
       border: 1px solid var(--border-soft);
       box-shadow: 0 8px 24px rgba(45, 76, 75, 0.08);
     }
@@ -379,7 +365,7 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* ===== KHỐI BLOCK CÓ ẢNH LÀM MỜ ĐỂ NHÌN RÕ CHỮ ===== */
+    /* ===== LỚP KÍNH MỜ MẶC ĐỊNH CHO TẤT CẢ CÁC KHỐI ===== */
     .glass-block {
       position: relative;
       overflow: hidden;
@@ -394,28 +380,36 @@
       inset: 0;
       background-size: cover;
       background-position: center;
-      filter: blur(18px) saturate(1.15);
-      -webkit-filter: blur(18px) saturate(1.15);
-      transform: scale(1.1);
+      filter: blur(20px) saturate(1.15);
+      -webkit-filter: blur(20px) saturate(1.15);
+      transform: scale(1.12);
       z-index: 0;
       pointer-events: none;
       opacity: 0;
       transition: opacity 0.4s ease;
     }
 
-    .block-bg-layer.has-img { opacity: 1; }
+    .block-bg-layer.has-img { opacity: 0.92; }
 
     .block-bg-scrim {
       position: absolute;
       inset: 0;
-      background: var(--scrim-card);
-      -webkit-backdrop-filter: blur(14px);
-      backdrop-filter: blur(14px);
+      background: var(--scrim-block);
+      -webkit-backdrop-filter: blur(18px);
+      backdrop-filter: blur(18px);
       z-index: 1;
       pointer-events: none;
     }
 
     .block-content { position: relative; z-index: 2; }
+
+    /* Class kính mờ dùng chung cho mọi thẻ con */
+    .frosted-card {
+      background: var(--glass-card);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border-soft);
+    }
 
     /* ===== PILLS ===== */
     .pill {
@@ -434,9 +428,7 @@
     .p-cupid   { background: rgba(230, 116, 142, 0.20); color: var(--cupid-deep); border: 1px solid rgba(230, 116, 142, 0.45); }
 
     /* ===== TAB 1: HERO & SỰ KIỆN + LỆNH ===== */
-    .hero-panel {
-      padding: clamp(18px, 3.4vw, 40px);
-    }
+    .hero-panel { padding: clamp(18px, 3.4vw, 40px); }
 
     .hero-topbar-strip {
       display: flex;
@@ -462,18 +454,15 @@
 
     .polaroid-wrap {
       position: relative;
-      background: var(--lychee);
+      background: var(--glass-card);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
       border: 1px solid rgba(167, 188, 189, 0.55);
       border-radius: 14px;
       padding: 13px 13px 16px;
       box-shadow: 0 18px 38px rgba(45, 76, 75, 0.16);
       transform: rotate(-1.3deg);
       transition: transform 0.25s ease;
-    }
-
-    body.dark-mode .polaroid-wrap {
-      background: #1B2C2E;
-      border-color: rgba(107, 177, 173, 0.35);
     }
 
     .polaroid-wrap:hover { transform: rotate(0deg); }
@@ -497,18 +486,13 @@
       aspect-ratio: 3 / 4;
       border-radius: 10px;
       overflow: hidden;
-      background: linear-gradient(155deg, rgba(107, 177, 173, 0.28), rgba(237, 236, 219, 0.8), rgba(229, 169, 169, 0.38));
+      background: linear-gradient(155deg, rgba(107, 177, 173, 0.28), rgba(237, 236, 219, 0.75), rgba(229, 169, 169, 0.38));
       display: flex;
       align-items: center;
       justify-content: center;
     }
 
-    .portrait-frame img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
+    .portrait-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
     .portrait-fallback {
       display: none;
@@ -523,7 +507,7 @@
 
     .portrait-fallback .hanzi-big {
       font-family: "Cormorant Garamond", serif;
-      font-size: 3.2rem;
+      font-size: 3.4rem;
       font-weight: 700;
       line-height: 1.15;
       background: var(--grad-title);
@@ -598,16 +582,15 @@
       font-weight: 600;
     }
 
-    .hero-role {
-      font-size: 0.94rem;
-      color: var(--text-muted);
-      margin-bottom: 14px;
-    }
+    .hero-role { font-size: 0.94rem; color: var(--text-muted); margin-bottom: 14px; }
 
     .quote-note {
       padding: 13px 16px;
       border-radius: 14px;
-      background: linear-gradient(125deg, rgba(107, 177, 173, 0.16), rgba(229, 169, 169, 0.22));
+      background: var(--glass-card);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--border-soft);
       border-left: 4px solid var(--cupid);
       font-family: "Cormorant Garamond", serif;
       font-style: italic;
@@ -625,8 +608,6 @@
     }
 
     .stat-card {
-      background: var(--surface-inner);
-      border: 1px solid var(--border-soft);
       border-radius: 12px;
       padding: 10px 13px;
       display: flex;
@@ -660,13 +641,7 @@
       word-break: break-word;
     }
 
-    .tags-colorful {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      margin-bottom: 15px;
-    }
-
+    .tags-colorful { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 15px; }
     .tag-c { font-size: 0.75rem; font-weight: 500; padding: 4px 10px; border-radius: 999px; }
 
     .hero-bottom-row {
@@ -679,7 +654,9 @@
     .warn-pill {
       padding: 10px 14px;
       border-radius: 12px;
-      background: rgba(230, 116, 142, 0.14);
+      background: var(--glass-card);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
       border: 1px solid var(--border-pink);
       font-size: 0.78rem;
       color: var(--text-main);
@@ -700,7 +677,7 @@
       text-align: center;
     }
 
-    /* KHỐI SỰ KIỆN & LỆNH TRONG TAB 1 */
+    /* KHỐI SỰ KIỆN & LỆNH */
     .sub-block { margin-top: 24px; padding: clamp(18px, 3vw, 28px); }
 
     .section-head {
@@ -735,8 +712,6 @@
     }
 
     .event-card {
-      background: var(--surface-inner);
-      border: 1px solid var(--border-soft);
       border-radius: 16px;
       padding: 18px;
       position: relative;
@@ -771,8 +746,6 @@
     }
 
     .play-box {
-      background: var(--surface-inner);
-      border: 1px solid var(--border-soft);
       border-radius: 16px;
       padding: 18px 20px;
       min-width: 0;
@@ -789,11 +762,9 @@
       font-size: 0.78rem;
       padding: 7px 12px;
       border-radius: 10px;
-      background: var(--bg-base);
+      background: var(--glass-card);
       border: 1px solid var(--border-soft);
     }
-
-    body.dark-mode .cmd-chip { background: rgba(16, 28, 30, 0.8); }
 
     .cmd-chip code {
       font-family: "JetBrains Mono", monospace;
@@ -805,8 +776,15 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      flex-wrap: wrap;
       gap: 8px;
       margin-bottom: 10px;
+    }
+
+    .template-note {
+      font-size: 0.75rem;
+      color: var(--text-muted);
+      margin-bottom: 8px;
     }
 
     .template-code {
@@ -816,16 +794,16 @@
       white-space: pre-wrap;
       overflow-wrap: anywhere;
       word-break: break-word;
+      user-select: all;
+      -webkit-user-select: all;
       padding: 13px 14px;
       border-radius: 12px;
-      background: rgba(237, 236, 219, 0.55);
+      background: var(--glass-card);
       border: 1px dashed var(--border-soft);
       color: var(--text-main);
     }
 
-    body.dark-mode .template-code { background: rgba(16, 28, 30, 0.72); }
-
-    /* ===== TAB 2: HỒ SƠ NPC (CÓ ẢNH & THÔNG TIN) ===== */
+    /* ===== TAB 2: HỒ SƠ NPC ===== */
     .npc-panel { padding: clamp(18px, 3vw, 30px); }
 
     .npc-grid {
@@ -835,8 +813,6 @@
     }
 
     .npc-card {
-      background: var(--surface-inner);
-      border: 1px solid var(--border-soft);
       border-radius: 18px;
       padding: 16px;
       display: flex;
@@ -846,10 +822,7 @@
       transition: transform 0.2s ease, border-color 0.2s ease;
     }
 
-    .npc-card:hover {
-      transform: translateY(-2px);
-      border-color: var(--cupid);
-    }
+    .npc-card:hover { transform: translateY(-2px); border-color: var(--cupid); }
 
     .npc-avatar-box {
       width: 82px;
@@ -862,19 +835,12 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      position: relative;
     }
 
-    .npc-avatar-box img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
+    .npc-avatar-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
     .npc-fallback {
       display: none;
-      flex-direction: column;
       align-items: center;
       justify-content: center;
       text-align: center;
@@ -883,17 +849,10 @@
 
     .npc-fallback span {
       font-family: "Cormorant Garamond", serif;
-      font-size: 1.45rem;
+      font-size: 1.5rem;
       font-weight: 700;
       color: var(--veranda-deep);
       line-height: 1.1;
-    }
-
-    .npc-fallback small {
-      font-family: "JetBrains Mono", monospace;
-      font-size: 0.56rem;
-      color: var(--text-muted);
-      margin-top: 3px;
     }
 
     .npc-body { min-width: 0; flex: 1; }
@@ -914,41 +873,21 @@
       margin-bottom: 18px;
     }
 
-    .board-legend {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      font-size: 0.74rem;
-      color: var(--text-muted);
-    }
-
-    .legend-dot {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-    }
-
-    .legend-dot i {
-      width: 16px;
-      height: 3px;
-      border-radius: 3px;
-      display: inline-block;
-    }
+    .board-legend { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.74rem; color: var(--text-muted); }
+    .legend-dot { display: inline-flex; align-items: center; gap: 5px; }
+    .legend-dot i { width: 16px; height: 3px; border-radius: 3px; display: inline-block; }
 
     .board-canvas {
       position: relative;
       padding: 26px 20px;
       border-radius: 18px;
       border: 1.5px dashed var(--border-soft);
-      background-color: rgba(237, 236, 219, 0.42);
+      background-color: var(--glass-card);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
       background-image: radial-gradient(rgba(107, 177, 173, 0.22) 1.2px, transparent 1.2px);
       background-size: 20px 20px;
       overflow: hidden;
-    }
-
-    body.dark-mode .board-canvas {
-      background-color: rgba(16, 28, 30, 0.55);
-      background-image: radial-gradient(rgba(167, 188, 189, 0.16) 1.2px, transparent 1.2px);
     }
 
     .wires-svg {
@@ -981,22 +920,18 @@
     .wire-tag {
       position: absolute;
       transform: translate(-50%, -50%);
-      font-family: "Be Vietnam Pro", sans-serif;
       font-size: 0.67rem;
       font-weight: 600;
       padding: 2px 8px;
       border-radius: 999px;
-      background: var(--lychee);
+      background: var(--glass-topbar);
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
       color: var(--text-main);
       border: 1px solid var(--border-soft);
       box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
       white-space: nowrap;
       transition: opacity 0.25s ease, transform 0.25s ease;
-    }
-
-    body.dark-mode .wire-tag {
-      background: #17272A;
-      color: #EDECDB;
     }
 
     .wire-tag.dimmed { opacity: 0.14; }
@@ -1013,8 +948,6 @@
 
     .board-node {
       position: relative;
-      background: var(--surface-inner);
-      border: 1.5px solid var(--border-soft);
       border-radius: 14px;
       padding: 15px 13px 12px;
       box-shadow: 0 10px 24px rgba(32, 49, 51, 0.10);
@@ -1026,20 +959,16 @@
       transition: transform 0.2s ease, opacity 0.25s ease, box-shadow 0.2s ease;
     }
 
-    .board-node:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 14px 28px rgba(32, 49, 51, 0.16);
-    }
+    .board-node:hover { transform: translateY(-2px); box-shadow: 0 14px 28px rgba(32, 49, 51, 0.16); }
 
     .board-node.center-node {
       border: 2px solid var(--cupid);
-      background: linear-gradient(145deg, rgba(107, 177, 173, 0.18), var(--surface-inner), rgba(229, 169, 169, 0.20));
+      background: linear-gradient(145deg, rgba(107, 177, 173, 0.22), var(--glass-card), rgba(229, 169, 169, 0.24));
     }
 
-    .board-node.dimmed { opacity: 0.35; }
+    .board-node.dimmed { opacity: 0.34; }
     .board-node.focused { border-color: var(--cupid); box-shadow: 0 0 0 3px rgba(230, 116, 142, 0.24); }
 
-    /* Đinh ghim giấy note */
     .pin-dot {
       position: absolute;
       top: -7px;
@@ -1069,12 +998,7 @@
       font-size: 1rem;
     }
 
-    .node-thumb img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
+    .node-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
     .node-info { min-width: 0; }
     .node-title { font-size: 0.86rem; font-weight: 700; color: var(--text-main); line-height: 1.25; }
@@ -1094,12 +1018,10 @@
 
     /* ===== SNAP MODE ===== */
     body.snap-mode .top-bar,
-    body.snap-mode .media-drawer,
     body.snap-mode .tab-bar-wrap,
     body.snap-mode .btn-copy-sheet,
     body.snap-mode .btn-reset-board,
-    body.snap-mode .page-footer,
-    body.snap-mode .hint-upload {
+    body.snap-mode .page-footer {
       display: none !important;
     }
 
@@ -1155,13 +1077,15 @@
     @media (max-width: 580px) {
       .top-bar { padding: 9px 12px; }
       .btn-home { font-size: 0.75rem; padding: 7px 11px; }
-      .ui-btn { font-size: 0.73rem; padding: 6px 10px; min-height: 34px; }
+      .radio-btn, .ui-btn { font-size: 0.72rem; padding: 5px 10px; min-height: 34px; }
+      .radio-btn { padding-left: 5px; }
+      .vinyl-disc { width: 22px; height: 22px; }
       .tab-bar { width: 100%; justify-content: center; }
       .tab-btn { font-size: 0.76rem; padding: 7px 11px; flex: 1 1 auto; justify-content: center; }
       .stats-grid, .npc-grid { grid-template-columns: 1fr; }
       .board-grid { grid-template-columns: 1fr; gap: 38px; }
       .board-node { max-width: 310px; width: 100%; margin: 0 auto; }
-      .wire-labels-layer { display: none; } /* Trên màn hình quá nhỏ ẩn nhãn giữa dây để tránh che card, chạm node để xem */
+      .wire-labels-layer { display: none; }
     }
   </style>
 </head>
@@ -1173,6 +1097,7 @@
   </div>
   <div class="page-bg-overlay" aria-hidden="true"></div>
 
+  <!-- LÁ RƠI NHẸ -->
   <div class="leaves-layer" aria-hidden="true">
     <span class="leaf" style="left:8%; animation-duration:16s; animation-delay:0s;">🍂</span>
     <span class="leaf" style="left:26%; animation-duration:20s; animation-delay:3s;">🌸</span>
@@ -1190,46 +1115,16 @@
     </a>
 
     <div class="top-controls">
-      <button type="button" class="ui-btn" id="btnAudio">
-        <span class="eq-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-        <span id="audioLabel">Nhạc nền</span>
+      <button type="button" class="radio-btn" id="btnAudio" title="Bật / Tắt Radio nhạc nền">
+        <span class="vinyl-disc" aria-hidden="true"></span>
+        <span id="audioLabel">Radio · Gió thu 11-A1</span>
+        <span class="radio-status" id="audioState">▶</span>
       </button>
-      <button type="button" class="ui-btn" id="btnMediaDrawer">🖼 Ảnh &amp; Nhạc</button>
+
       <button type="button" class="ui-btn" id="btnTheme">☾ Tối</button>
       <button type="button" class="ui-btn" id="btnSnap">✂ Chụp ảnh</button>
     </div>
   </header>
-
-  <!-- BẢNG THỬ ẢNH / NPC / NHẠC -->
-  <div class="media-drawer" id="mediaDrawer">
-    <div class="media-drawer-inner">
-      <div class="media-pickers">
-        <select id="imgTarget" class="media-select" aria-label="Chọn mục muốn thử ảnh">
-          <option value="avatar">👤 Ảnh Doãn Bách (Polaroid)</option>
-          <option value="pageBg">🌄 Ảnh nền toàn trang</option>
-          <option value="blockBg">🪟 Ảnh mờ các khối (chung)</option>
-          <option value="npc-han">NPC: Lương Hân</option>
-          <option value="npc-vien">NPC: Cao Viễn</option>
-          <option value="npc-chinh">NPC: Doãn Chinh</option>
-          <option value="npc-bame">NPC: Ba Mẹ {{user}}</option>
-          <option value="npc-phuong">NPC: Thầy Phương</option>
-          <option value="npc-ngo">NPC: Chị Ngô (SÈVE)</option>
-          <option value="npc-minh">NPC: Tôn Minh (SÈVE)</option>
-          <option value="npc-man">NPC: Trương Mẫn</option>
-          <option value="npc-khang">NPC: Lưu Khang</option>
-          <option value="npc-vu">NPC: Hồ Tiểu Vũ</option>
-          <option value="npc-vy">NPC: Phạm Vỹ</option>
-        </select>
-        <label for="pickImgFile" class="ui-btn">📷 Chọn ảnh từ máy</label>
-        <input id="pickImgFile" class="sr-file" type="file" accept="image/*" />
-      </div>
-
-      <div class="media-pickers">
-        <label for="pickAudio" class="ui-btn">🎵 Chọn nhạc (.mp3)</label>
-        <input id="pickAudio" class="sr-file" type="file" accept="audio/*" />
-      </div>
-    </div>
-  </div>
 
   <!-- THANH CHUYỂN TAB -->
   <div class="tab-bar-wrap">
@@ -1243,13 +1138,13 @@
   <main class="page-shell">
 
     <!-- =====================================================
-         TAB 1: GIỚI THIỆU DOÃN BÁCH + 3 TÌNH TIẾT + LỆNH
+         TAB 1: DOÃN BÁCH
          ===================================================== -->
     <section class="tab-panel active" id="tab-bach">
 
       <!-- HERO -->
       <div class="glass-block hero-panel">
-        <div class="block-bg-layer" id="bg-hero"></div>
+        <div class="block-bg-layer"></div>
         <div class="block-bg-scrim"></div>
 
         <div class="block-content">
@@ -1271,7 +1166,6 @@
                   <div class="portrait-fallback" id="portraitFallback">
                     <div class="hanzi-big">尹柏</div>
                     <span class="pill p-veranda">DOÃN BÁCH · 11-A1</span>
-                    <small class="hint-upload">Đặt ảnh tại <b>./assets/doanbach.png</b><br>hoặc bấm <b>🖼 Ảnh &amp; Nhạc</b></small>
                   </div>
                   <a id="sourceLink" href="#" target="_blank" rel="noopener noreferrer" class="source-badge" style="display:none;">
                     Nguồn ảnh ♐︎
@@ -1301,28 +1195,28 @@
               </blockquote>
 
               <div class="stats-grid">
-                <div class="stat-card">
+                <div class="stat-card frosted-card">
                   <div class="stat-ico p-veranda">🎓</div>
                   <div>
                     <span class="stat-k">Tuổi &amp; Vóc dáng</span>
                     <span class="stat-v">17 tuổi · 1m82 · Dáng mảnh</span>
                   </div>
                 </div>
-                <div class="stat-card">
+                <div class="stat-card frosted-card">
                   <div class="stat-ico p-sky">👁️</div>
                   <div>
                     <span class="stat-k">Diện mạo</span>
                     <span class="stat-v">Tóc đen · Mắt xám lục nhạt</span>
                   </div>
                 </div>
-                <div class="stat-card">
+                <div class="stat-card frosted-card">
                   <div class="stat-ico p-melon">☕</div>
                   <div>
                     <span class="stat-k">Nghề làm thêm</span>
                     <span class="stat-v">Barista tại SÈVE · Tiếng Anh lưu loát</span>
                   </div>
                 </div>
-                <div class="stat-card">
+                <div class="stat-card frosted-card">
                   <div class="stat-ico p-cupid">🌿</div>
                   <div>
                     <span class="stat-k">Mùi hương &amp; Dấu ấn</span>
@@ -1354,9 +1248,9 @@
         </div>
       </div>
 
-      <!-- 3 TÌNH TIẾT TƯƠNG TÁC & SỰ KIỆN -->
+      <!-- 3 TÌNH TIẾT TƯƠNG TÁC -->
       <div class="glass-block sub-block">
-        <div class="block-bg-layer" id="bg-events"></div>
+        <div class="block-bg-layer"></div>
         <div class="block-bg-scrim"></div>
 
         <div class="block-content">
@@ -1369,19 +1263,19 @@
           </div>
 
           <div class="events-3grid">
-            <article class="event-card bar-veranda">
+            <article class="event-card frosted-card bar-veranda">
               <span class="ev-num" style="color:var(--veranda-deep);">01 // PHÒNG Y TẾ</span>
               <h3 class="ev-title">Khoảnh khắc sau tấm rèm</h3>
               <p class="ev-text">Ngã trầy khuỷu tay giờ thể dục nên bạn xuống xin băng gạc lúc cô y tế ra ngoài. Sau tấm rèm che nửa, vô tình thấy Bách cố với tay ra sau lưng tự dán vết thương. Giúp cậu dán xong, cả hai im lặng không nhắc thêm câu nào.</p>
             </article>
 
-            <article class="event-card bar-melon">
+            <article class="event-card frosted-card bar-melon">
               <span class="ev-num" style="color:var(--cupid-deep);">02 // HAI THÁNG TRƯỚC</span>
               <h3 class="ev-title">Buổi chiều trong lễ tang</h3>
               <p class="ev-text">Trong lễ tang mẹ Bách, giữa những lời xì xào thoáng qua bên ngoài, bạn lặng lẽ ngồi xuống cạnh an ủi cậu — và nhận ra ánh mắt màu xám tro pha lục nhạt của Bách ngày càng trầm lắng hơn.</p>
             </article>
 
-            <article class="event-card bar-cupid">
+            <article class="event-card frosted-card bar-cupid">
               <span class="ev-num" style="color:var(--cupid-deep);">03 // TURN 1 · 16:20 THỨ SÁU</span>
               <h3 class="ev-title">Chiếc bàn cuối cạnh cửa sổ</h3>
               <p class="ev-text">Đợt đổi chỗ sau kỳ Nguyệt khảo đưa bạn về ngồi ngay cạnh Bách dưới tán lá ngô đồng. Cậu đứng sẵn đỡ lấy nửa chồng sách trên tay bạn, cùng đôi bạn bàn trên Lương Hân &amp; Cao Viễn quay lại chào đón.</p>
@@ -1390,9 +1284,9 @@
         </div>
       </div>
 
-      <!-- LỆNH TƯƠNG TÁC & MẪU HỒ SƠ -->
+      <!-- LỆNH & MẪU HỒ SƠ CHỈ ĐỂ COPY -->
       <div class="glass-block sub-block">
-        <div class="block-bg-layer" id="bg-guide"></div>
+        <div class="block-bg-layer"></div>
         <div class="block-bg-scrim"></div>
 
         <div class="block-content">
@@ -1405,7 +1299,7 @@
           </div>
 
           <div class="play-2col">
-            <div class="play-box">
+            <div class="play-box frosted-card">
               <span class="pill p-cupid">TÙY CHỌN NHÂN VẬT</span>
               <p style="font-size:0.85rem; color:var(--text-muted); margin-top:10px;">
                 Hỗ trợ cả <b style="color:var(--text-main);">Nữ</b> và <b style="color:var(--text-main);">Nam (Top / Bot / Switch)</b> — Doãn Bách tự động thích ứng vị trí tương ứng mà vẫn giữ trọn tính cách gốc.
@@ -1419,12 +1313,13 @@
               </div>
             </div>
 
-            <div class="play-box">
+            <div class="play-box frosted-card">
               <div class="template-head">
                 <span class="pill p-veranda">📋 MẪU HỒ SƠ {{USER}}</span>
                 <button type="button" class="ui-btn btn-copy-sheet" id="btnCopy">📋 Copy mẫu</button>
               </div>
-              <div class="template-code" id="templateBox">║ HỒ SƠ HỌC SINH &amp; GIA ĐÌNH — KHU CHUNG CƯ THƯỢNG HẢI ║
+              <p class="template-note">Mẫu chỉ để copy mang sang khung chat bot điền trước khi bắt đầu Turn 1:</p>
+              <pre class="template-code" id="templateBox">║ HỒ SƠ HỌC SINH &amp; GIA ĐÌNH — KHU CHUNG CƯ THƯỢNG HẢI ║
 - Họ và tên: [Tên của bạn]
 - Tuổi: 17 tuổi (Lớp 11-A1 / Cao nhị)
 - Giới tính &amp; Vị trí (Chọn 1):
@@ -1433,7 +1328,7 @@
 - Ngoại hình &amp; Khí chất: [Mô tả ngắn]
 - Tính cách: [Mô tả ngắn]
 - Tổ hợp 3 môn (Đẳng cấp khảo): Học sinh bình thường | [3 môn tự chọn]
-- Ba Mẹ của bạn (Hàng xóm lâu năm): [Tên, nghề nghiệp, thái độ với nhà họ Doãn]</div>
+- Ba Mẹ của bạn (Hàng xóm lâu năm): [Tên, nghề nghiệp, thái độ với nhà họ Doãn]</pre>
             </div>
           </div>
         </div>
@@ -1442,11 +1337,11 @@
     </section>
 
     <!-- =====================================================
-         TAB 2: HỒ SƠ NPC & ẢNH NPC
+         TAB 2: HỒ SƠ NPC
          ===================================================== -->
     <section class="tab-panel" id="tab-npc">
       <div class="glass-block npc-panel">
-        <div class="block-bg-layer" id="bg-npc"></div>
+        <div class="block-bg-layer"></div>
         <div class="block-bg-scrim"></div>
 
         <div class="block-content">
@@ -1458,9 +1353,7 @@
             <span class="pill p-veranda">Lớp 11-A1 · Khu chung cư · Quán SÈVE</span>
           </div>
 
-          <div class="npc-grid" id="npcGrid">
-            <!-- Render tự động từ CHAR_CONFIG.npcs -->
-          </div>
+          <div class="npc-grid" id="npcGrid"></div>
         </div>
       </div>
     </section>
@@ -1470,7 +1363,7 @@
          ===================================================== -->
     <section class="tab-panel" id="tab-board">
       <div class="glass-block board-panel">
-        <div class="block-bg-layer" id="bg-board"></div>
+        <div class="block-bg-layer"></div>
         <div class="block-bg-scrim"></div>
 
         <div class="block-content">
@@ -1489,7 +1382,7 @@
               <span class="legend-dot"><i style="background:var(--melon);"></i> Gia đình / Hàng xóm</span>
               <span class="legend-dot"><i style="background:var(--sky-cloud);"></i> Trường lớp 11-A1</span>
             </div>
-            <span style="font-size:0.74rem; color:var(--text-muted);">* Bấm vào từng ghi chú để lọc dây nối riêng</span>
+            <span style="font-size:0.74rem; color:var(--text-muted);">* Chạm vào từng ghi chú để xem riêng dây nối</span>
           </div>
 
           <div class="board-canvas" id="boardCanvas">
@@ -1498,7 +1391,7 @@
 
             <div class="board-grid" id="boardGrid">
               <!-- HÀNG 1 -->
-              <div class="board-node" id="node-bame" data-npc="bame">
+              <div class="board-node frosted-card" id="node-bame" data-npc="bame">
                 <span class="pin-dot" style="background:var(--melon);"></span>
                 <div class="node-thumb" data-thumb="bame">BM</div>
                 <div class="node-info">
@@ -1507,7 +1400,7 @@
                 </div>
               </div>
 
-              <div class="board-node" id="node-chinh" data-npc="chinh">
+              <div class="board-node frosted-card" id="node-chinh" data-npc="chinh">
                 <span class="pin-dot" style="background:var(--sky-cloud);"></span>
                 <div class="node-thumb" data-thumb="chinh">尹征</div>
                 <div class="node-info">
@@ -1516,7 +1409,7 @@
                 </div>
               </div>
 
-              <div class="board-node" id="node-phuong" data-npc="phuong">
+              <div class="board-node frosted-card" id="node-phuong" data-npc="phuong">
                 <span class="pin-dot" style="background:var(--sky-cloud);"></span>
                 <div class="node-thumb" data-thumb="phuong">方</div>
                 <div class="node-info">
@@ -1526,7 +1419,7 @@
               </div>
 
               <!-- HÀNG 2 -->
-              <div class="board-node" id="node-user" data-npc="user">
+              <div class="board-node frosted-card" id="node-user" data-npc="user">
                 <span class="pin-dot" style="background:var(--cupid);"></span>
                 <div class="node-thumb" data-thumb="user">You</div>
                 <div class="node-info">
@@ -1544,7 +1437,7 @@
                 </div>
               </div>
 
-              <div class="board-node" id="node-seve" data-npc="ngo">
+              <div class="board-node frosted-card" id="node-seve" data-npc="ngo">
                 <span class="pin-dot" style="background:var(--veranda);"></span>
                 <div class="node-thumb" data-thumb="ngo">SÈVE</div>
                 <div class="node-info">
@@ -1554,7 +1447,7 @@
               </div>
 
               <!-- HÀNG 3 -->
-              <div class="board-node" id="node-han" data-npc="han">
+              <div class="board-node frosted-card" id="node-han" data-npc="han">
                 <span class="pin-dot" style="background:var(--melon);"></span>
                 <div class="node-thumb" data-thumb="han">梁欣</div>
                 <div class="node-info">
@@ -1563,7 +1456,7 @@
                 </div>
               </div>
 
-              <div class="board-node" id="node-vien" data-npc="vien">
+              <div class="board-node frosted-card" id="node-vien" data-npc="vien">
                 <span class="pin-dot" style="background:var(--veranda);"></span>
                 <div class="node-thumb" data-thumb="vien">高远</div>
                 <div class="node-info">
@@ -1572,7 +1465,7 @@
                 </div>
               </div>
 
-              <div class="board-node" id="node-class" data-npc="vy">
+              <div class="board-node frosted-card" id="node-class" data-npc="vy">
                 <span class="pin-dot" style="background:var(--sky-cloud);"></span>
                 <div class="node-thumb" data-thumb="vy">HS</div>
                 <div class="node-info">
@@ -1603,27 +1496,20 @@
 
   <script>
     /* ==========================================================
-       CẤU HÌNH NHANH — DÁN LINK ẢNH, NPC & NHẠC TẠI ĐÂY
+       CẤU HÌNH DUY NHẤT — CHỈ SỬA LINK TẠI ĐÂY
        ========================================================== */
     const CHAR_CONFIG = {
       mainSiteUrl: "https://vennelwyn-del.github.io/Baoungdoinhau/",
       playUrl: "#",
       avatarSourceUrl: "#",
 
-      avatar: "./assets/doanbach.png",
-      pageBg: "./assets/bg.jpg",
-      blockBgs: {
-        hero: "./assets/doanbach.png",
-        events: "./assets/block-events.jpg",
-        guide: "./assets/block-guide.jpg",
-        npc: "./assets/block-npc.jpg",
-        board: "./assets/block-board.jpg"
-      },
+      avatar: "./assets/doanbach.png",   // Ảnh Doãn Bách
+      pageBg: "./assets/bg.jpg",         // Ảnh nền toàn trang
+      blockBg: "./assets/block-bg.jpg",  // 1 ảnh chung phủ mờ toàn bộ các khối block
 
-      audioUrl: "./assets/bgm.mp3",
+      audioUrl: "./assets/bgm.mp3",      // File nhạc Radio
       audioTitle: "Gió thu 11-A1",
 
-      /* DANH SÁCH NPC — THAY ẢNH TỪNG NGƯỜI TẠI ĐÂY */
       npcs: [
         {
           id: "han",
@@ -1727,7 +1613,7 @@
       ]
     };
 
-    /* ===== LINK CƠ BẢN ===== */
+    /* ===== LINK WEBSITE CHÍNH & NÚT CHƠI ===== */
     document.getElementById("mainSiteTop").href = CHAR_CONFIG.mainSiteUrl;
     document.getElementById("mainSiteBottom").href = CHAR_CONFIG.mainSiteUrl;
 
@@ -1742,57 +1628,43 @@
       playLink.style.display = "inline-block";
     }
 
-    /* ===== ẢNH BÁCH & NỀN ===== */
+    /* ===== ẢNH DOÃN BÁCH ===== */
     const charImg = document.getElementById("charImg");
     const portraitFallback = document.getElementById("portraitFallback");
 
-    function setAvatar(src) {
-      if (!src) {
+    if (CHAR_CONFIG.avatar) {
+      charImg.src = CHAR_CONFIG.avatar;
+      charImg.onerror = () => {
         charImg.style.display = "none";
         portraitFallback.style.display = "flex";
-        return;
-      }
-      charImg.style.display = "block";
-      portraitFallback.style.display = "none";
-      charImg.src = src;
-      updateBoardThumb("bach", src);
-    }
-    charImg.onerror = () => {
+      };
+      updateBoardThumb("bach", CHAR_CONFIG.avatar);
+    } else {
       charImg.style.display = "none";
       portraitFallback.style.display = "flex";
-    };
-    setAvatar(CHAR_CONFIG.avatar);
+    }
 
+    /* ===== ẢNH NỀN TOÀN TRANG ===== */
     const pageBgImg = document.getElementById("pageBgImg");
-    function setPageBg(src) {
-      if (!src) {
-        pageBgImg.classList.remove("loaded");
-        return;
-      }
+    if (CHAR_CONFIG.pageBg) {
       pageBgImg.onload = () => pageBgImg.classList.add("loaded");
       pageBgImg.onerror = () => pageBgImg.classList.remove("loaded");
-      pageBgImg.src = src;
+      pageBgImg.src = CHAR_CONFIG.pageBg;
     }
-    setPageBg(CHAR_CONFIG.pageBg);
 
-    function setBlockBg(elementId, src) {
-      const el = document.getElementById(elementId);
-      if (!el || !src) return;
-      const tester = new Image();
-      tester.onload = () => {
-        el.style.backgroundImage = `url('${src}')`;
-        el.classList.add("has-img");
+    /* ===== THAY 1 ẢNH -> PHỦ MỜ FULL TẤT CẢ KHỐI BLOCK ===== */
+    if (CHAR_CONFIG.blockBg) {
+      const blockTester = new Image();
+      blockTester.onload = () => {
+        document.querySelectorAll(".block-bg-layer").forEach((layer) => {
+          layer.style.backgroundImage = `url('${CHAR_CONFIG.blockBg}')`;
+          layer.classList.add("has-img");
+        });
       };
-      tester.onerror = () => el.classList.remove("has-img");
-      tester.src = src;
+      blockTester.src = CHAR_CONFIG.blockBg;
     }
-    setBlockBg("bg-hero", CHAR_CONFIG.blockBgs.hero);
-    setBlockBg("bg-events", CHAR_CONFIG.blockBgs.events);
-    setBlockBg("bg-guide", CHAR_CONFIG.blockBgs.guide);
-    setBlockBg("bg-npc", CHAR_CONFIG.blockBgs.npc);
-    setBlockBg("bg-board", CHAR_CONFIG.blockBgs.board);
 
-    /* ===== RENDER TAB NPC & ĐỒNG BỘ ẢNH SANG SƠ ĐỒ ===== */
+    /* ===== RENDER TAB NPC & ĐỒNG BỘ ẢNH LÊN SƠ ĐỒ ===== */
     function updateBoardThumb(npcId, src) {
       const thumb = document.querySelector(`.node-thumb[data-thumb="${npcId}"]`);
       if (!thumb || !src) return;
@@ -1808,13 +1680,12 @@
       grid.innerHTML = "";
       CHAR_CONFIG.npcs.forEach((npc) => {
         const card = document.createElement("article");
-        card.className = "npc-card";
+        card.className = "npc-card frosted-card";
         card.innerHTML = `
           <div class="npc-avatar-box">
             <img id="img-npc-${npc.id}" src="${npc.img}" alt="${npc.name}" />
             <div class="npc-fallback" id="fb-npc-${npc.id}">
               <span>${npc.short}</span>
-              <small class="hint-upload">Chưa có ảnh</small>
             </div>
           </div>
           <div class="npc-body">
@@ -1880,7 +1751,6 @@
         const mx = (p1.x + p2.x) / 2;
         const my = (p1.y + p2.y) / 2;
 
-        // Tạo độ võng nhẹ tự nhiên giống dây treo
         const dx = p2.x - p1.x;
         const dy = p2.y - p1.y;
         const sag = (idx % 2 === 0 ? 1 : -1) * Math.min(22, Math.hypot(dx, dy) * 0.08);
@@ -1896,7 +1766,6 @@
         path.setAttribute("class", `wire-path ${edge.dashed ? "dashed" : ""} ${stateCls}`);
         svg.appendChild(path);
 
-        // Điểm giữa đường cong Quadratic Bézier tại t = 0.5
         const lx = 0.25 * p1.x + 0.5 * cx + 0.25 * p2.x;
         const ly = 0.25 * p1.y + 0.5 * cy + 0.25 * p2.y;
 
@@ -1942,99 +1811,48 @@
         document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
         document.querySelectorAll(".tab-panel").forEach((p) => p.classList.remove("active"));
         btn.classList.add("active");
-        const target = document.getElementById(btn.dataset.tab);
-        target.classList.add("active");
+        document.getElementById(btn.dataset.tab).classList.add("active");
         if (btn.dataset.tab === "tab-board") {
           requestAnimationFrame(drawBoardWires);
         }
       });
     });
 
-    /* ===== ÂM THANH ===== */
+    /* ===== RADIO ĐĨA XOAY ===== */
     const bgmAudio = document.getElementById("bgmAudio");
     const btnAudio = document.getElementById("btnAudio");
     const audioLabel = document.getElementById("audioLabel");
+    const audioState = document.getElementById("audioState");
     let hasAudioError = false;
 
+    audioLabel.textContent = `Radio · ${CHAR_CONFIG.audioTitle || "BGM"}`;
     if (CHAR_CONFIG.audioUrl) bgmAudio.src = CHAR_CONFIG.audioUrl;
 
     bgmAudio.addEventListener("error", () => {
       hasAudioError = true;
       btnAudio.classList.remove("is-playing");
-      audioLabel.textContent = "Nhạc nền";
+      audioState.textContent = "▶";
     });
 
     bgmAudio.addEventListener("canplay", () => { hasAudioError = false; });
 
     btnAudio.addEventListener("click", async () => {
       if (!bgmAudio.src || hasAudioError) {
-        showToast("Chưa có file nhạc · Đặt ./assets/bgm.mp3 hoặc bấm 🖼 Ảnh & Nhạc");
-        document.getElementById("mediaDrawer").classList.add("open");
+        showToast("Chưa tìm thấy file nhạc tại " + CHAR_CONFIG.audioUrl);
         return;
       }
       if (bgmAudio.paused) {
         try {
           await bgmAudio.play();
           btnAudio.classList.add("is-playing");
-          audioLabel.textContent = CHAR_CONFIG.audioTitle || "Đang phát";
+          audioState.textContent = "❚❚";
         } catch {
-          showToast("Không phát được nhạc · Hãy thử chọn file .mp3 khác");
+          showToast("Không thể phát tệp âm thanh hiện tại");
         }
       } else {
         bgmAudio.pause();
         btnAudio.classList.remove("is-playing");
-        audioLabel.textContent = "Tạm dừng";
-      }
-    });
-
-    /* ===== THỬ ẢNH & NHẠC TRỰC TIẾP ===== */
-    document.getElementById("btnMediaDrawer").addEventListener("click", () => {
-      document.getElementById("mediaDrawer").classList.toggle("open");
-    });
-
-    document.getElementById("pickImgFile").addEventListener("change", (e) => {
-      const file = e.target.files?.[0];
-      if (!file) return;
-      const url = URL.createObjectURL(file);
-      const target = document.getElementById("imgTarget").value;
-
-      if (target === "avatar") {
-        setAvatar(url);
-        setBlockBg("bg-hero", url);
-        showToast("Đã cập nhật ảnh Doãn Bách!");
-      } else if (target === "pageBg") {
-        setPageBg(url);
-        showToast("Đã cập nhật ảnh nền toàn trang!");
-      } else if (target === "blockBg") {
-        ["bg-hero", "bg-events", "bg-guide", "bg-npc", "bg-board"].forEach((id) => setBlockBg(id, url));
-        showToast("Đã phủ ảnh mờ cho tất cả khối!");
-      } else if (target.startsWith("npc-")) {
-        const npcId = target.replace("npc-", "");
-        const imgEl = document.getElementById(`img-npc-${npcId}`);
-        const fbEl = document.getElementById(`fb-npc-${npcId}`);
-        if (imgEl && fbEl) {
-          imgEl.src = url;
-          imgEl.style.display = "block";
-          fbEl.style.display = "none";
-        }
-        updateBoardThumb(npcId, url);
-        showToast("Đã cập nhật ảnh NPC & sơ đồ!");
-      }
-      e.target.value = "";
-    });
-
-    document.getElementById("pickAudio").addEventListener("change", async (e) => {
-      const file = e.target.files?.[0];
-      if (!file) return;
-      hasAudioError = false;
-      bgmAudio.src = URL.createObjectURL(file);
-      try {
-        await bgmAudio.play();
-        btnAudio.classList.add("is-playing");
-        audioLabel.textContent = file.name.replace(/\.[^/.]+$/, "").slice(0, 14);
-        showToast("Đang phát nhạc nền!");
-      } catch {
-        showToast("Đã nạp nhạc · Bấm nút Nhạc nền để phát");
+        audioState.textContent = "▶";
       }
     });
 
@@ -2060,7 +1878,6 @@
       else document.body.classList.toggle("snap-mode");
 
       if (document.body.classList.contains("snap-mode")) {
-        document.getElementById("mediaDrawer").classList.remove("open");
         showToast("Đã ẩn thanh công cụ để chụp ảnh!");
       }
       requestAnimationFrame(drawBoardWires);
@@ -2094,7 +1911,7 @@
       el.textContent = msg;
       el.classList.add("show");
       clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2500);
     }
   </script>
 </body>
