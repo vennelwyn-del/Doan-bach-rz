@@ -45,7 +45,6 @@
     }
 
     body.dark-mode {
-      /* CHẾ ĐỘ TỐI: BẦU TRỜI ĐÊM & ÁNH NƯỚC LẤP LÁNH */
       --bg-base: #0A1622;
       --page-overlay: linear-gradient(
         140deg,
@@ -142,7 +141,7 @@
       background-size: 100% 100%, 34px 34px, 34px 34px;
     }
 
-    /* ===== BONG BÓNG XÀ PHÒNG TRONG VEO BAY NHẸ ===== */
+    /* ===== BONG BÓNG TRONG VEO BAY NHẸ ===== */
     .bubbles-layer {
       position: fixed;
       inset: 0;
@@ -430,6 +429,22 @@
       border: 1px solid var(--border-soft);
     }
 
+    /* ===== TRANG TRÍ ICON ────୨ৎ──── & ⁀➴ ♡ ===== */
+    .deco-divider {
+      text-align: center;
+      font-size: 0.78rem;
+      letter-spacing: 0.08em;
+      color: var(--sky-azure);
+      margin: 6px 0 2px;
+      user-select: none;
+    }
+
+    .arrow-heart {
+      color: var(--sky-azure);
+      font-weight: 600;
+      margin-right: 4px;
+    }
+
     /* ===== PILLS ===== */
     .pill {
       font-family: "JetBrains Mono", monospace;
@@ -553,7 +568,7 @@
       font-family: "Dancing Script", cursive;
       font-size: 1.28rem;
       text-align: center;
-      margin-top: 11px;
+      margin-top: 8px;
       color: var(--text-main);
     }
 
@@ -642,7 +657,8 @@
       border-radius: 10px;
       display: grid;
       place-items: center;
-      font-size: 1rem;
+      font-size: 0.96rem;
+      font-weight: 700;
       flex-shrink: 0;
       margin-top: 2px;
     }
@@ -726,7 +742,7 @@
       line-height: 1.15;
     }
 
-    /* ===== MỤC VOICE (PHÁT GIỌNG NÓI NHÂN VẬT) ===== */
+    /* ===== MỤC VOICE ===== */
     .voice-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -761,11 +777,7 @@
       color: var(--sky-deep);
       font-weight: 600;
     }
-    .voice-title {
-      font-size: 0.94rem;
-      font-weight: 700;
-      color: var(--text-main);
-    }
+    .voice-title { font-size: 0.94rem; font-weight: 700; color: var(--text-main); }
 
     .voice-play-btn {
       flex-shrink: 0;
@@ -846,7 +858,7 @@
     .detail-title {
       font-size: 1rem;
       font-weight: 700;
-      margin-bottom: 8px;
+      margin-bottom: 10px;
       color: var(--text-main);
     }
 
@@ -854,7 +866,7 @@
       list-style: none;
       display: flex;
       flex-direction: column;
-      gap: 7px;
+      gap: 9px;
       font-size: 0.83rem;
       color: var(--text-muted);
       line-height: 1.58;
@@ -924,7 +936,7 @@
       border-radius: 10px;
       background: var(--glass-card);
       border: 1px solid var(--border-soft);
-      line-height: 1.5;
+      line-height: 1.55;
     }
 
     .cmd-chip code {
@@ -1275,27 +1287,26 @@
   <!-- TOP BAR -->
   <header class="top-bar">
     <a id="mainSiteTop" href="https://vennelwyn-del.github.io/Baoungdoinhau/" class="btn-home">
-      ← Website chính
+      ⊰⊹ Website chính
     </a>
 
     <div class="top-controls">
-      <button type="button" class="radio-btn" id="btnAudio" title="Bật / Tắt Radio nhạc nền">
+      <button type="button" class="radio-btn" id="btnAudio" title="Bật / Tắt Radio">
         <span class="vinyl-disc" aria-hidden="true"></span>
-        <span id="audioLabel">Radio · Gió thu 11-A1</span>
-        <span class="radio-status" id="audioState">▶</span>
+        <span id="audioLabel">Radio · Gió thu</span>
+        <span class="radio-status" id="audioState">˚.🎀༘⋆</span>
       </button>
 
       <button type="button" class="ui-btn" id="btnTheme">☾ Tối</button>
-      <button type="button" class="ui-btn" id="btnSnap">✂ Chụp ảnh</button>
     </div>
   </header>
 
   <!-- THANH CHUYỂN TAB -->
   <div class="tab-bar-wrap">
     <div class="tab-bar" role="tablist">
-      <button type="button" class="tab-btn active" data-tab="tab-bach">🫧 Doãn Bách</button>
-      <button type="button" class="tab-btn" data-tab="tab-npc">👥 Hồ sơ NPC</button>
-      <button type="button" class="tab-btn" data-tab="tab-board">🕸 Sơ đồ Quan hệ</button>
+      <button type="button" class="tab-btn active" data-tab="tab-bach">𝜗ৎ Doãn Bách ౨ৎ</button>
+      <button type="button" class="tab-btn" data-tab="tab-npc">𝜗ৎ Hồ sơ NPC ౨ৎ</button>
+      <button type="button" class="tab-btn" data-tab="tab-board">𝜗ৎ Sơ đồ Quan hệ ౨ৎ</button>
     </div>
   </div>
 
@@ -1314,11 +1325,11 @@
         <div class="block-content">
           <div class="hero-topbar-strip">
             <div class="pill-group">
-              <span class="pill p-azure">🫧 LỚP 11-A1 · CAO NHỊ</span>
-              <span class="pill p-aqua">☕ BARISTA TẠI SÈVE</span>
-              <span class="pill p-ice">🏠 CHUNG CƯ TẦNG 12</span>
+              <span class="pill p-azure">౨ৎ LỚP 11-A1 · CAO NHỊ</span>
+              <span class="pill p-aqua">౨ৎ BARISTA TẠI SÈVE</span>
+              <span class="pill p-ice">౨ৎ CHUNG CƯ TẦNG 12</span>
             </div>
-            <span class="pill p-cloud">SHANGHAI AUTUMN ᰔᩚ</span>
+            <span class="pill p-cloud">₊˚⊹ ᰔ AUTUMN ᰔ ⊹˚₊</span>
           </div>
 
           <div class="hero-grid">
@@ -1326,15 +1337,16 @@
               <div class="polaroid-wrap">
                 <div class="washi-tape"></div>
                 <div class="portrait-frame">
-                  <img id="charImg" src="./assets/doanbach.png" alt="Doãn Bách" />
+                  <img id="charImg" src="./assets/Chars/Doanbach/01.png" alt="Doãn Bách" />
                   <div class="portrait-fallback" id="portraitFallback">
                     <div class="hanzi-big">尹柏</div>
-                    <span class="pill p-azure">DOÃN BÁCH · 11-A1</span>
+                    <span class="pill p-azure">𝜗ৎ DOÃN BÁCH · 11-A1 ౨ৎ</span>
                   </div>
                   <a id="sourceLink" href="#" target="_blank" rel="noopener noreferrer" class="source-badge" style="display:none;">
-                    Nguồn ảnh ♐︎
+                    ᝰ.ᐟ Nguồn ảnh
                   </a>
                 </div>
+                <div class="deco-divider">────୨ৎ────</div>
                 <div class="polaroid-caption">Doãn Bách · Bàn cuối cạnh cửa sổ</div>
               </div>
 
@@ -1352,36 +1364,36 @@
                 <h1 class="hero-name">Doãn Bách</h1>
                 <span class="hero-hanzi">· 尹柏 ·</span>
               </div>
-              <p class="hero-role">𐚁. Lớp trưởng lớp trọng điểm 11-A1 · Đứng đầu khối · Làm thêm pha chế tại quán cà phê SÈVE</p>
+              <p class="hero-role">𝜗ৎ Lớp trưởng lớp trọng điểm 11-A1 · Đứng đầu khối · Làm thêm pha chế tại quán cà phê SÈVE ౨ৎ</p>
 
               <blockquote class="quote-note">
-                “Tớ không sao đâu, chắc tại tối qua đọc thêm tài liệu chuẩn bị cho kỳ Xuân khảo Tiếng Anh nên hơi thiếu ngủ một chút... Cậu đừng lo cho tớ, làm thử câu hình học số 12 này trước đi.”
+                <span class="arrow-heart">⁀➴ ♡</span> “Tớ không sao đâu, chắc tại tối qua đọc thêm tài liệu chuẩn bị cho kỳ Xuân khảo Tiếng Anh nên hơi thiếu ngủ một chút... Cậu đừng lo cho tớ, làm thử câu hình học số 12 này trước đi.”
               </blockquote>
 
               <div class="stats-grid">
                 <div class="stat-card frosted-card">
-                  <div class="stat-ico p-azure">🎓</div>
+                  <div class="stat-ico p-azure">𝜗ৎ</div>
                   <div>
                     <span class="stat-k">Vóc dáng &amp; Làn da</span>
                     <span class="stat-v">17 tuổi · Cao 1m82, dáng cao gầy mảnh cân đối, vai thẳng, xương quai xanh sắc nét, da trắng lạnh</span>
                   </div>
                 </div>
                 <div class="stat-card frosted-card">
-                  <div class="stat-ico p-ice">👁️</div>
+                  <div class="stat-ico p-ice">౨ৎ</div>
                   <div>
                     <span class="stat-k">Gương mặt &amp; Đường nét</span>
                     <span class="stat-v">Tóc đen mềm hơi rối rủ nhẹ qua trán, mắt dài hẹp màu xám tro pha lục nhạt, vệt hồng xám nhạt dưới bọng mắt, nốt ruồi nhỏ mờ gần gò má trái dưới đuôi mắt</span>
                   </div>
                 </div>
                 <div class="stat-card frosted-card">
-                  <div class="stat-ico p-aqua">☕</div>
+                  <div class="stat-ico p-aqua">♡</div>
                   <div>
                     <span class="stat-k">Học tập &amp; Nghề làm thêm</span>
                     <span class="stat-v">Top 1 khối (giỏi Toán &amp; Tiếng Anh), chữ viết tay thanh mảnh. Barista tại SÈVE — pha Pour-over, Espresso điêu luyện &amp; nói tiếng Anh trôi chảy</span>
                   </div>
                 </div>
                 <div class="stat-card frosted-card">
-                  <div class="stat-ico p-cloud">🌿</div>
+                  <div class="stat-ico p-cloud">ᰔ</div>
                   <div>
                     <span class="stat-k">Mùi hương &amp; Trang phục</span>
                     <span class="stat-v">Hương chanh xanh pha lá bạc hà thanh mát, mùi xà phòng hương trà trắng trên áo sơ mi trắng đồng phục phẳng phiu; ngón tay thon dài rõ khớp</span>
@@ -1390,21 +1402,21 @@
               </div>
 
               <div class="tags-colorful">
-                <span class="tag-c p-azure">#HọcĐườngThượngHải</span>
+                <span class="tag-c p-azure">#Học Đường</span>
                 <span class="tag-c p-aqua">#Slowburn</span>
-                <span class="tag-c p-ice">#NgượcTâmTrầmLắng</span>
-                <span class="tag-c p-cloud">#LớpTrưởngHàngXóm</span>
-                <span class="tag-c p-azure">#SliceOfLife</span>
-                <span class="tag-c p-aqua">#TâmLýHọc</span>
-                <span class="tag-c p-ice">#ThaoTúngTâmLý</span>
+                <span class="tag-c p-ice">#Ngược</span>
+                <span class="tag-c p-cloud">#Hàng Xóm</span>
+                <span class="tag-c p-azure">#Slice Of Life</span>
+                <span class="tag-c p-aqua">#Romance</span>
+                <span class="tag-c p-ice">#Nhẹ nhàng</span>
               </div>
 
               <div class="hero-bottom-row">
                 <div class="warn-pill">
-                  <b>゛WARNING ˎˊ˗</b> 60% đời thường học đường Thượng Hải · 40% tâm lý trầm lắng. Có yếu tố ngược tâm và thao túng tâm lý.
+                  <b>₊˚⊹ ᰔ WARNING</b> Có yếu tố ngược và thao túng tâm lý.
                 </div>
                 <a id="playLink" href="#" target="_blank" rel="noopener noreferrer" class="cta-play" style="display:none;">
-                  Chơi ngay / Book hàng ➻❥
+                  Book hàng ⁀➴ ♡
                 </a>
               </div>
             </div>
@@ -1420,10 +1432,10 @@
         <div class="block-content">
           <div class="section-head">
             <div>
-              <div class="section-sub">VOICE SAMPLES · GIỌNG NÓI NHÂN VẬT</div>
-              <h2 class="section-title">Âm sắc trầm nhẹ của Doãn Bách</h2>
+              <div class="section-sub">𝜗ৎ VOICE SAMPLES · GIỌNG NÓI NHÂN VẬT ౨ৎ</div>
+              <h2 class="section-title">₊˚⊹ ᰔ Âm sắc trầm nhẹ của Doãn Bách</h2>
             </div>
-            <span class="pill p-aqua">Giọng ổn định · Phát âm tiếng Anh chuẩn xác</span>
+            <span class="pill p-aqua">────୨ৎ──── Giọng ổn định · Tiếng Anh chuẩn xác</span>
           </div>
 
           <div class="voice-grid" id="voiceGrid"></div>
@@ -1438,45 +1450,45 @@
         <div class="block-content">
           <div class="section-head">
             <div>
-              <div class="section-sub">CHIỀU SÂU NHÂN VẬT &amp; ĐỜI SỐNG HỌC ĐƯỜNG</div>
-              <h2 class="section-title">Tính cách, Thói quen &amp; Nhịp sống Cao nhị</h2>
+              <div class="section-sub">𝜗ৎ CHIỀU SÂU NHÂN VẬT &amp; ĐỜI SỐNG HỌC ĐƯỜNG ౨ৎ</div>
+              <h2 class="section-title">₊˚⊹ ᰔ Tính cách, Thói quen &amp; Nhịp sống</h2>
             </div>
-            <span class="pill p-azure">60% Học đường · 40% Chiều sâu tâm lý</span>
+            <span class="pill p-azure">────୨ৎ──── 60% Học đường · 40% Tâm lý</span>
           </div>
 
           <div class="detail-2grid">
             <article class="detail-card frosted-card bar-azure">
-              <h3 class="detail-title">Lớp vỏ Lớp trưởng &amp; Tự trọng kín tiếng</h3>
+              <h3 class="detail-title">𝜗ৎ Lớp trưởng &amp; Kín tiếng ౨ৎ</h3>
               <ul class="detail-list">
-                <li><strong>Ôn hòa, chu đáo, đáng tin cậy:</strong> Giọng trầm nhẹ ổn định, luôn kiên nhẫn lắng nghe bạn cùng lớp hỏi bài mà không tỏ vẻ sốt ruột hay kiêu ngạo; xử lý công việc lớp và Hội Học Sinh gọn gàng.</li>
-                <li><strong>Tự trọng cao &amp; Đánh lạc hướng dịu dàng:</strong> Cực kỳ kín tiếng về đời tư, sẵn sàng giúp đỡ tất cả mọi người để không ai hỏi ngược lại chuyện của mình. Khi được hỏi thăm sắc mặt, cậu luôn mỉm cười tự nhiên, giải thích nhẹ nhàng bằng lý do thức khuya ôn thi rồi lập tức chuyển hướng sang quan tâm bạn.</li>
-                <li><strong>Độc lập cực đoan &amp; Lúng túng trước lòng tốt:</strong> Quen tự gánh áp lực một mình, nhưng khi nhận được sự quan tâm ấm áp thuần túy không kèm điều kiện từ <code>{{user}}</code> hay ba mẹ bạn, Bách thường khựng lại 1–2 giây, hàng mi khẽ chớp nhẹ.</li>
+                <li><span class="arrow-heart">⁀➴ ♡</span><strong>Ôn hòa, chu đáo, đáng tin cậy:</strong><br>Giọng trầm nhẹ ổn định, luôn kiên nhẫn lắng nghe bạn cùng lớp hỏi bài mà không tỏ vẻ sốt ruột hay kiêu ngạo.<br>Xử lý công việc lớp và Hội Học Sinh gọn gàng.</li>
+                <li><span class="arrow-heart">⁀➴ ♡</span><strong>Tự trọng cao &amp; Dịu dàng:</strong><br>Cực kỳ kín tiếng về đời tư, sẵn sàng giúp đỡ tất cả mọi người để không ai hỏi ngược lại chuyện của mình.<br>Khi được hỏi thăm sắc mặt, cậu luôn mỉm cười tự nhiên, giải thích nhẹ nhàng bằng lý do thức khuya ôn thi rồi lập tức chuyển hướng sang quan tâm đối phương.</li>
+                <li><span class="arrow-heart">⁀➴ ♡</span><strong>Độc lập &amp; Lúng túng trước lòng tốt:</strong><br>Quen tự gánh áp lực một mình, nhưng khi nhận được sự quan tâm ấm áp thuần túy không kèm điều kiện từ <code>{{user}}</code> hay ba mẹ bạn, Bách thường khựng lại 1–2 giây, hàng mi khẽ chớp nhẹ.</li>
               </ul>
             </article>
 
             <article class="detail-card frosted-card bar-aqua">
-              <h3 class="detail-title">Sở thích, Thói quen &amp; Điểm nhỏ tinh tế</h3>
+              <h3 class="detail-title">𝜗ৎ Sở thích, Thói quen &amp; Điểm nhỏ tinh tế ౨ৎ</h3>
               <ul class="detail-list">
-                <li><strong>Quan sát thầm lặng:</strong> Luôn nhận ra những thay đổi nhỏ của <code>{{user}}</code> (gục bàn mỏi cổ, quên bút, lạnh tay khi gió thu thổi qua cửa sổ hay bí bài tập) và âm thầm hỗ trợ trước khi bạn kịp mở lời.</li>
-                <li><strong>Sở thích thanh mát:</strong> Tự tay chăm chậu cây bạc hà xanh mướt trên bệ cửa sổ cạnh chiếc cốc thủy tinh; thích nước lọc ấm hoặc soda chanh bạc hà ít đá, mùi giấy sách mới và nắng chiều muộn góc cửa sổ lớp học.</li>
-                <li><strong>Đồ ăn gia đình &amp; Sức khỏe:</strong> Luôn ăn trân trọng từng hộp đồ ăn ba mẹ <code>{{user}}</code> gửi sang, rửa sạch và lau khô cẩn thận trước khi trả lại. Dạ dày hơi yếu, ngủ nông ít; thường chạy bộ nhẹ thay vì chơi bóng rổ đối kháng mạnh; đốt ngón tay siết nhẹ vài giây nếu bài thi bị trừ dù chỉ 1–2 điểm (148/150).</li>
+                <li><span class="arrow-heart">⁀➴ ♡</span><strong>Quan sát thầm lặng:</strong><br>Luôn nhận ra những thay đổi nhỏ của <code>{{user}}</code> (gục bàn mỏi cổ, quên bút, lạnh tay khi gió thu thổi qua cửa sổ hay bí bài tập) và âm thầm hỗ trợ trước khi bạn kịp mở lời.</li>
+                <li><span class="arrow-heart">⁀➴ ♡</span><strong>Sở thích:</strong><br>Tự tay chăm chậu cây bạc hà trên bệ cửa sổ cạnh chiếc cốc thủy tinh.<br>Thích nước lọc ấm hoặc soda chanh bạc hà ít đá, mùi giấy sách mới và hoàng hôn.</li>
+                <li><span class="arrow-heart">⁀➴ ♡</span><strong>Đồ ăn &amp; Sức khỏe:</strong><br>Luôn ăn trân trọng từng hộp đồ ăn ba mẹ <code>{{user}}</code> gửi sang, rửa sạch và lau khô cẩn thận trước khi trả lại.<br>Dạ dày hơi yếu, ngủ nông ít; thường chạy bộ nhẹ thay vì chơi bóng rổ đối kháng mạnh.<br>Đốt ngón tay siết nhẹ vài giây nếu bài thi bị trừ dù chỉ 1–2 điểm (148/150).</li>
               </ul>
             </article>
 
             <article class="detail-card frosted-card bar-aqua">
-              <h3 class="detail-title">Trường THPT Trọng điểm &amp; Tân Cao Khảo 3+3</h3>
+              <h3 class="detail-title">𝜗ৎ Trường THPT Trọng điểm &amp; Tân Cao Khảo 3+3 ౨ৎ</h3>
               <ul class="detail-list">
-                <li><strong>Đại tam môn (bắt buộc):</strong> Ngữ văn, Toán, Tiếng Anh (150 điểm/môn; riêng Tiếng Anh có kỳ Xuân khảo tháng Một).</li>
-                <li><strong>Tiểu tam môn / Đẳng cấp khảo:</strong> Chọn 3 môn trong Lý, Hóa, Sinh, Sử, Địa, Chính trị, xếp hạng từ A+ xuống E.</li>
-                <li><strong>Nhịp thi cử dày đặc:</strong> Nguyệt khảo hàng tháng, Kỳ trung khảo, Tuần khảo cuối tuần cùng các buổi Tự học chiều muộn (Vãn tự tập) dưới áp lực giữ thứ hạng cho Phục Đán, Giao thông Thượng Hải, Đồng Tế.</li>
+                <li><span class="arrow-heart">⁀➴ ♡</span><strong>Đại tam môn (bắt buộc):</strong><br>Ngữ văn, Toán, Tiếng Anh (150 điểm/môn, riêng Tiếng Anh có kỳ Xuân khảo tháng Một).</li>
+                <li><span class="arrow-heart">⁀➴ ♡</span><strong>Tiểu tam môn / Đẳng cấp khảo:</strong><br>Chọn 3 môn trong Lý, Hóa, Sinh, Sử, Địa, Chính trị, xếp hạng từ A+ xuống E.</li>
+                <li><span class="arrow-heart">⁀➴ ♡</span><strong>Nhịp thi cử dày đặc:</strong><br>Nguyệt khảo hàng tháng, Kỳ trung khảo, Tuần khảo cuối tuần cùng các buổi Tự học chiều muộn (Vãn tự tập) dưới áp lực giữ thứ hạng cho Phục Đán, Giao thông Thượng Hải, Đồng Tế.</li>
               </ul>
             </article>
 
             <article class="detail-card frosted-card bar-azure">
-              <h3 class="detail-title">Không gian Chung cư &amp; Quán cà phê SÈVE</h3>
+              <h3 class="detail-title">𝜗ৎ Không gian Chung cư &amp; Quán cà phê SÈVE ౨ৎ</h3>
               <ul class="detail-list">
-                <li><strong>Khu chung cư Thượng Hải:</strong> Gia đình Bách và gia đình <code>{{user}}</code> sống cùng khu từ nhỏ, học chung từ tiểu học đến lớp 11; phòng Bách trên tầng 12 có khung cửa kính nhìn qua tán lá ngô đồng sang ban công ấm áp nhà bạn.</li>
-                <li><strong>Quán SÈVE Specialty Coffee &amp; Lounge:</strong> Quán cà phê sang trọng, yên tĩnh gần trường với khách nước ngoài lui tới. Bách làm thêm pha chế vào chiều muộn hoặc cuối tuần để tích góp quỹ riêng và tìm một khoảng thở yên bình sau giờ học.</li>
+                <li><span class="arrow-heart">⁀➴ ♡</span><strong>Khu chung cư Thượng Hải:</strong><br>Gia đình Bách và gia đình <code>{{user}}</code> sống cùng khu từ nhỏ, học chung từ tiểu học đến lớp 11.<br>Phòng Bách trên tầng 12 có khung cửa kính nhìn qua tán lá ngô đồng sang ban công ấm áp nhà bạn.</li>
+                <li><span class="arrow-heart">⁀➴ ♡</span><strong>Quán SÈVE Specialty Coffee &amp; Lounge:</strong><br>Quán cà phê sang trọng, yên tĩnh gần trường với khách nước ngoài lui tới.<br>Bách làm thêm pha chế vào chiều muộn hoặc cuối tuần để tích góp quỹ riêng và tìm một khoảng thở yên bình sau giờ học.</li>
               </ul>
             </article>
           </div>
@@ -1491,27 +1503,27 @@
         <div class="block-content">
           <div class="section-head">
             <div>
-              <div class="section-sub">SỰ KIỆN &amp; DẤU MỐC TƯƠNG TÁC</div>
-              <h2 class="section-title">Ba lần giao nhau giữa những ngày chưa thân</h2>
+              <div class="section-sub">𝜗ৎ SỰ KIỆN &amp; DẤU MỐC TƯƠNG TÁC ౨ৎ</div>
+              <h2 class="section-title">₊˚⊹ ᰔ Ba lần giao nhau giữa những ngày chưa thân</h2>
             </div>
-            <span class="pill p-ice">Biết mặt biết cửa nhà · Chưa kết bạn WeChat ở Turn 1</span>
+            <span class="pill p-ice">────୨ৎ──── Chưa kết bạn WeChat ở Turn 1</span>
           </div>
 
           <div class="events-3grid">
             <article class="event-card frosted-card bar-azure">
-              <span class="ev-num">01 // PHÒNG Y TẾ</span>
+              <span class="ev-num">⁀➴ ♡ 01 // PHÒNG Y TẾ</span>
               <h3 class="ev-title">Khoảnh khắc sau tấm rèm</h3>
               <p class="ev-text">Bạn bị ngã trong giờ thể dục làm trầy xước vết thương hở ở khuỷu tay nên xuống phòng y tế xin băng gạc lúc cô y tế vừa ra ngoài. Thấy bóng người bên trong nên im lặng đi vào; vì tấm rèm chỉ che một nửa nên vô tình thấy Bách đang cố với tay ra sau lưng dán vết thương hở. Bạn khẽ ho nhẹ hỏi băng gạc rồi mở miệng hỏi cậu có cần giúp không. Giúp dán băng xong, cả hai không nói với nhau thêm câu gì.</p>
             </article>
 
             <article class="event-card frosted-card bar-aqua">
-              <span class="ev-num">02 // LỄ TANG HAI THÁNG TRƯỚC</span>
+              <span class="ev-num">⁀➴ ♡ 02 // LỄ TANG HAI THÁNG TRƯỚC</span>
               <h3 class="ev-title">Buổi chiều u ám</h3>
               <p class="ev-text">Trong lễ tang mẹ của Bách hai tháng trước, mọi người đều nói bà qua đời vì bệnh nhưng giữa buổi lễ bạn thoáng nghe vài người xì xào. Bạn lặng lẽ ngồi xuống bên cạnh an ủi Bách và nhận ra ánh mắt màu xám tro pha lục nhạt của cậu ngày càng u ám, trầm lắng hơn.</p>
             </article>
 
             <article class="event-card frosted-card bar-azure">
-              <span class="ev-num">03 // TURN 1 · 16:20 CHIỀU THỨ SÁU</span>
+              <span class="ev-num">⁀➴ ♡ 03 // TURN 1 · 16:20 CHIỀU THỨ SÁU</span>
               <h3 class="ev-title">Chiếc bàn cuối cạnh cửa sổ</h3>
               <p class="ev-text">Tiết sinh hoạt lớp đầu mùa thu, nắng chiều rọi qua tán lá ngô đồng lên mái tóc đen mềm của Bách. Đợt đổi chỗ sau kỳ Nguyệt khảo đưa bạn về ngồi ngay cạnh cậu. Bách đứng dậy từ trước, tự nhiên đỡ lấy nửa chồng sách nặng đặt xuống mặt bàn vừa lau sạch bụi phấn, còn Lương Hân và Cao Viễn bàn trên quay xuống mỉm cười chào đón.</p>
             </article>
@@ -1527,50 +1539,95 @@
         <div class="block-content">
           <div class="section-head">
             <div>
-              <div class="section-sub">CƠ CHẾ NHẬP VAI &amp; MẪU HỒ SƠ KHỞI TẠO</div>
-              <h2 class="section-title">Tùy biến {{user}}, Lệnh &amp; Hồ sơ mẫu</h2>
+              <div class="section-sub">𝜗ৎ CƠ CHẾ NHẬP VAI &amp; MẪU HỒ SƠ KHỞI TẠO ౨ৎ</div>
+              <h2 class="section-title">₊˚⊹ ᰔ Tùy biến {{user}}, Lệnh &amp; Hồ sơ mẫu</h2>
             </div>
-            <span class="pill p-aqua">Xưng hô mặc định: Tớ - Cậu</span>
+            <span class="pill p-aqua">────୨ৎ──── Xưng hô mặc định: Tớ - Cậu</span>
           </div>
 
           <div class="play-2col">
             <div class="play-box frosted-card">
-              <span class="pill p-azure">CƠ CHẾ TÙY BIẾN &amp; LỆNH</span>
+              <span class="pill p-azure">𝜗ৎ LỆNH HỖ TRỢ &amp; CƠ CHẾ ౨ৎ</span>
               <div class="cmd-list">
                 <div class="cmd-chip">
-                  <b>Nhánh Nữ:</b> Nhóm bạn bàn trên cư xử tinh tế, chỉ khi nói chuyện thân hơn Lương Hân mới chủ động xin WeChat trước; Bách dịu dàng, lịch thiệp, che chở thầm lặng.
+                  <span class="arrow-heart">⁀➴ ♡</span><code>!tomtat</code> Xuất ngay <b>Ghi nhớ cốt truyện</b> tổng kết các diễn biến thực tế bạn đã trải qua.
                 </div>
                 <div class="cmd-chip">
-                  <b>Nhánh Nam (Top / Bot / Switch):</b> Cao Viễn thoải mái khoác vai xin mã QR WeChat vào nhóm ngay khi làm quen. Bách tự động thích ứng vị trí tương ứng (<i>Bot</i> nếu bạn chọn Top · <i>Top</i> nếu bạn chọn Bot · <i>Switch</i> nếu bạn chọn Switch) nhưng giữ 100% tính cách gốc.
+                  <span class="arrow-heart">⁀➴ ♡</span><code>!wechat</code> Xem điện thoại WeChat (chỉ hiện những người đã kết bạn; trang Khoảnh khắc của Bách cài đặt riêng tư 3 ngày gần nhất).
                 </div>
                 <div class="cmd-chip">
-                  <code>!tomtat</code> Xuất ngay <b>Biên bản ghi nhớ cốt truyện</b> tổng kết các diễn biến thực tế bạn đã trải qua.
-                </div>
-                <div class="cmd-chip">
-                  <code>!wechat</code> Xem điện thoại WeChat (chỉ hiện những người đã kết bạn; trang Khoảnh khắc của Bách cài đặt riêng tư 3 ngày gần nhất, sạch sẽ, không đăng than vãn).
+                  <span class="arrow-heart">⁀➴ ♡</span><b>Tùy biến linh hoạt:</b> Hỗ trợ chọn <b>Nữ</b> hoặc <b>Nam (Top / Bot / Switch)</b> — Doãn Bách tự động khớp vị trí tương ứng nhưng giữ 100% tính cách gốc.
                 </div>
               </div>
             </div>
 
             <div class="play-box frosted-card">
               <div class="template-head">
-                <span class="pill p-aqua">📋 MẪU HỒ SƠ {{USER}}</span>
+                <span class="pill p-aqua">𝜗ৎ MẪU HỒ SƠ {{USER}} ౨ৎ</span>
                 <button type="button" class="ui-btn btn-copy-sheet" id="btnCopy">📋 Copy mẫu</button>
               </div>
               <p class="template-note">Mẫu chỉ đọc — bấm Copy để mang sang khung chat bot điền đầy đủ thông tin trước khi bắt đầu:</p>
-              <pre class="template-code" id="templateBox">║ HỒ SƠ HỌC SINH &amp; GIA ĐÌNH — KHU CHUNG CƯ THƯỢNG HẢI ║
-- Họ và tên: [Tên của bạn]
-- Tuổi: 17 tuổi (Lớp 11-A1 / Cao nhị)
-- Giới tính &amp; Vị trí (Chọn 1 trong 2 nhánh dưới đây):
-  + [Nhánh 1 - NỮ]: Nữ
-  + [Nhánh 2 - NAM]: Nam — Vị trí của bạn: [Top / Bot / Switch]
-- Ngoại hình &amp; Khí chất: [Mô tả ngoại hình của bạn]
-- Tính cách: [Mô tả tính cách của bạn]
-- Học lực &amp; Tổ hợp môn tự chọn (Đẳng cấp khảo): Học sinh bình thường trong lớp trọng điểm | [Tổ hợp 3 môn của bạn]
-- Thiết lập Ba Mẹ của {{user}} (Hàng xóm lâu năm với nhà họ Doãn):
-  + Họ tên, Nghề nghiệp &amp; Ngoại hình Ba Mẹ: [Tự điền theo ý bạn]
-  + Không khí gia đình: Gia đình khá giả, ba mẹ cực kỳ tâm lý, luôn lắng nghe và không để con chịu thiệt.
-  + Thái độ với nhà họ Doãn &amp; Bách: Hai nhà biết nhau từ lâu. [Cảm nhận riêng trong lòng ba mẹ bạn nếu có], nhưng ngoài mặt luôn niềm nở, ấm áp với Bách và thường xuyên bảo bạn đem đồ ăn, quà cáp sang tặng nhà Bách.</pre>
+              <pre class="template-code" id="templateBox">₊˚⊹ ᰔ ────୨ৎ──── ᰔ ⊹˚₊
+║ HỒ SƠ HỌC SINH &amp; GIA ĐÌNH — KHU CHUNG CƯ THƯỢNG HẢI ║
+      ₊˚⊹ ᰔ ────୨ৎ──── ᰔ ⊹˚₊
+
+• Bạn chỉ cần điền vào phần trong ngoặc vuông [...] hoặc xóa đi những gợi ý không dùng tới.
+• Nếu mục nào bạn muốn để AI tự thiết lập hợp lý theo cốt truyện, chỉ cần ghi: [Tự động].
+
+────୨ৎ────
+
+𝜗ৎ I. THÔNG TIN CÁ NHÂN (HỌC SINH LỚP 11-A1) ౨ৎ
+
+⁀➴ ♡ Họ và tên: [Nhập họ tên nhân vật của bạn | VD: Lâm Hạ / Thẩm Tinh Vũ...]
+⁀➴ ♡ Tên gọi thân mật ở nhà (Nếu có): [Cách ba mẹ bạn hay gọi bạn]
+⁀➴ ♡ Tuổi &amp; Lớp: 17 tuổi — Học sinh lớp trọng điểm 11-A1 (Cao nhị / 高二)
+⁀➴ ♡ Giới tính &amp; Vị trí (Xóa nhánh không chọn hoặc đánh dấu X):
+   ▸ [Nhánh 1 - NỮ]: Nữ
+     (Lưu ý: Nhóm bạn bàn trên sẽ cư xử tế nhị, thân rồi Lương Hân mới chủ động xin WeChat; Doãn Bách sẽ che chở, dịu dàng như chàng trai đối với cô gái mình thương).
+   ▸ [Nhánh 2 - NAM]: Nam — Vị trí của bạn: [Chọn 1: Top / Bot / Switch]
+     (Lưu ý: Cậu bạn Cao Viễn sẽ khoác vai xin WeChat làm quen ngay; Doãn Bách sẽ tự động khớp vị trí tương ứng với bạn mà vẫn giữ nguyên khí chất lớp trưởng điềm tĩnh).
+
+⁀➴ ♡ Ngoại hình &amp; Khí chất:
+   • Chiều cao &amp; Vóc dáng: [VD: 1m63 nhỏ nhắn / 1m78 mảnh khảnh / 1m85 cao ráo...]
+   • Đường nét gương mặt &amp; Mái tóc: [Mô tả màu tóc, kiểu tóc, đôi mắt, làn da...]
+   • Khí chất &amp; Mùi hương đặc trưng: [VD: Trong trẻo, ấm áp, mùi hương đào ngọt / hương gỗ / sữa ấm...]
+
+⁀➴ ♡ Tính cách &amp; Thói quen nhỏ trên lớp:
+   • Tính cách: [VD: Hòa đồng nhưng tinh tế, ngoài lạnh trong nóng, hay mềm lòng...]
+   • Thói quen khi ngồi học: [VD: Hay chống cằm nhìn ra cửa sổ, hay gục bàn ngủ gật tiết chiều, hay quên mang bút...]
+
+────୨ৎ────
+
+𝜗ৎ II. HỌC TẬP &amp; SỞ THÍCH ĐỜI THƯỜNG ౨ৎ
+
+⁀➴ ♡ Học lực trong lớp trọng điểm 11-A1:
+   • Mức học lực chung: Học sinh bình thường trong lớp trọng điểm (Hoặc tự điền mức của bạn).
+   • Môn học thế mạnh &amp; Môn hơi yếu (Hay cần Lớp trưởng Bách giảng bài): [VD: Giỏi Ngữ văn nhưng hơi sợ Toán hình / Vật lý...]
+
+⁀➴ ♡ Tổ hợp 3 môn tự chọn (Đẳng cấp khảo — Mô hình 3+3 Thượng Hải):
+   • Tổ hợp của bạn: [Chọn 3 trong 6 môn: Lý, Hóa, Sinh, Sử, Địa, Chính trị]
+
+⁀➴ ♡ Sở thích &amp; Khẩu vị yêu thích (Để Bách âm thầm ghi nhớ):
+   • Đồ uống / Món ăn thích nhất: [VD: Trà sữa ấm ít đường, bánh ngọt vị dâu, đồ uống có bạc hà...]
+   • Điều bạn ghét hoặc sợ: [VD: Sợ tiếng sấm, ghét đồ quá đắng, dễ bị lạnh tay khi trời sang thu...]
+
+────୨ৎ────
+
+𝜗ৎ III. HỒ SƠ GIA ĐÌNH HÀNG XÓM (KHU CHUNG CƯ KHÁ GIẢ) ౨ৎ
+
+⁀➴ ♡ Vị trí căn hộ: Cùng khu chung cư cao cấp với căn hộ tầng 12 của nhà họ Doãn (Từ cửa sổ phòng Bách nhìn chéo qua sân nội khu rợp bóng cây ngô đồng là thấy ban công ấm áp của nhà bạn).
+⁀➴ ♡ Thông tin Ba &amp; Mẹ của bạn:
+   • Ba của bạn: [Họ tên, tuổi, nghề nghiệp &amp; tính cách | Hoặc ghi: Tự động]
+   • Mẹ của bạn: [Họ tên, tuổi, nghề nghiệp &amp; tính cách | Hoặc ghi: Tự động]
+
+⁀➴ ♡ Không khí gia đình (Mặc định cốt lõi):
+   • Gia đình khá giả, êm ấm. Ba mẹ cực kỳ tâm lý, tôn trọng con cái, luôn lắng nghe và không bao giờ để bạn phải chịu thiệt thòi.
+
+⁀➴ ♡ Thái độ của Ba Mẹ bạn với nhà họ Doãn &amp; Doãn Bách:
+   • Cảm nhận riêng trong lòng Ba Mẹ bạn về ông Doãn Chinh: [VD: Cảm thấy ông Doãn Chinh quá lạnh lùng, gia trưởng và khắt khe sau đám tang vợ, nên càng thương Bách hơn...]
+   • Thái độ với Doãn Bách: Ngoài mặt luôn vô cùng niềm nở, dịu dàng, coi Bách như con cháu trong nhà và thường xuyên chuẩn bị cặp lồng đồ ăn ngon, trái cây, quà bánh bảo bạn mang sang bấm chuông đưa cho Bách.
+
+      ₊˚⊹ ᰔ ────୨ৎ──── ᰔ ⊹˚₊</pre>
             </div>
           </div>
         </div>
@@ -1589,10 +1646,10 @@
         <div class="block-content">
           <div class="section-head">
             <div>
-              <div class="section-sub">HỒ SƠ NHÂN VẬT PHỤ ĐẦY ĐỦ</div>
-              <h2 class="section-title">Những người xung quanh Doãn Bách</h2>
+              <div class="section-sub">𝜗ৎ HỒ SƠ NHÂN VẬT PHỤ ĐẦY ĐỦ ౨ৎ</div>
+              <h2 class="section-title">₊˚⊹ ᰔ Những người xung quanh Doãn Bách</h2>
             </div>
-            <span class="pill p-azure">Lớp 11-A1 · Khu chung cư · Quán SÈVE</span>
+            <span class="pill p-azure">────୨ৎ──── Lớp 11-A1 · Chung cư · SÈVE</span>
           </div>
 
           <div class="npc-grid" id="npcGrid"></div>
@@ -1611,8 +1668,8 @@
         <div class="block-content">
           <div class="section-head">
             <div>
-              <div class="section-sub">RELATIONSHIP PINBOARD</div>
-              <h2 class="section-title">Sơ đồ nối dây mối quan hệ</h2>
+              <div class="section-sub">𝜗ৎ RELATIONSHIP PINBOARD ౨ৎ</div>
+              <h2 class="section-title">₊˚⊹ ᰔ Sơ đồ nối dây mối quan hệ</h2>
             </div>
             <button type="button" class="ui-btn btn-reset-board" id="btnResetBoard">↺ Hiện tất cả dây nối</button>
           </div>
@@ -1623,7 +1680,7 @@
               <span class="legend-dot"><i style="background:var(--aqua-spark);"></i> Bạn thân / Công việc SÈVE</span>
               <span class="legend-dot"><i style="background:var(--sky-azure);"></i> Hàng xóm / Lớp 11-A1</span>
             </div>
-            <span style="font-size:0.74rem; color:var(--text-muted);">* Chạm vào từng ghi chú để lọc dây nối riêng</span>
+            <span style="font-size:0.74rem; color:var(--text-muted);">⁀➴ ♡ Chạm vào từng ghi chú để lọc dây nối riêng</span>
           </div>
 
           <div class="board-canvas" id="boardCanvas">
@@ -1637,7 +1694,7 @@
                 <div class="node-thumb" data-thumb="bame">BM</div>
                 <div class="node-info">
                   <div class="node-title">Ba Mẹ {{user}}</div>
-                  <div class="node-note">Hàng xóm tầng 12 · Tâm lý, ấm áp</div>
+                  <div class="node-note">⁀➴ ♡ Hàng xóm tầng 12 · Tâm lý, ấm áp</div>
                 </div>
               </div>
 
@@ -1646,7 +1703,7 @@
                 <div class="node-thumb" data-thumb="chinh">尹征</div>
                 <div class="node-info">
                   <div class="node-title">Doãn Chinh</div>
-                  <div class="node-note">Bố Bách · GĐ Truyền thông</div>
+                  <div class="node-note">⁀➴ ♡ Bố Bách · GĐ Truyền thông</div>
                 </div>
               </div>
 
@@ -1655,7 +1712,7 @@
                 <div class="node-thumb" data-thumb="phuong">方</div>
                 <div class="node-info">
                   <div class="node-title">Thầy Phương</div>
-                  <div class="node-note">GVCN &amp; Dạy Toán 11-A1</div>
+                  <div class="node-note">⁀➴ ♡ GVCN &amp; Dạy Toán 11-A1</div>
                 </div>
               </div>
 
@@ -1665,7 +1722,7 @@
                 <div class="node-thumb" data-thumb="user">You</div>
                 <div class="node-info">
                   <div class="node-title">{{user}}</div>
-                  <div class="node-note">Hàng xóm · Bạn cùng bàn mới</div>
+                  <div class="node-note">⁀➴ ♡ Hàng xóm · Bạn cùng bàn mới</div>
                 </div>
               </div>
 
@@ -1674,7 +1731,7 @@
                 <div class="node-thumb" data-thumb="bach">尹柏</div>
                 <div class="node-info">
                   <div class="node-title">Doãn Bách</div>
-                  <div class="node-note">Lớp trưởng 11-A1 · Barista SÈVE</div>
+                  <div class="node-note">⁀➴ ♡ Lớp trưởng 11-A1 · Barista SÈVE</div>
                 </div>
               </div>
 
@@ -1683,7 +1740,7 @@
                 <div class="node-thumb" data-thumb="ngo">SÈVE</div>
                 <div class="node-info">
                   <div class="node-title">Quán SÈVE</div>
-                  <div class="node-note">Chị Ngô Thanh &amp; Tôn Minh</div>
+                  <div class="node-note">⁀➴ ♡ Chị Ngô Thanh &amp; Tôn Minh</div>
                 </div>
               </div>
 
@@ -1693,7 +1750,7 @@
                 <div class="node-thumb" data-thumb="han">梁欣</div>
                 <div class="node-info">
                   <div class="node-title">Lương Hân</div>
-                  <div class="node-note">Bàn trên · Nhà họ Lương</div>
+                  <div class="node-note">⁀➴ ♡ Bàn trên · Nhà họ Lương</div>
                 </div>
               </div>
 
@@ -1702,7 +1759,7 @@
                 <div class="node-thumb" data-thumb="vien">高远</div>
                 <div class="node-info">
                   <div class="node-title">Cao Viễn</div>
-                  <div class="node-note">Bàn trên · Bóng rổ · Nhà họ Cao</div>
+                  <div class="node-note">⁀➴ ♡ Bàn trên · Bóng rổ · Nhà họ Cao</div>
                 </div>
               </div>
 
@@ -1711,7 +1768,7 @@
                 <div class="node-thumb" data-thumb="vy">HS</div>
                 <div class="node-info">
                   <div class="node-title">Lớp &amp; Hội Học Sinh</div>
-                  <div class="node-note">Phạm Vỹ · Trương Mẫn · Lưu Khang · Tiểu Vũ</div>
+                  <div class="node-note">⁀➴ ♡ Phạm Vỹ · Trương Mẫn · Lưu Khang · Tiểu Vũ</div>
                 </div>
               </div>
             </div>
@@ -1724,7 +1781,8 @@
       <a id="mainSiteBottom" href="https://vennelwyn-del.github.io/Baoungdoinhau/" class="btn-home">
         ← Quay về Website chính (Báo Ứng Đời Nhau)
       </a>
-      <span>Doãn Bách · Lưu bút mùa thu lớp 11-A1 Thượng Hải 🫧</span>
+      <span class="deco-divider" style="margin:2px 0;">₊˚⊹ ᰔ ────୨ৎ──── ᰔ ⊹˚₊</span>
+      <span>Doãn Bách · Lưu bút mùa thu lớp 11-A1 Thượng Hải ⁀➴ ♡</span>
     </footer>
 
   </main>
@@ -1744,18 +1802,18 @@
       playUrl: "#",
       avatarSourceUrl: "#",
 
-      avatar: "./assets/doanbach.png",   // Ảnh Doãn Bách (Polaroid)
-      pageBg: "./assets/bg.jpg",         // Ảnh nền toàn trang
-      blockBg: "./assets/block-bg.jpg",  // 1 ảnh chung phủ mờ toàn bộ các khối block
+      avatar: "./assets/Chars/Doanbach/01.png", // Ảnh Doãn Bách (Polaroid)
+      pageBg: "./assets/Chars/Doanbach/01.png",                // Ảnh nền toàn trang
+      blockBg: "./assets/Chars/Doanbach/01.png",         // 1 ảnh chung phủ mờ toàn bộ các khối block
 
-      audioUrl: "./assets/bgm.mp3",      // File nhạc Radio
-      audioTitle: "Gió thu 11-A1",
+      audioUrl: "./assets/bgm.mp3",             // File nhạc Radio
+      audioTitle: "Gió thu",
 
       /* MỤC VOICE NHÂN VẬT */
       voices: [
         {
           id: "v1",
-          tag: "VOICE 01 · BÀN CUỐI CHIỀU THỨ SÁU",
+          tag: "⁀➴ ♡ VOICE 01 · BÀN CUỐI CHIỀU THỨ SÁU",
           title: "Đón bạn cùng bàn mới",
           duration: "0:09",
           audio: "./assets/voice-1.mp3",
@@ -1763,7 +1821,7 @@
         },
         {
           id: "v2",
-          tag: "VOICE 02 · ĐÁNH LẠC HƯỚNG DỊU DÀNG",
+          tag: "⁀➴ ♡ VOICE 02 · ĐÁNH LẠC HƯỚNG DỊU DÀNG",
           title: "Khi bạn hỏi thăm sắc mặt",
           duration: "0:08",
           audio: "./assets/voice-2.mp3",
@@ -1771,7 +1829,7 @@
         },
         {
           id: "v3",
-          tag: "VOICE 03 · QUÁN CÀ PHÊ SÈVE (ENGLISH)",
+          tag: "⁀➴ ♡ VOICE 03 · QUÁN CÀ PHÊ SÈVE (ENGLISH)",
           title: "Tại quầy pha chế cuối ngày",
           duration: "0:11",
           audio: "./assets/voice-3.mp3",
@@ -1779,7 +1837,7 @@
         },
         {
           id: "v4",
-          tag: "VOICE 04 · CHUNG CƯ TẦNG 12",
+          tag: "⁀➴ ♡ VOICE 04 · CHUNG CƯ TẦNG 12",
           title: "Nhận hộp đồ ăn từ nhà bạn",
           duration: "0:07",
           audio: "./assets/voice-4.mp3",
@@ -1794,17 +1852,17 @@
           name: "Lương Hân",
           hanzi: "梁欣",
           short: "梁欣",
-          role: "17 tuổi · Nữ · Bạn thân từ cấp 2 & Ngồi bàn trên",
-          img: "./assets/npc-luonghan.png",
-          desc: "Tiểu thư nhà họ Lương (gia đình giàu có, yêu chiều con), cao 1m67, dáng thon thả, tóc dài nâu trà uốn sóng kẹp bạc, đồng phục khoác cardigan len mỏng kem. Hướng ngoại, năng lượng sôi nổi, ngoại giao cực tốt và rất biết để ý sắc mặt người khác; là thanh mai trúc mã ở trọ chung căn hộ 2 ngủ 1 khách với Cao Viễn."
+          role: "⁀➴ ♡ 17 tuổi · Nữ · Bạn thân từ cấp 2 & Ngồi bàn trên",
+          img: "./assets/Chars/Doanbach/02.png",
+          desc: "Tiểu thư nhà họ Lương (gia đình giàu có, yêu chiều con), cao 1m67, dáng thon thả, tóc dài nâu trà uốn sóng kẹp bạc, đồng phục khoác cardigan len mỏng kem. Hướng ngoại, năng lượng sôi nổi, ngoại giao cực tốt và rất biết để ý sắc mặt người khác, là thanh mai trúc mã ở trọ chung căn hộ 2 ngủ 1 khách với Cao Viễn."
         },
         {
           id: "vien",
           name: "Cao Viễn",
           hanzi: "高远",
           short: "高远",
-          role: "17 tuổi · Nam · Bạn thân từ cấp 2 & Ngồi bàn trên",
-          img: "./assets/npc-caovien.png",
+          role: "⁀➴ ♡ 17 tuổi · Nam · Bạn thân từ cấp 2 & Ngồi bàn trên",
+          img: "./assets/Chars/Doanbach/03.png",
           desc: "Con trai nhà họ Cao (gia đình khá giả, bố mẹ cởi mở), cao 1m85, dáng cầu thủ bóng rổ khỏe khoắn, tóc đen cắt ngắn gọn, áo đồng phục khoác ngoài phông đen. Hướng ngoại, ấm áp nhưng cực kỳ tôn trọng bạn bè và biết ý; thanh mai trúc mã ở trọ chung với Lương Hân, hay rủ Bách đi chơi khuây khỏa."
         },
         {
@@ -1812,8 +1870,8 @@
           name: "Doãn Chinh",
           hanzi: "尹征",
           short: "尹征",
-          role: "46 tuổi · Nam · Bố của Doãn Bách",
-          img: "./assets/npc-doanchinh.png",
+          role: "⁀➴ ♡ 46 tuổi · Nam · Bố của Doãn Bách",
+          img: "./assets/Chars/Doanbach/04.png",
           desc: "Giám đốc cấp cao ngành Truyền thông tại Thượng Hải, cao 1m81, gương mặt góc cạnh nghiêm nghị, đeo kính gọng titan không viền, tóc chải gọn, mặc vest tối màu phẳng phiu. Trước mặt {{user}}, ba mẹ {{user}} và người ngoài luôn là một vị phụ huynh trí thức lịch thiệp, điềm đạm."
         },
         {
@@ -1821,8 +1879,8 @@
           name: "Ba Mẹ {{user}}",
           hanzi: "",
           short: "BM",
-          role: "Hàng xóm lâu năm cùng khu chung cư tầng 12",
-          img: "./assets/npc-bame.png",
+          role: "⁀➴ ♡ Hàng xóm lâu năm cùng khu chung cư tầng 12",
+          img: "",
           desc: "Gia đình khá giả, quen biết nhà họ Doãn từ lâu. Ba mẹ cực kỳ tâm lý, thương con, luôn lắng nghe và không để con chịu thiệt. Ngoài mặt luôn vô cùng niềm nở, dịu dàng ấm áp với Bách và thường xuyên bảo bạn mang đồ ăn, quà cáp sang tặng."
         },
         {
@@ -1830,8 +1888,8 @@
           name: "Thầy Phương",
           hanzi: "方老师",
           short: "方",
-          role: "42 tuổi · Nam · Giáo viên Toán kiêm Chủ nhiệm 11-A1",
-          img: "./assets/npc-thayphuong.png",
+          role: "⁀➴ ♡ 42 tuổi · Nam · Giáo viên Toán kiêm Chủ nhiệm 11-A1",
+          img: "./assets/Chars/Doanbach/05.png",
           desc: "Giáo viên nghiêm túc, công tâm, giữ kỷ luật lớp trọng điểm chặt chẽ và rất tin tưởng giao việc quản lý lớp, khoanh vùng ôn tập và thu bài thi Nguyệt khảo cho Lớp trưởng Doãn Bách."
         },
         {
@@ -1839,8 +1897,8 @@
           name: "Chị Ngô Thanh",
           hanzi: "吴青",
           short: "吴青",
-          role: "29 tuổi · Nữ · Chủ quán cà phê SÈVE",
-          img: "./assets/npc-chingo.png",
+          role: "⁀➴ ♡ 29 tuổi · Nữ · Chủ quán cà phê SÈVE",
+          img: "./assets/Chars/Doanbach/06.png",
           desc: "Chủ quán “SÈVE Specialty Coffee & Lounge” hiện đại, yên tĩnh gần trường với nhiều khách nước ngoài lui tới. Chị Ngô rất quý sự chăm chỉ, tỉ mỉ và khả năng giao tiếp tiếng Anh lưu loát của Bách."
         },
         {
@@ -1848,8 +1906,8 @@
           name: "Tôn Minh",
           hanzi: "孙明",
           short: "孙明",
-          role: "20 tuổi · Nam · Sinh viên làm thêm cùng ca tại SÈVE",
-          img: "./assets/npc-tonminh.png",
+          role: "⁀➴ ♡ 20 tuổi · Nam · Sinh viên làm thêm cùng ca tại SÈVE",
+          img: "./assets/Chars/Doanbach/07.png",
           desc: "Sinh viên làm thêm cùng ca pha chế với Bách tại quán SÈVE. Tính tình hòa đồng, hay trò chuyện và rất quý mến sự điềm tĩnh, chu đáo của Bách trong ca làm."
         },
         {
@@ -1857,8 +1915,8 @@
           name: "Trương Mẫn",
           hanzi: "张敏",
           short: "张敏",
-          role: "17 tuổi · Nữ · Ủy viên Học tập lớp 11-A1",
-          img: "./assets/npc-truongman.png",
+          role: "⁀➴ ♡ 17 tuổi · Nữ · Ủy viên Học tập lớp 11-A1",
+          img: "./assets/Chars/Doanbach/08.png",
           desc: "Đeo kính tròn, tóc ngắn ngang vai, tính tình cẩn thận. Thường xuyên xuống bàn cuối của Bách để đối chiếu danh sách bài tập và phát đề ôn tập Nguyệt khảo, Đẳng cấp khảo."
         },
         {
@@ -1866,8 +1924,8 @@
           name: "Lưu Khang",
           hanzi: "刘康",
           short: "刘康",
-          role: "17 tuổi · Nam · Bạn cùng lớp ngồi dãy giữa",
-          img: "./assets/npc-luukhang.png",
+          role: "⁀➴ ♡ 17 tuổi · Nam · Bạn cùng lớp ngồi dãy giữa",
+          img: "./assets/Chars/Doanbach/09.png",
           desc: "Tính tình xởi lởi, học giỏi môn Lý nhưng hơi yếu Tiếng Anh nên vào giờ ra chơi hay chạy sang bàn Bách và Cao Viễn để hỏi bài."
         },
         {
@@ -1875,8 +1933,8 @@
           name: "Hồ Tiểu Vũ",
           hanzi: "胡小雨",
           short: "小雨",
-          role: "16 tuổi · Nữ · Đàn em lớp 10 (Hội Học Sinh)",
-          img: "./assets/npc-tieuvu.png",
+          role: "⁀➴ ♡ 16 tuổi · Nữ · Đàn em lớp 10 (Hội Học Sinh)",
+          img: "./assets/Chars/Doanbach/10.png",
           desc: "Nhỏ nhắn, lễ phép, thi thoảng mang sổ kế hoạch hoạt động khối 10 lên lớp 11-A1 tìm “Đàn anh Doãn Bách” để xin chữ ký xác nhận."
         },
         {
@@ -1884,8 +1942,8 @@
           name: "Phạm Vỹ",
           hanzi: "范伟",
           short: "范伟",
-          role: "18 tuổi · Nam · Đàn anh lớp 12 (Chủ tịch Hội HS)",
-          img: "./assets/npc-phamvy.png",
+          role: "⁀➴ ♡ 18 tuổi · Nam · Đàn anh lớp 12 (Chủ tịch Hội HS)",
+          img: "./assets/Chars/Doanbach/11.png",
           desc: "Chững chạc, đang tập trung ôn thi Cao khảo năm cuối nhưng rất trọng dụng và tin tưởng giao phó nhiều công việc Hội Học Sinh cho Bách."
         }
       ]
@@ -1963,7 +2021,7 @@
       document.querySelectorAll(".voice-card").forEach((c) => {
         c.classList.remove("is-playing");
         const label = c.querySelector(".v-btn-text");
-        if (label) label.textContent = "Nghe";
+        if (label) label.textContent = "𝜗ৎ Nghe 𝜗ৎ";
       });
     }
 
@@ -1982,7 +2040,7 @@
             </div>
             <button type="button" class="voice-play-btn" data-vid="${v.id}">
               <span class="voice-wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
-              <span class="v-btn-text">Nghe</span>
+              <span class="v-btn-text">𝜗ৎ Nghe 𝜗ৎ</span>
             </button>
           </div>
           <p class="voice-line">${v.line}</p>
@@ -2108,7 +2166,7 @@
       { from: "node-bame", to: "node-user", label: "Hết mực thương con", color: "var(--aqua-spark)", dashed: false },
       { from: "node-bame", to: "node-chinh", label: "Hàng xóm lâu năm", color: "var(--sky-azure)", dashed: true },
       { from: "node-bame", to: "node-bach", label: "Hay gửi đồ ăn sang", color: "var(--aqua-spark)", dashed: false },
-      { from: "node-chinh", to: "node-bach", label: "Cha — Con (Tầng 12)", color: "var(--sky-deep)", dashed: false },
+      { from: "node-chinh", to: "node-bach", label: "Cha — Con", color: "var(--sky-deep)", dashed: false },
       { from: "node-phuong", to: "node-bach", label: "Tin tưởng giao việc lớp", color: "var(--sky-azure)", dashed: true },
       { from: "node-user", to: "node-bach", label: "Hàng xóm & Bạn cùng bàn", color: "var(--sky-deep)", dashed: false },
       { from: "node-bach", to: "node-seve", label: "Làm thêm pha chế", color: "var(--aqua-spark)", dashed: false },
@@ -2217,7 +2275,7 @@
     /* ===== SÁNG / TỐI ===== */
     const btnTheme = document.getElementById("btnTheme");
     function updateThemeLabel() {
-      btnTheme.textContent = document.body.classList.contains("dark-mode") ? "☀ Sáng" : "☾ Tối";
+      btnTheme.textContent = document.body.classList.contains("dark-mode") ? "♡ ̆̈ Sáng" : "☾ Tối";
     }
     if (localStorage.getItem("doanbach_theme") === "dark") {
       document.body.classList.add("dark-mode");
@@ -2228,22 +2286,6 @@
       document.body.classList.toggle("dark-mode");
       localStorage.setItem("doanbach_theme", document.body.classList.contains("dark-mode") ? "dark" : "light");
       updateThemeLabel();
-    });
-
-    /* ===== CHẾ ĐỘ CHỤP ẢNH ===== */
-    function toggleSnap(forceOff = false) {
-      if (forceOff) document.body.classList.remove("snap-mode");
-      else document.body.classList.toggle("snap-mode");
-
-      if (document.body.classList.contains("snap-mode")) {
-        showToast("Đã ẩn thanh công cụ để chụp ảnh!");
-      }
-      requestAnimationFrame(drawBoardWires);
-    }
-    document.getElementById("btnSnap").addEventListener("click", () => toggleSnap(false));
-    document.getElementById("btnExitSnap").addEventListener("click", () => toggleSnap(true));
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && document.body.classList.contains("snap-mode")) toggleSnap(true);
     });
 
     /* ===== COPY MẪU HỒ SƠ ===== */
