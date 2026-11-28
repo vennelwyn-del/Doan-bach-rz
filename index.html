@@ -2061,18 +2061,18 @@
           pauseBgmUI();
           stopActiveVoiceUI();
 
-          voiceAudio.src = vObj.audio;
-          activeVoiceId = vid;
+          voiceAudio.src = encodeURI(vObj.audio);
+          voiceAudio.load();
           const card = document.getElementById(`voice-card-${vid}`);
           card.classList.add("is-playing");
           card.querySelector(".v-btn-text").textContent = "Dừng";
 
           try {
             await voiceAudio.play();
-          } catch {
-            stopActiveVoiceUI();
-            showToast(`Chưa có file âm thanh tại ${vObj.audio}`);
-          }
+          } catch (err) {
+        stopActiveVoiceUI();
+        showToast(`Lỗi (${err.name}): ${vObj.audio}`);
+        }
         });
       });
     }
