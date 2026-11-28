@@ -1805,7 +1805,7 @@
       pageBg: "./assets/Chars/Doanbach/01.png",                // Ảnh nền toàn trang
       blockBg: "./assets/Chars/Doanbach/01.png",         // 1 ảnh chung phủ mờ toàn bộ các khối block
 
-      audio: "./assets/Chars/Doanbach/马也.mp3",             // File nhạc Radio
+      audioUrl: "./assets/Chars/Doanbach/biendaovaem.mp3",             // File nhạc Radio
       audioTitle: "Biển Đảo Và Em - Mã Dã (马也)",
 
       /* MỤC VOICE NHÂN VẬT */
@@ -2089,8 +2089,8 @@
 
     /* ===== RADIO ĐĨA XOAY ===== */
     audioLabel.textContent = `Radio · ${CHAR_CONFIG.audioTitle || "BGM"}`;
-    if (CHAR_CONFIG.audioUrl) bgmAudio.src = CHAR_CONFIG.audioUrl;
-
+    const bgmSrc = CHAR_CONFIG.audioUrl || CHAR_CONFIG.audio;
+    if (bgmSrc) bgmAudio.src = encodeURI(bgmSrc);
     bgmAudio.addEventListener("error", () => {
       hasBgmError = true;
       pauseBgmUI();
