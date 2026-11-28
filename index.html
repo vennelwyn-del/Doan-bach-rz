@@ -3,94 +3,52 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Doãn Bách (尹柏) · Scrapbook 11-A1</title>
+  <title>Doãn Bách (尹柏) · SÈVE &amp; 11-A1 Dossier</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=Dancing+Script:wght@600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
       /* BẢNG MÀU GỐC: VERANDA - SKY CLOUD - LYCHEE - MELON - CUPID */
       --veranda: #6BB1AD;
-      --veranda-deep: #397D79;
+      --veranda-deep: #2F736F;
       --sky-cloud: #A7BCBD;
       --lychee: #EDECDB;
       --melon: #E5A9A9;
       --cupid: #E6748E;
-      --cupid-deep: #C24663;
+      --cupid-deep: #BD425F;
 
-      --paper-bg: #F6F4EA;
-      --paper-card: rgba(255, 254, 249, 0.90);
-      --band-bg: rgba(167, 188, 189, 0.34);
-      --gingham-1: rgba(107, 177, 173, 0.16);
-      --gingham-2: rgba(229, 169, 169, 0.14);
-      --line-soft: rgba(107, 177, 173, 0.34);
-      --stamp-paper: #FFFFFF;
+      /* CHẾ ĐỘ SÁNG (CONCEPT NƯỚC & PHA CHẾ) */
+      --bg-base: #ECECE0;
+      --glass-surface: rgba(250, 250, 244, 0.84);
+      --glass-card: rgba(255, 255, 252, 0.78);
+      --scrim-card: rgba(237, 236, 219, 0.83);
+      --line-hair: rgba(107, 177, 173, 0.30);
+      --line-rose: rgba(230, 116, 142, 0.30);
 
-      --text-main: #203133;
-      --text-muted: #516668;
-      --topbar-bg: rgba(246, 244, 234, 0.88);
-      --scrim-card: rgba(246, 244, 234, 0.84);
-      --grad-accent: linear-gradient(135deg, #6BB1AD 0%, #E5A9A9 55%, #E6748E 100%);
-      --grad-title: linear-gradient(135deg, #397D79 0%, #6BB1AD 45%, #E6748E 100%);
-      --shadow-soft: 0 14px 34px rgba(45, 76, 75, 0.10);
+      --text-main: #1C2D2F;
+      --text-muted: #506668;
+      --topbar-bg: rgba(237, 236, 219, 0.84);
+      --grad-liquid: linear-gradient(135deg, #6BB1AD 0%, #A7BCBD 35%, #E5A9A9 72%, #E6748E 100%);
+      --grad-title: linear-gradient(135deg, #2F736F 0%, #6BB1AD 48%, #E6748E 100%);
+      --shadow-soft: 0 20px 50px rgba(34, 62, 62, 0.10);
     }
 
-    /* TÔNG MÀU PHỤ: SKY BLUE SCRAPBOOK (GIỐNG ẢNH MẪU HÀN QUỐC) */
-    body.sky-theme {
-      --veranda: #7FA7C9;
-      --veranda-deep: #4A78A3;
-      --sky-cloud: #B7CEE3;
-      --lychee: #F4F7FA;
-      --melon: #A6C3DE;
-      --cupid: #6893BD;
-      --cupid-deep: #416C96;
-
-      --paper-bg: #F3F6FA;
-      --paper-card: rgba(255, 255, 255, 0.92);
-      --band-bg: rgba(166, 195, 222, 0.36);
-      --gingham-1: rgba(127, 167, 201, 0.16);
-      --gingham-2: rgba(183, 206, 227, 0.16);
-      --line-soft: rgba(127, 167, 201, 0.36);
-
-      --text-main: #24374A;
-      --text-muted: #587088;
-      --topbar-bg: rgba(243, 246, 250, 0.88);
-      --scrim-card: rgba(245, 248, 252, 0.85);
-      --grad-accent: linear-gradient(135deg, #6893BD 0%, #96BAE0 100%);
-      --grad-title: linear-gradient(135deg, #3F6B94 0%, #6893BD 55%, #8CB4DA 100%);
-    }
-
-    /* CHẾ ĐỘ TỐI */
     body.dark-mode {
-      --paper-bg: #101A1D;
-      --paper-card: rgba(20, 33, 37, 0.90);
-      --band-bg: rgba(107, 177, 173, 0.16);
-      --gingham-1: rgba(107, 177, 173, 0.10);
-      --gingham-2: rgba(229, 169, 169, 0.08);
-      --line-soft: rgba(107, 177, 173, 0.28);
-      --stamp-paper: #1D3035;
+      --bg-base: #0E181A;
+      --glass-surface: rgba(17, 29, 32, 0.86);
+      --glass-card: rgba(22, 37, 41, 0.80);
+      --scrim-card: rgba(14, 24, 26, 0.84);
+      --line-hair: rgba(107, 177, 173, 0.24);
+      --line-rose: rgba(229, 169, 169, 0.24);
 
       --text-main: #EDECDB;
       --text-muted: #A7BCBD;
-      --veranda-deep: #7EC9C5;
-      --cupid-deep: #F192A8;
-      --topbar-bg: rgba(16, 26, 29, 0.88);
-      --scrim-card: rgba(16, 26, 29, 0.84);
-      --grad-title: linear-gradient(135deg, #6BB1AD 0%, #EDECDB 50%, #E6748E 100%);
-      --shadow-soft: 0 18px 42px rgba(0, 0, 0, 0.45);
-    }
-
-    body.dark-mode.sky-theme {
-      --paper-bg: #111822;
-      --paper-card: rgba(22, 31, 44, 0.90);
-      --stamp-paper: #223044;
-      --text-main: #EEF3F8;
-      --text-muted: #A4B7CB;
-      --veranda-deep: #8FB8E0;
-      --cupid-deep: #9FC4E8;
-      --topbar-bg: rgba(17, 24, 34, 0.88);
-      --scrim-card: rgba(17, 24, 34, 0.84);
-      --grad-title: linear-gradient(135deg, #8FB8E0 0%, #EEF3F8 60%, #7AA5D1 100%);
+      --veranda-deep: #80CBC7;
+      --cupid-deep: #F08CA3;
+      --topbar-bg: rgba(14, 24, 26, 0.86);
+      --grad-title: linear-gradient(135deg, #6BB1AD 0%, #EDECDB 52%, #E6748E 100%);
+      --shadow-soft: 0 22px 54px rgba(0, 0, 0, 0.45);
     }
 
     * {
@@ -107,28 +65,29 @@
 
     body {
       font-family: "EB Garamond", Georgia, serif;
-      background-color: var(--paper-bg);
+      background-color: var(--bg-base);
       color: var(--text-main);
       font-size: 17px;
-      line-height: 1.55;
+      line-height: 1.56;
       overflow-x: hidden;
       min-height: 100vh;
       min-height: 100dvh;
-      padding-bottom: env(safe-area-inset-bottom);
+      padding-bottom: calc(84px + env(safe-area-inset-bottom));
       transition: background-color 0.25s ease, color 0.25s ease;
     }
 
-    /* ===== LỚP NỀN TOÀN TRANG (TỐI ƯU MƯỢT TRÊN IOS & ANDROID) ===== */
+    /* ===== NỀN NƯỚC & ÁNH NẮNG PHA LÊ (TỐI ƯU IOS / ANDROID) ===== */
     .page-bg-fixed {
       position: fixed;
       inset: 0;
       z-index: -3;
       pointer-events: none;
       background:
-        radial-gradient(circle at 10% 10%, rgba(107, 177, 173, 0.28) 0%, transparent 45%),
-        radial-gradient(circle at 90% 16%, rgba(230, 116, 142, 0.22) 0%, transparent 45%),
-        radial-gradient(circle at 80% 85%, rgba(229, 169, 169, 0.26) 0%, transparent 45%),
-        var(--paper-bg);
+        radial-gradient(ellipse at 12% 14%, rgba(107, 177, 173, 0.36) 0%, transparent 48%),
+        radial-gradient(ellipse at 88% 12%, rgba(230, 116, 142, 0.26) 0%, transparent 45%),
+        radial-gradient(ellipse at 78% 82%, rgba(229, 169, 169, 0.32) 0%, transparent 50%),
+        radial-gradient(ellipse at 18% 86%, rgba(167, 188, 189, 0.34) 0%, transparent 48%),
+        var(--bg-base);
     }
 
     .page-bg-img {
@@ -138,46 +97,19 @@
       height: 100%;
       object-fit: cover;
       opacity: 0;
-      transition: opacity 0.35s ease;
+      transition: opacity 0.4s ease;
     }
-    .page-bg-img.loaded { opacity: 0.42; }
+    .page-bg-img.loaded { opacity: 0.48; }
 
-    /* Họa tiết giấy kẻ caro nhẹ kiểu Korean Scrapbook */
-    .page-paper-weave {
+    /* Hiệu ứng gợn ánh nước nhẹ ở nền */
+    .water-caustics {
       position: fixed;
       inset: 0;
       z-index: -2;
       pointer-events: none;
-      background-image:
-        linear-gradient(to right, var(--gingham-1) 1px, transparent 1px),
-        linear-gradient(to bottom, var(--gingham-2) 1px, transparent 1px);
-      background-size: 22px 22px;
-    }
-
-    /* Hạt hiệu ứng rơi (nhẹ, dùng GPU transform3d) */
-    .leaves-layer {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      overflow: hidden;
-      z-index: 0;
-    }
-    body.no-particles .leaves-layer { display: none; }
-
-    .leaf {
-      position: absolute;
-      top: -8%;
-      font-size: 1.05rem;
-      opacity: 0.45;
-      will-change: transform;
-      animation: fallLeaf linear infinite;
-    }
-
-    @keyframes fallLeaf {
-      0% { transform: translate3d(0, -8vh, 0) rotate(0deg); opacity: 0; }
-      15% { opacity: 0.52; }
-      85% { opacity: 0.46; }
-      100% { transform: translate3d(40px, 108dvh, 0) rotate(260deg); opacity: 0; }
+      background:
+        radial-gradient(circle at 25% 30%, rgba(255, 255, 255, 0.22) 0%, transparent 32%),
+        radial-gradient(circle at 75% 65%, rgba(107, 177, 173, 0.14) 0%, transparent 36%);
     }
 
     /* ===== TOP BAR ===== */
@@ -186,17 +118,17 @@
       top: 0;
       z-index: 70;
       width: 100%;
-      padding: 9px clamp(10px, 3.2vw, 40px);
-      padding-top: max(9px, env(safe-area-inset-top));
+      padding: 10px clamp(12px, 3.5vw, 44px);
+      padding-top: max(10px, env(safe-area-inset-top));
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 8px;
+      gap: 10px;
       flex-wrap: wrap;
       background: var(--topbar-bg);
-      -webkit-backdrop-filter: blur(10px);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--line-soft);
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line-hair);
       font-family: "Be Vietnam Pro", sans-serif;
     }
 
@@ -204,21 +136,21 @@
       text-decoration: none;
       display: inline-flex;
       align-items: center;
-      gap: 6px;
+      gap: 7px;
       font-size: 0.78rem;
-      font-weight: 700;
-      padding: 7px 13px;
+      font-weight: 600;
+      padding: 7px 14px;
       border-radius: 999px;
-      background: var(--grad-accent);
+      background: linear-gradient(135deg, var(--veranda-deep), var(--veranda));
       color: #fff;
-      box-shadow: 0 4px 12px rgba(107, 177, 173, 0.28);
       white-space: nowrap;
+      box-shadow: 0 4px 14px rgba(107, 177, 173, 0.26);
     }
 
     .top-controls {
       display: flex;
       align-items: center;
-      gap: 6px;
+      gap: 7px;
       flex-wrap: wrap;
     }
 
@@ -227,38 +159,33 @@
       font-size: 0.74rem;
       font-weight: 600;
       min-height: 34px;
-      padding: 5px 11px;
+      padding: 6px 12px;
       border-radius: 999px;
-      border: 1px solid var(--line-soft);
-      background: var(--paper-card);
+      border: 1px solid var(--line-hair);
+      background: var(--glass-card);
       color: var(--text-main);
       cursor: pointer;
       display: inline-flex;
       align-items: center;
-      gap: 5px;
+      gap: 6px;
       white-space: nowrap;
-      transition: transform 0.15s ease, background 0.2s ease, color 0.2s ease;
+      transition: all 0.18s ease;
     }
 
     .ui-btn:hover {
-      background: var(--grad-accent);
+      border-color: var(--veranda);
+      background: var(--veranda);
       color: #fff;
-      border-color: transparent;
     }
 
     .ui-btn.is-playing {
-      background: var(--grad-accent);
+      background: linear-gradient(135deg, var(--veranda), var(--cupid));
       color: #fff;
       border-color: transparent;
     }
 
-    .eq-bars {
-      display: inline-flex;
-      align-items: flex-end;
-      gap: 2px;
-      height: 10px;
-    }
-    .eq-bars span { width: 2.5px; height: 4px; background: currentColor; border-radius: 2px; }
+    .eq-bars { display: inline-flex; align-items: flex-end; gap: 2px; height: 10px; }
+    .eq-bars span { width: 2px; height: 4px; background: currentColor; border-radius: 2px; }
     .is-playing .eq-bars span { animation: eqBounce 0.65s ease-in-out infinite alternate; }
     .is-playing .eq-bars span:nth-child(2) { animation-delay: 0.2s; }
     .is-playing .eq-bars span:nth-child(3) { animation-delay: 0.4s; }
@@ -268,15 +195,15 @@
     .media-drawer {
       display: none;
       width: 100%;
-      padding: 11px clamp(10px, 3.2vw, 40px);
+      padding: 11px clamp(12px, 3.5vw, 44px);
       background: var(--topbar-bg);
-      border-bottom: 1px solid var(--line-soft);
+      border-bottom: 1px solid var(--line-hair);
       font-family: "Be Vietnam Pro", sans-serif;
     }
     .media-drawer.open { display: block; }
 
     .media-drawer-inner {
-      max-width: 1320px;
+      max-width: 1340px;
       margin: 0 auto;
       display: flex;
       align-items: center;
@@ -289,28 +216,22 @@
 
     .media-select {
       font-family: "Be Vietnam Pro", sans-serif;
-      font-size: 0.78rem;
+      font-size: 0.77rem;
       min-height: 36px;
-      padding: 6px 11px;
+      padding: 6px 12px;
       border-radius: 999px;
-      border: 1px solid var(--line-soft);
-      background: var(--paper-card);
+      border: 1px solid var(--line-hair);
+      background: var(--glass-card);
       color: var(--text-main);
     }
 
-    .sr-file {
-      position: absolute;
-      width: 1px;
-      height: 1px;
-      opacity: 0;
-      pointer-events: none;
-    }
+    .sr-file { position: absolute; width: 1px; height: 1px; opacity: 0; pointer-events: none; }
 
-    /* ===== THANH CHUYỂN TAB ===== */
+    /* ===== TAB NAVIGATION ===== */
     .tab-bar-wrap {
-      max-width: 1320px;
-      margin: 14px auto 0;
-      padding: 0 clamp(10px, 3.2vw, 40px);
+      max-width: 1340px;
+      margin: 16px auto 0;
+      padding: 0 clamp(12px, 3.5vw, 44px);
       font-family: "Be Vietnam Pro", sans-serif;
     }
 
@@ -318,33 +239,29 @@
       display: inline-flex;
       flex-wrap: wrap;
       gap: 6px;
-      padding: 6px;
-      border-radius: 16px;
-      background: var(--paper-card);
-      border: 1px solid var(--line-soft);
-      box-shadow: 0 6px 20px rgba(45, 76, 75, 0.07);
+      padding: 5px;
+      border-radius: 14px;
+      background: var(--glass-surface);
+      border: 1px solid var(--line-hair);
     }
 
     .tab-btn {
-      font-family: "Be Vietnam Pro", sans-serif;
-      font-size: 0.8rem;
+      font-family: inherit;
+      font-size: 0.79rem;
       font-weight: 600;
       min-height: 36px;
-      padding: 7px 15px;
-      border-radius: 11px;
+      padding: 7px 16px;
+      border-radius: 10px;
       border: none;
       background: transparent;
       color: var(--text-muted);
       cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
     }
 
     .tab-btn.active {
-      background: var(--grad-accent);
+      background: linear-gradient(135deg, var(--veranda), var(--cupid));
       color: #fff;
-      box-shadow: 0 5px 14px rgba(107, 177, 173, 0.28);
+      box-shadow: 0 4px 14px rgba(107, 177, 173, 0.25);
     }
 
     /* ===== MAIN SHELL ===== */
@@ -352,21 +269,21 @@
       position: relative;
       z-index: 2;
       width: 100%;
-      padding: 14px clamp(10px, 3.2vw, 40px) 52px;
+      padding: 14px clamp(12px, 3.5vw, 44px) 24px;
     }
 
-    .tab-panel { display: none; max-width: 1320px; margin: 0 auto; }
+    .tab-panel { display: none; max-width: 1340px; margin: 0 auto; }
     .tab-panel.active { display: block; animation: fadeTab 0.22s ease; }
-    @keyframes fadeTab { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes fadeTab { from { opacity: 0; transform: translateY(4px); } to { opacity: 1; transform: translateY(0); } }
 
-    /* ===== KHUNG SCRAPBOOK CHUNG (CÓ ẢNH MỜ NỀN BLOCK) ===== */
-    .scrapbook-sheet {
+    /* ===== GLASS PANEL & ẢNH MỜ NỀN BLOCK ===== */
+    .glass-panel {
       position: relative;
       overflow: hidden;
-      border-radius: 20px;
-      border: 1.5px solid var(--line-soft);
+      border-radius: 18px;
+      border: 1px solid var(--line-hair);
       box-shadow: var(--shadow-soft);
-      background: var(--paper-card);
+      background: var(--glass-surface);
     }
 
     .block-bg-layer {
@@ -374,7 +291,7 @@
       inset: 0;
       background-size: cover;
       background-position: center;
-      filter: blur(14px) saturate(1.1);
+      filter: blur(16px) saturate(1.08);
       transform: scale(1.08);
       z-index: 0;
       pointer-events: none;
@@ -392,79 +309,50 @@
 
     .block-content { position: relative; z-index: 2; }
 
-    /* DẢI GINGHAM TRANG TRÍ ĐẦU TRANG KIỂU KOREAN DESIGN */
-    .gingham-header {
-      padding: 10px 18px;
-      text-align: center;
-      font-family: "Be Vietnam Pro", sans-serif;
-      font-size: 0.78rem;
-      font-weight: 700;
-      letter-spacing: 0.14em;
+    /* ===== HEADER STRIP CONCEPT NƯỚC / SÈVE ===== */
+    .menu-header-strip {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding: 12px clamp(18px, 3vw, 34px);
+      border-bottom: 1px solid var(--line-hair);
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.71rem;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--veranda-deep);
-      border-bottom: 1.5px solid var(--line-soft);
-      background-color: var(--band-bg);
-      background-image:
-        repeating-linear-gradient(45deg, rgba(255,255,255,0.22) 0 10px, transparent 10px 20px),
-        repeating-linear-gradient(-45deg, rgba(255,255,255,0.22) 0 10px, transparent 10px 20px);
+      background: linear-gradient(90deg, rgba(107, 177, 173, 0.14), rgba(237, 236, 219, 0.25), rgba(229, 169, 169, 0.16));
     }
 
-    /* ===== HERO SCRAPBOOK (TAB 1) ===== */
+    /* ===== TAB 1: HERO PROFILE ===== */
     .hero-body {
-      padding: clamp(18px, 3.2vw, 38px);
+      padding: clamp(20px, 3.2vw, 38px);
       display: grid;
-      grid-template-columns: minmax(250px, 320px) minmax(0, 1fr);
-      gap: clamp(22px, 3.8vw, 44px);
-      align-items: center;
-      position: relative;
+      grid-template-columns: minmax(260px, 335px) minmax(0, 1fr);
+      gap: clamp(24px, 4vw, 48px);
+      align-items: start;
     }
 
-    /* Nơ ruy băng kẻ caro góc phải */
-    .cute-bow {
-      position: absolute;
-      top: 16px;
-      right: 20px;
-      width: 64px;
-      height: 44px;
-      pointer-events: none;
-      opacity: 0.92;
-    }
+    /* KHUNG ẢNH HIỆN ĐẠI + BLOCK NHỎ GẦN NHƯ TRONG SUỐT GẮN LINK ẢNH */
+    .portrait-wrap { min-width: 0; }
 
-    /* KHUNG TEM THƯ RĂNG CƯA (PEARL LACE BORDER) */
-    .stamp-wrap {
-      position: relative;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
-    .stamp-frame {
-      position: relative;
-      width: 100%;
-      padding: 10px;
-      background-color: var(--stamp-paper);
-      background-clip: padding-box;
-      border: 7px dotted var(--stamp-paper);
-      border-radius: 6px;
-      box-shadow: 0 14px 30px rgba(45, 76, 75, 0.14);
-      transform: rotate(-1.2deg);
-      transition: transform 0.25s ease;
-    }
-    .stamp-frame:hover { transform: rotate(0deg); }
-
-    .portrait-inner {
+    .portrait-frame {
       position: relative;
       width: 100%;
       aspect-ratio: 3 / 4;
-      border-radius: 5px;
+      border-radius: 14px;
       overflow: hidden;
-      background: linear-gradient(155deg, rgba(107, 177, 173, 0.26), rgba(237, 236, 219, 0.8), rgba(229, 169, 169, 0.34));
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      box-shadow: 0 18px 36px rgba(32, 49, 51, 0.14);
+      background: linear-gradient(155deg, rgba(107, 177, 173, 0.30), rgba(237, 236, 219, 0.85), rgba(229, 169, 169, 0.34));
       display: flex;
       align-items: center;
       justify-content: center;
     }
 
-    .portrait-inner img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .portrait-frame img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
     .portrait-fallback {
       display: none;
@@ -472,7 +360,7 @@
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 18px;
+      padding: 20px;
       gap: 8px;
       color: var(--text-muted);
       font-family: "Be Vietnam Pro", sans-serif;
@@ -489,65 +377,108 @@
       -webkit-text-fill-color: transparent;
     }
 
-    .source-badge {
+    /* BLOCK NHỎ GẦN NHƯ TRONG SUỐT TRÊN MỖI ẢNH */
+    .img-link-overlay {
       position: absolute;
-      bottom: 8px;
-      right: 8px;
+      left: 10px;
+      right: 10px;
+      bottom: 10px;
+      padding: 6px 11px;
+      border-radius: 9px;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.36);
+      -webkit-backdrop-filter: blur(7px);
+      backdrop-filter: blur(7px);
+      color: #ffffff;
+      text-shadow: 0 1px 4px rgba(15, 26, 28, 0.55);
       font-family: "Be Vietnam Pro", sans-serif;
-      font-size: 0.68rem;
-      font-weight: 600;
-      padding: 4px 10px;
-      border-radius: 999px;
-      background: rgba(20, 34, 36, 0.74);
-      color: #fff;
+      font-size: 0.70rem;
+      font-weight: 500;
       text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      z-index: 4;
+      transition: background 0.2s ease;
     }
 
-    .polaroid-caption {
-      font-family: "Dancing Script", cursive;
-      font-size: 1.32rem;
-      margin-top: 12px;
-      color: var(--text-main);
-      text-align: center;
+    .img-link-overlay:hover {
+      background: rgba(255, 255, 255, 0.28);
+    }
+
+    .img-link-overlay.is-empty {
+      color: rgba(255, 255, 255, 0.88);
+    }
+
+    /* SIGNATURE DRINK CARD DƯỚI ẢNH */
+    .tasting-mini-card {
+      margin-top: 14px;
+      padding: 13px 15px;
+      border-radius: 12px;
+      background: var(--glass-card);
+      border: 1px solid var(--line-hair);
+    }
+
+    .tasting-mini-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.68rem;
+      color: var(--veranda-deep);
+      margin-bottom: 5px;
+    }
+
+    .tasting-mini-title {
+      font-family: "EB Garamond", serif;
+      font-size: 1.15rem;
+      font-weight: 700;
+    }
+
+    .tasting-mini-desc {
+      font-family: "Be Vietnam Pro", sans-serif;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      margin-top: 3px;
     }
 
     .palette-strip {
       display: flex;
       align-items: center;
-      justify-content: center;
       gap: 7px;
-      margin-top: 8px;
+      margin-top: 10px;
     }
     .swatch {
-      width: 18px;
-      height: 18px;
+      width: 16px;
+      height: 16px;
       border-radius: 50%;
-      border: 2px solid #fff;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.14);
+      border: 1.5px solid rgba(255, 255, 255, 0.85);
+      box-shadow: 0 2px 5px rgba(0,0,0,0.12);
     }
 
-    /* THÔNG TIN EB GARAMOND BÊN PHẢI */
+    /* CỘT PHẢI: PROFILE DIỆN MẠO CHI TIẾT */
     .hero-info { min-width: 0; }
 
-    .pill-row {
+    .badge-strip {
       display: flex;
       flex-wrap: wrap;
-      gap: 6px;
+      gap: 7px;
       margin-bottom: 10px;
       font-family: "Be Vietnam Pro", sans-serif;
     }
 
     .pill {
-      font-size: 0.7rem;
+      font-size: 0.70rem;
       font-weight: 600;
-      padding: 4px 10px;
+      padding: 4px 11px;
       border-radius: 999px;
       display: inline-block;
     }
-    .p-veranda { background: rgba(107, 177, 173, 0.22); color: var(--veranda-deep); border: 1px solid rgba(107, 177, 173, 0.45); }
-    .p-sky     { background: rgba(167, 188, 189, 0.26); color: var(--text-main); border: 1px solid rgba(167, 188, 189, 0.50); }
-    .p-melon   { background: rgba(229, 169, 169, 0.28); color: var(--cupid-deep); border: 1px solid rgba(229, 169, 169, 0.55); }
-    .p-cupid   { background: rgba(230, 116, 142, 0.20); color: var(--cupid-deep); border: 1px solid rgba(230, 116, 142, 0.45); }
+    .p-veranda { background: rgba(107, 177, 173, 0.18); color: var(--veranda-deep); border: 1px solid rgba(107, 177, 173, 0.42); }
+    .p-sky     { background: rgba(167, 188, 189, 0.22); color: var(--text-main); border: 1px solid rgba(167, 188, 189, 0.45); }
+    .p-melon   { background: rgba(229, 169, 169, 0.24); color: var(--cupid-deep); border: 1px solid rgba(229, 169, 169, 0.50); }
+    .p-cupid   { background: rgba(230, 116, 142, 0.16); color: var(--cupid-deep); border: 1px solid rgba(230, 116, 142, 0.40); }
 
     .hero-title-row {
       display: flex;
@@ -559,9 +490,9 @@
 
     .hero-name {
       font-family: "EB Garamond", serif;
-      font-size: clamp(2.5rem, 4.8vw, 3.85rem);
+      font-size: clamp(2.4rem, 4.6vw, 3.7rem);
       font-weight: 700;
-      line-height: 1.14;
+      line-height: 1.12;
       padding: 2px 0;
       background: var(--grad-title);
       -webkit-background-clip: text;
@@ -571,204 +502,151 @@
 
     .hero-hanzi {
       font-family: "EB Garamond", serif;
-      font-size: clamp(1.3rem, 2.2vw, 1.85rem);
+      font-size: clamp(1.3rem, 2.2vw, 1.8rem);
       color: var(--text-muted);
       font-weight: 600;
     }
 
     .hero-role {
-      font-size: 1.02rem;
+      font-size: 1.04rem;
       color: var(--text-muted);
-      margin-bottom: 12px;
       font-style: italic;
-    }
-
-    .quote-note {
-      padding: 12px 16px;
-      border-radius: 12px;
-      background: linear-gradient(120deg, rgba(107, 177, 173, 0.14), rgba(229, 169, 169, 0.18));
-      border-left: 3.5px solid var(--cupid);
-      font-family: "EB Garamond", serif;
-      font-style: italic;
-      font-size: 1.16rem;
-      line-height: 1.48;
       margin-bottom: 14px;
     }
 
-    .stats-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 9px;
-      margin-bottom: 13px;
-      font-family: "Be Vietnam Pro", sans-serif;
+    .quote-glass {
+      padding: 13px 16px;
+      border-radius: 12px;
+      background: linear-gradient(125deg, rgba(107, 177, 173, 0.13), rgba(229, 169, 169, 0.16));
+      border-left: 3px solid var(--veranda);
+      font-family: "EB Garamond", serif;
+      font-style: italic;
+      font-size: 1.15rem;
+      line-height: 1.48;
+      margin-bottom: 16px;
     }
 
-    .stat-card {
-      background: var(--paper-card);
-      border: 1px solid var(--line-soft);
-      border-radius: 11px;
-      padding: 9px 12px;
-      display: flex;
-      align-items: center;
-      gap: 9px;
+    /* HỒ SƠ DIỆN MẠO & THÔNG SỐ CHI TIẾT */
+    .spec-heading {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.71rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--veranda-deep);
+      margin-bottom: 8px;
+    }
+
+    .profile-spec-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .spec-card {
+      background: var(--glass-card);
+      border: 1px solid var(--line-hair);
+      border-radius: 12px;
+      padding: 11px 14px;
       min-width: 0;
     }
 
-    .stat-ico {
-      width: 32px;
-      height: 32px;
-      border-radius: 9px;
-      display: grid;
-      place-items: center;
-      font-size: 0.96rem;
-      flex-shrink: 0;
+    .spec-card.full { grid-column: 1 / -1; }
+
+    .spec-label {
+      font-family: "Be Vietnam Pro", sans-serif;
+      font-size: 0.67rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--veranda-deep);
+      margin-bottom: 3px;
+      display: block;
     }
 
-    .stat-k { display: block; font-size: 0.65rem; text-transform: uppercase; color: var(--text-muted); }
-    .stat-v { font-size: 0.81rem; font-weight: 600; color: var(--text-main); word-break: break-word; }
+    .spec-value {
+      font-size: 0.99rem;
+      color: var(--text-main);
+      line-height: 1.46;
+    }
 
-    .tags-colorful {
+    .tags-row {
       display: flex;
       flex-wrap: wrap;
       gap: 6px;
       margin-bottom: 13px;
       font-family: "Be Vietnam Pro", sans-serif;
     }
-    .tag-c { font-size: 0.72rem; font-weight: 500; padding: 3px 10px; border-radius: 999px; }
 
-    .hero-bottom-row {
+    .hero-footer-bar {
       display: grid;
       grid-template-columns: minmax(0, 1fr) auto;
-      gap: 10px;
+      gap: 12px;
       align-items: center;
       font-family: "Be Vietnam Pro", sans-serif;
     }
 
-    .warn-pill {
-      padding: 9px 13px;
+    .warn-glass {
+      padding: 10px 14px;
       border-radius: 11px;
-      background: rgba(230, 116, 142, 0.13);
-      border: 1px solid rgba(230, 116, 142, 0.34);
+      background: rgba(230, 116, 142, 0.11);
+      border: 1px solid var(--line-rose);
       font-size: 0.76rem;
     }
-    .warn-pill b { color: var(--cupid-deep); font-family: "JetBrains Mono", monospace; }
+    .warn-glass b { color: var(--cupid-deep); font-family: "JetBrains Mono", monospace; }
 
     .cta-play {
       text-decoration: none;
-      padding: 10px 18px;
+      padding: 11px 20px;
       border-radius: 999px;
-      background: var(--grad-accent);
+      background: linear-gradient(135deg, var(--veranda), var(--cupid));
       color: #fff;
       font-weight: 700;
       font-size: 0.82rem;
-      box-shadow: 0 8px 18px rgba(230, 116, 142, 0.25);
       white-space: nowrap;
-      text-align: center;
+      box-shadow: 0 8px 20px rgba(107, 177, 173, 0.25);
     }
 
-    /* ===== DẢI 3 VÒNG TRÒN NGUYỆT QUẾ GIỮA TRANG (KIỂU KOREAN DESIGN) ===== */
-    .wreath-band {
-      background: var(--band-bg);
-      border-top: 1.5px solid var(--line-soft);
-      border-bottom: 1.5px solid var(--line-soft);
-      padding: 18px 20px;
-      text-align: center;
+    /* WAVE DIVIDER CONCEPT NƯỚC */
+    .water-wave-sep {
+      width: 100%;
+      height: 22px;
+      display: block;
+      opacity: 0.55;
     }
 
-    .wreath-row {
+    /* ===== PHẦN 2: 3 TÌNH TIẾT TƯƠNG TÁC ===== */
+    .section-block {
+      margin-top: 22px;
+      padding: clamp(18px, 3vw, 32px);
+    }
+
+    .section-head {
       display: flex;
-      justify-content: center;
-      align-items: center;
-      gap: clamp(18px, 5vw, 56px);
+      align-items: flex-end;
+      justify-content: space-between;
       flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 16px;
     }
 
-    .wreath-btn {
-      background: none;
-      border: none;
-      cursor: pointer;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 6px;
-      color: var(--text-main);
-      font-family: "Be Vietnam Pro", sans-serif;
-      transition: transform 0.2s ease;
-    }
-    .wreath-btn:hover { transform: translateY(-3px); }
-
-    .wreath-circle {
-      width: 78px;
-      height: 78px;
-      border-radius: 50%;
-      border: 3px solid var(--stamp-paper);
-      box-shadow: 0 0 0 2px var(--veranda), 0 8px 18px rgba(0, 0, 0, 0.10);
-      background: var(--paper-card);
-      display: grid;
-      place-items: center;
-      font-size: 1.9rem;
-      position: relative;
-      overflow: hidden;
-    }
-    .wreath-btn.active .wreath-circle {
-      box-shadow: 0 0 0 3px var(--cupid), 0 10px 22px rgba(230, 116, 142, 0.26);
-    }
-
-    .wreath-label { font-size: 0.74rem; font-weight: 600; color: var(--text-main); }
-
-    .wreath-note-pop {
-      margin: 12px auto 0;
-      max-width: 660px;
-      padding: 8px 16px;
-      border-radius: 999px;
-      background: var(--paper-card);
-      border: 1px dashed var(--line-soft);
-      font-family: "EB Garamond", serif;
-      font-style: italic;
-      font-size: 1.05rem;
-      color: var(--text-main);
-    }
-
-    /* ===== PHẦN DƯỚI VỚI NHÃN DỌC XOAY 90 ĐỘ (REELS / INSTASTORY / FEED STYLE) ===== */
-    .editorial-grid {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .ed-row {
-      display: grid;
-      grid-template-columns: 46px minmax(0, 1fr);
-      border-bottom: 1.5px solid var(--line-soft);
-    }
-    .ed-row:last-child { border-bottom: none; }
-
-    .ed-rail {
-      border-right: 1.5px solid var(--line-soft);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 16px 4px;
-      background: rgba(255, 255, 255, 0.22);
-    }
-
-    .ed-rail span {
-      writing-mode: vertical-rl;
-      transform: rotate(180deg);
-      font-family: "Be Vietnam Pro", sans-serif;
-      font-size: 0.72rem;
-      font-weight: 700;
-      letter-spacing: 0.22em;
+    .section-eyebrow {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.71rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
       text-transform: uppercase;
       color: var(--veranda-deep);
-      white-space: nowrap;
     }
 
-    .ed-body {
-      padding: clamp(16px, 2.8vw, 28px);
-      min-width: 0;
+    .section-title {
+      font-family: "EB Garamond", serif;
+      font-size: clamp(1.6rem, 2.8vw, 2.15rem);
+      font-weight: 700;
+      line-height: 1.15;
     }
 
-    /* 3 SỰ KIỆN */
     .events-3grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -776,10 +654,10 @@
     }
 
     .event-card {
-      background: var(--paper-card);
-      border: 1px solid var(--line-soft);
+      background: var(--glass-card);
+      border: 1px solid var(--line-hair);
       border-radius: 14px;
-      padding: 16px;
+      padding: 18px;
       position: relative;
       overflow: hidden;
     }
@@ -788,7 +666,7 @@
       content: "";
       position: absolute;
       top: 0; left: 0; right: 0;
-      height: 4px;
+      height: 3px;
     }
     .bar-veranda::before { background: var(--veranda); }
     .bar-melon::before   { background: var(--melon); }
@@ -798,178 +676,130 @@
       font-family: "JetBrains Mono", monospace;
       font-size: 0.69rem;
       font-weight: 600;
-      margin-bottom: 4px;
+      color: var(--veranda-deep);
+      margin-bottom: 5px;
       display: block;
     }
-    .ev-title { font-family: "EB Garamond", serif; font-size: 1.22rem; font-weight: 700; margin-bottom: 5px; }
-    .ev-text { font-size: 0.98rem; color: var(--text-muted); line-height: 1.5; }
+    .ev-title { font-family: "EB Garamond", serif; font-size: 1.24rem; font-weight: 700; margin-bottom: 6px; }
+    .ev-text  { font-size: 0.99rem; color: var(--text-muted); line-height: 1.5; }
 
-    /* INSTASTORY / WECHAT ARCH WINDOW + STICKER */
-    .story-split {
-      display: grid;
-      grid-template-columns: minmax(0, 1.15fr) minmax(240px, 310px);
-      gap: 22px;
-      align-items: center;
-    }
-
-    .story-quote-area {
-      position: relative;
-      padding: 10px 6px;
-    }
-
-    .cute-sticker-cam {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-top: 12px;
-      font-family: "Be Vietnam Pro", sans-serif;
-      font-size: 0.74rem;
-      color: var(--text-muted);
-    }
-
-    /* KHUNG VÒM CỬA SỔ ĐẶC TRƯNG CỦA ẢNH MẪU */
-    .arch-window {
-      border-radius: 170px 170px 14px 14px;
-      border: 3px solid var(--stamp-paper);
-      box-shadow: 0 12px 26px rgba(45, 76, 75, 0.14);
-      background: linear-gradient(170deg, var(--band-bg), var(--paper-card));
-      padding: 24px 18px 18px;
-      text-align: center;
-      position: relative;
-    }
-
-    .arch-header {
-      font-family: "Be Vietnam Pro", sans-serif;
-      font-size: 0.68rem;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--veranda-deep);
-      margin-bottom: 10px;
-    }
-
-    .wechat-toggle-row {
-      display: inline-flex;
-      gap: 4px;
-      padding: 3px;
-      border-radius: 999px;
-      background: var(--paper-card);
-      border: 1px solid var(--line-soft);
-      margin-bottom: 12px;
-      font-family: "Be Vietnam Pro", sans-serif;
-    }
-
-    .wc-btn {
-      font-family: inherit;
-      font-size: 0.68rem;
-      font-weight: 600;
-      padding: 4px 10px;
-      border-radius: 999px;
-      border: none;
-      background: transparent;
-      color: var(--text-muted);
-      cursor: pointer;
-    }
-    .wc-btn.active { background: var(--grad-accent); color: #fff; }
-
-    .wechat-card-inner {
-      background: var(--paper-card);
-      border: 1px solid var(--line-soft);
-      border-radius: 12px;
-      padding: 12px;
-      font-family: "Be Vietnam Pro", sans-serif;
-      font-size: 0.75rem;
-      color: var(--text-main);
-    }
-
-    /* SYSTEM: LỆNH + BUILDER HỒ SƠ {{USER}} */
-    .play-2col {
+    /* ===== PHẦN 3: BẢNG LỆNH CÓ COPY & HỒ SƠ CHI TIẾT USER ===== */
+    .system-2col {
       display: grid;
       grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.25fr);
       gap: 18px;
     }
 
-    .play-box {
-      background: var(--paper-card);
-      border: 1px solid var(--line-soft);
+    .sys-box {
+      background: var(--glass-card);
+      border: 1px solid var(--line-hair);
       border-radius: 14px;
-      padding: 16px 18px;
+      padding: 18px 20px;
       min-width: 0;
     }
 
-    .cmd-list {
+    .cmd-table {
       display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
+      flex-direction: column;
+      gap: 9px;
       margin-top: 12px;
       font-family: "Be Vietnam Pro", sans-serif;
     }
 
-    .cmd-chip {
-      font-size: 0.75rem;
-      padding: 6px 11px;
-      border-radius: 9px;
-      background: var(--paper-bg);
-      border: 1px solid var(--line-soft);
+    .cmd-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 11px;
+      background: var(--glass-surface);
+      border: 1px solid var(--line-hair);
     }
-    .cmd-chip code { font-family: "JetBrains Mono", monospace; font-weight: 600; color: var(--cupid-deep); }
 
-    /* MINI PROFILE BUILDER */
+    .cmd-info { min-width: 0; }
+    .cmd-code {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--cupid-deep);
+      display: block;
+    }
+    .cmd-desc { font-size: 0.74rem; color: var(--text-muted); margin-top: 2px; }
+
+    .btn-mini-copy {
+      font-family: "Be Vietnam Pro", sans-serif;
+      font-size: 0.70rem;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--line-hair);
+      background: var(--glass-card);
+      color: var(--text-main);
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .btn-mini-copy:hover { background: var(--veranda); color: #fff; border-color: transparent; }
+
+    .sys-note-box {
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px dashed var(--line-hair);
+      font-family: "Be Vietnam Pro", sans-serif;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+
+    /* CHI TIẾT HỒ SƠ ĐIỀN XONG COPY USER */
     .builder-form {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 8px;
-      margin-bottom: 12px;
+      gap: 9px;
+      margin: 12px 0;
       font-family: "Be Vietnam Pro", sans-serif;
     }
 
-    .b-field {
-      display: flex;
-      flex-direction: column;
-      gap: 3px;
-      min-width: 0;
-    }
+    .b-field { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
     .b-field.full { grid-column: 1 / -1; }
 
     .b-field label {
-      font-size: 0.68rem;
+      font-size: 0.67rem;
       font-weight: 600;
       color: var(--text-muted);
       text-transform: uppercase;
+      letter-spacing: 0.04em;
     }
 
     .b-input {
       width: 100%;
       font-family: "Be Vietnam Pro", sans-serif;
-      font-size: 0.78rem;
-      padding: 7px 10px;
-      border-radius: 8px;
-      border: 1px solid var(--line-soft);
-      background: var(--paper-bg);
+      font-size: 0.77rem;
+      padding: 8px 10px;
+      border-radius: 9px;
+      border: 1px solid var(--line-hair);
+      background: var(--glass-surface);
       color: var(--text-main);
       outline: none;
     }
-    .b-input:focus { border-color: var(--cupid); }
+    .b-input:focus { border-color: var(--veranda); }
 
-    .subj-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 5px;
-    }
-
+    .subj-pills { display: flex; flex-wrap: wrap; gap: 5px; }
     .subj-pill {
       font-family: "Be Vietnam Pro", sans-serif;
       font-size: 0.71rem;
       font-weight: 600;
       padding: 4px 10px;
       border-radius: 999px;
-      border: 1px solid var(--line-soft);
-      background: var(--paper-bg);
+      border: 1px solid var(--line-hair);
+      background: var(--glass-surface);
       color: var(--text-muted);
       cursor: pointer;
     }
     .subj-pill.active {
-      background: var(--grad-accent);
+      background: linear-gradient(135deg, var(--veranda), var(--cupid));
       color: #fff;
       border-color: transparent;
     }
@@ -979,26 +809,26 @@
       align-items: center;
       justify-content: space-between;
       gap: 8px;
-      margin-bottom: 8px;
+      margin-bottom: 6px;
       font-family: "Be Vietnam Pro", sans-serif;
     }
 
     .template-code {
       font-family: "JetBrains Mono", monospace;
-      font-size: 0.72rem;
-      line-height: 1.54;
+      font-size: 0.71rem;
+      line-height: 1.56;
       white-space: pre-wrap;
       overflow-wrap: anywhere;
       word-break: break-word;
-      padding: 12px 13px;
+      padding: 13px 14px;
       border-radius: 10px;
-      background: var(--paper-bg);
-      border: 1px dashed var(--line-soft);
+      background: var(--glass-surface);
+      border: 1px dashed var(--line-hair);
       color: var(--text-main);
     }
 
-    /* ===== TAB 2: HỒ SƠ NPC ===== */
-    .npc-body-wrap { padding: clamp(16px, 3vw, 28px); }
+    /* ===== TAB 2: HỒ SƠ NPC (CÓ BLOCK LINK TRONG SUỐT TRÊN TỪNG ẢNH) ===== */
+    .npc-wrap { padding: clamp(18px, 3vw, 32px); }
 
     .npc-filter-row {
       display: flex;
@@ -1014,12 +844,12 @@
       font-weight: 600;
       padding: 6px 13px;
       border-radius: 999px;
-      border: 1px solid var(--line-soft);
-      background: var(--paper-card);
+      border: 1px solid var(--line-hair);
+      background: var(--glass-card);
       color: var(--text-muted);
       cursor: pointer;
     }
-    .filter-btn.active { background: var(--grad-accent); color: #fff; border-color: transparent; }
+    .filter-btn.active { background: linear-gradient(135deg, var(--veranda), var(--cupid)); color: #fff; border-color: transparent; }
 
     .npc-grid {
       display: grid;
@@ -1028,35 +858,43 @@
     }
 
     .npc-card {
-      background: var(--paper-card);
-      border: 1px solid var(--line-soft);
-      border-radius: 16px;
+      background: var(--glass-card);
+      border: 1px solid var(--line-hair);
+      border-radius: 14px;
       padding: 14px;
       display: flex;
-      gap: 13px;
+      gap: 14px;
       align-items: flex-start;
       min-width: 0;
       cursor: pointer;
       transition: transform 0.2s ease, border-color 0.2s ease;
     }
-    .npc-card:hover { transform: translateY(-2px); border-color: var(--cupid); }
+    .npc-card:hover { transform: translateY(-2px); border-color: var(--veranda); }
     .npc-card.hidden-item { display: none; }
 
     .npc-avatar-box {
-      width: 78px;
+      width: 96px;
       aspect-ratio: 3 / 4;
-      border-radius: 8px;
+      border-radius: 10px;
       overflow: hidden;
       flex-shrink: 0;
-      border: 4px dotted var(--stamp-paper);
-      background: linear-gradient(145deg, rgba(107, 177, 173, 0.25), rgba(229, 169, 169, 0.30));
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      background: linear-gradient(145deg, rgba(107, 177, 173, 0.28), rgba(229, 169, 169, 0.30));
       display: flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.09);
+      position: relative;
     }
-
     .npc-avatar-box img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+    .npc-avatar-box .img-link-overlay {
+      left: 5px;
+      right: 5px;
+      bottom: 5px;
+      padding: 3px 6px;
+      font-size: 0.58rem;
+      border-radius: 6px;
+    }
 
     .npc-fallback {
       display: none;
@@ -1064,26 +902,26 @@
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 4px;
+      padding: 6px 6px 26px;
     }
-    .npc-fallback span { font-family: "EB Garamond", serif; font-size: 1.45rem; font-weight: 700; color: var(--veranda-deep); }
+    .npc-fallback span { font-family: "EB Garamond", serif; font-size: 1.5rem; font-weight: 700; color: var(--veranda-deep); }
     .npc-fallback small { font-family: "Be Vietnam Pro", sans-serif; font-size: 0.56rem; color: var(--text-muted); }
 
     .npc-body { min-width: 0; flex: 1; }
     .npc-name { font-family: "EB Garamond", serif; font-size: 1.24rem; font-weight: 700; line-height: 1.15; }
     .npc-hanzi { font-size: 0.92rem; font-weight: 500; color: var(--text-muted); margin-left: 4px; }
-    .npc-meta { font-family: "Be Vietnam Pro", sans-serif; font-size: 0.7rem; color: var(--veranda-deep); font-weight: 600; margin: 3px 0 5px; }
-    .npc-desc { font-size: 0.94rem; color: var(--text-muted); line-height: 1.46; }
+    .npc-meta { font-family: "Be Vietnam Pro", sans-serif; font-size: 0.70rem; color: var(--veranda-deep); font-weight: 600; margin: 3px 0 6px; }
+    .npc-desc { font-size: 0.95rem; color: var(--text-muted); line-height: 1.46; }
 
-    /* MODAL CHI TIẾT NPC */
+    /* MODAL NPC */
     .npc-modal {
       display: none;
       position: fixed;
       inset: 0;
       z-index: 150;
-      background: rgba(16, 28, 30, 0.58);
-      -webkit-backdrop-filter: blur(6px);
-      backdrop-filter: blur(6px);
+      background: rgba(14, 24, 26, 0.62);
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
       align-items: center;
       justify-content: center;
       padding: 16px;
@@ -1091,33 +929,31 @@
     .npc-modal.open { display: flex; }
 
     .npc-modal-card {
-      max-width: 480px;
+      max-width: 460px;
       width: 100%;
-      background: var(--paper-bg);
-      border: 2px solid var(--line-soft);
-      border-radius: 20px;
-      padding: 22px;
-      box-shadow: 0 24px 50px rgba(0, 0, 0, 0.25);
+      background: var(--bg-base);
+      border: 1px solid var(--line-hair);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 24px 54px rgba(0, 0, 0, 0.3);
       position: relative;
       text-align: center;
     }
 
     .modal-close {
       position: absolute;
-      top: 12px;
-      right: 12px;
-      width: 32px;
-      height: 32px;
+      top: 12px; right: 12px;
+      width: 32px; height: 32px;
       border-radius: 50%;
-      border: 1px solid var(--line-soft);
-      background: var(--paper-card);
+      border: 1px solid var(--line-hair);
+      background: var(--glass-card);
       color: var(--text-main);
       font-weight: 700;
       cursor: pointer;
     }
 
     /* ===== TAB 3: SƠ ĐỒ NỐI DÂY ===== */
-    .board-wrap { padding: clamp(16px, 3vw, 28px); }
+    .board-wrap { padding: clamp(18px, 3vw, 32px); }
 
     .board-toolbar {
       display: flex;
@@ -1129,23 +965,23 @@
       font-family: "Be Vietnam Pro", sans-serif;
     }
 
-    .board-legend { display: flex; flex-wrap: wrap; gap: 9px; font-size: 0.72rem; color: var(--text-muted); }
+    .board-legend { display: flex; flex-wrap: wrap; gap: 10px; font-size: 0.72rem; color: var(--text-muted); }
     .legend-dot { display: inline-flex; align-items: center; gap: 5px; }
     .legend-dot i { width: 15px; height: 3px; border-radius: 3px; display: inline-block; }
 
     .board-canvas {
       position: relative;
       padding: 26px 18px;
-      border-radius: 16px;
-      border: 1.5px dashed var(--line-soft);
-      background-color: var(--paper-bg);
-      background-image: radial-gradient(var(--line-soft) 1.2px, transparent 1.2px);
+      border-radius: 14px;
+      border: 1px dashed var(--line-hair);
+      background-color: var(--glass-card);
+      background-image: radial-gradient(var(--line-hair) 1px, transparent 1px);
       background-size: 20px 20px;
       overflow: hidden;
     }
 
     .wires-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 1; }
-    .wire-path { fill: none; stroke-width: 2.4; stroke-linecap: round; transition: opacity 0.22s ease, stroke-width 0.22s ease; }
+    .wire-path { fill: none; stroke-width: 2.2; stroke-linecap: round; transition: opacity 0.22s ease, stroke-width 0.22s ease; }
     .wire-path.dashed { stroke-dasharray: 6 5; }
     .wire-path.dimmed { opacity: 0.14; }
     .wire-path.active { stroke-width: 3.4; opacity: 1; }
@@ -1156,14 +992,13 @@
       position: absolute;
       transform: translate(-50%, -50%);
       font-family: "Be Vietnam Pro", sans-serif;
-      font-size: 0.66rem;
+      font-size: 0.65rem;
       font-weight: 600;
       padding: 2px 8px;
       border-radius: 999px;
-      background: var(--paper-card);
+      background: var(--glass-surface);
       color: var(--text-main);
-      border: 1px solid var(--line-soft);
-      box-shadow: 0 3px 9px rgba(0, 0, 0, 0.08);
+      border: 1px solid var(--line-hair);
       white-space: nowrap;
     }
     .wire-tag.dimmed { opacity: 0.14; }
@@ -1180,11 +1015,11 @@
 
     .board-node {
       position: relative;
-      background: var(--paper-card);
-      border: 1.5px solid var(--line-soft);
-      border-radius: 13px;
-      padding: 14px 12px 11px;
-      box-shadow: 0 8px 20px rgba(32, 49, 51, 0.09);
+      background: var(--glass-surface);
+      border: 1px solid var(--line-hair);
+      border-radius: 12px;
+      padding: 13px 12px 11px;
+      box-shadow: 0 8px 20px rgba(32, 49, 51, 0.08);
       cursor: pointer;
       display: flex;
       align-items: center;
@@ -1193,20 +1028,20 @@
       transition: transform 0.2s ease, opacity 0.22s ease;
     }
     .board-node:hover { transform: translateY(-2px); }
-    .board-node.center-node { border: 2px solid var(--cupid); }
-    .board-node.dimmed { opacity: 0.34; }
-    .board-node.focused { border-color: var(--cupid); box-shadow: 0 0 0 3px rgba(230, 116, 142, 0.22); }
+    .board-node.center-node { border: 2px solid var(--veranda); }
+    .board-node.dimmed { opacity: 0.32; }
+    .board-node.focused { border-color: var(--cupid); box-shadow: 0 0 0 3px rgba(230, 116, 142, 0.20); }
 
     .pin-dot {
       position: absolute;
-      top: -7px;
+      top: -6px;
       left: 50%;
       transform: translateX(-50%);
-      width: 13px;
-      height: 13px;
+      width: 11px;
+      height: 11px;
       border-radius: 50%;
       border: 2px solid #fff;
-      box-shadow: 0 2px 5px rgba(0,0,0,0.22);
+      box-shadow: 0 2px 5px rgba(0,0,0,0.20);
     }
 
     .node-thumb {
@@ -1215,15 +1050,15 @@
       border-radius: 50%;
       overflow: hidden;
       flex-shrink: 0;
-      border: 2px solid var(--veranda);
-      background: var(--grad-accent);
+      border: 1.5px solid var(--veranda);
+      background: var(--grad-liquid);
       display: flex;
       align-items: center;
       justify-content: center;
       font-family: "EB Garamond", serif;
       font-weight: 700;
       color: #fff;
-      font-size: 0.98rem;
+      font-size: 0.96rem;
     }
     .node-thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
@@ -1231,41 +1066,200 @@
     .node-title { font-family: "EB Garamond", serif; font-size: 1.08rem; font-weight: 700; line-height: 1.15; }
     .node-note { font-family: "Be Vietnam Pro", sans-serif; font-size: 0.69rem; color: var(--text-muted); margin-top: 2px; line-height: 1.3; }
 
-    /* Hộp tóm tắt dây nối khi bấm node (tiện cho màn hình nhỏ iOS/Android) */
     .board-focus-detail {
       display: none;
       margin-top: 14px;
       padding: 12px 15px;
-      border-radius: 12px;
-      background: var(--paper-card);
-      border: 1px solid var(--line-soft);
+      border-radius: 11px;
+      background: var(--glass-card);
+      border: 1px solid var(--line-hair);
       font-family: "Be Vietnam Pro", sans-serif;
-      font-size: 0.78rem;
+      font-size: 0.77rem;
     }
     .board-focus-detail.show { display: block; }
+
+    /* ===== NÚT GHI ÂM CHẠY NHỎ BÊN DƯỚI & KHUNG THOẠI GIỌNG NÓI CHAR ===== */
+    .voice-dock {
+      position: fixed;
+      left: 50%;
+      bottom: max(14px, env(safe-area-inset-bottom));
+      transform: translateX(-50%);
+      z-index: 110;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      width: min(560px, calc(100vw - 24px));
+      pointer-events: none;
+    }
+
+    .voice-transcript-card {
+      display: none;
+      width: 100%;
+      pointer-events: auto;
+      padding: 16px 18px;
+      border-radius: 16px;
+      background: var(--topbar-bg);
+      -webkit-backdrop-filter: blur(18px);
+      backdrop-filter: blur(18px);
+      border: 1px solid var(--line-hair);
+      box-shadow: 0 20px 44px rgba(14, 24, 26, 0.24);
+      animation: slideUpVoice 0.22s ease;
+    }
+    .voice-transcript-card.open { display: block; }
+
+    @keyframes slideUpVoice {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .vt-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+      font-family: "Be Vietnam Pro", sans-serif;
+    }
+
+    .vt-title {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--veranda-deep);
+      display: flex;
+      align-items: center;
+      gap: 7px;
+    }
+
+    .vt-quote {
+      font-family: "EB Garamond", serif;
+      font-style: italic;
+      font-size: 1.12rem;
+      line-height: 1.48;
+      color: var(--text-main);
+      margin-bottom: 10px;
+    }
+
+    .vt-progress-track {
+      width: 100%;
+      height: 4px;
+      border-radius: 4px;
+      background: var(--line-hair);
+      overflow: hidden;
+      margin-bottom: 9px;
+    }
+
+    .vt-progress-fill {
+      width: 0%;
+      height: 100%;
+      background: linear-gradient(90deg, var(--veranda), var(--cupid));
+      transition: width 0.2s linear;
+    }
+
+    .vt-controls {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.70rem;
+      color: var(--text-muted);
+    }
+
+    /* THANH GHI ÂM MINI CHẠY NHỎ BÊN DƯỚI */
+    .voice-pill-bar {
+      pointer-events: auto;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 14px;
+      border-radius: 999px;
+      background: var(--topbar-bg);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border: 1px solid var(--line-hair);
+      box-shadow: 0 10px 26px rgba(14, 24, 26, 0.16);
+      cursor: pointer;
+      font-family: "Be Vietnam Pro", sans-serif;
+      color: var(--text-main);
+      transition: transform 0.18s ease, border-color 0.2s ease;
+    }
+    .voice-pill-bar:hover { transform: translateY(-2px); border-color: var(--cupid); }
+
+    .rec-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--cupid);
+      flex-shrink: 0;
+    }
+    .voice-pill-bar.playing .rec-dot {
+      animation: recPulse 1s ease-in-out infinite;
+    }
+    @keyframes recPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(230, 116, 142, 0.55); }
+      50% { box-shadow: 0 0 0 6px rgba(230, 116, 142, 0); }
+    }
+
+    .voice-wave {
+      display: inline-flex;
+      align-items: center;
+      gap: 2.5px;
+      height: 14px;
+    }
+    .voice-wave i {
+      width: 2.5px;
+      height: 5px;
+      border-radius: 2px;
+      background: var(--veranda);
+      display: block;
+    }
+    .voice-wave i:nth-child(2) { height: 10px; }
+    .voice-wave i:nth-child(3) { height: 7px; }
+    .voice-wave i:nth-child(4) { height: 12px; }
+    .voice-wave i:nth-child(5) { height: 6px; }
+
+    .voice-pill-bar.playing .voice-wave i {
+      animation: waveMove 0.55s ease-in-out infinite alternate;
+    }
+    .voice-pill-bar.playing .voice-wave i:nth-child(2) { animation-delay: 0.12s; }
+    .voice-pill-bar.playing .voice-wave i:nth-child(3) { animation-delay: 0.24s; }
+    .voice-pill-bar.playing .voice-wave i:nth-child(4) { animation-delay: 0.36s; }
+    .voice-pill-bar.playing .voice-wave i:nth-child(5) { animation-delay: 0.18s; }
+
+    @keyframes waveMove {
+      from { height: 4px; background: var(--veranda); }
+      to { height: 14px; background: var(--cupid); }
+    }
+
+    .voice-pill-label { font-size: 0.74rem; font-weight: 600; }
+    .voice-pill-time { font-family: "JetBrains Mono", monospace; font-size: 0.68rem; color: var(--text-muted); }
 
     /* FOOTER */
     .page-footer {
       text-align: center;
-      margin-top: 26px;
+      margin-top: 24px;
       display: flex;
       flex-direction: column;
       align-items: center;
       gap: 9px;
       font-family: "Be Vietnam Pro", sans-serif;
-      font-size: 0.76rem;
+      font-size: 0.75rem;
       color: var(--text-muted);
     }
 
     /* SNAP MODE */
+    body.snap-mode { padding-bottom: 30px; }
     body.snap-mode .top-bar,
     body.snap-mode .media-drawer,
     body.snap-mode .tab-bar-wrap,
     body.snap-mode .builder-form,
     body.snap-mode .btn-copy-sheet,
+    body.snap-mode .btn-mini-copy,
     body.snap-mode .btn-reset-board,
     body.snap-mode .npc-filter-row,
     body.snap-mode .page-footer,
+    body.snap-mode .voice-pill-bar,
     body.snap-mode .hint-upload {
       display: none !important;
     }
@@ -1282,15 +1276,15 @@
 
     .toast-msg {
       position: fixed;
-      bottom: max(20px, env(safe-area-inset-bottom));
+      bottom: max(70px, calc(64px + env(safe-area-inset-bottom)));
       left: 50%;
-      transform: translateX(-50%) translateY(16px);
+      transform: translateX(-50%) translateY(14px);
       background: var(--text-main);
-      color: var(--paper-bg);
+      color: var(--bg-base);
       font-family: "Be Vietnam Pro", sans-serif;
-      font-size: 0.78rem;
+      font-size: 0.77rem;
       font-weight: 600;
-      padding: 9px 18px;
+      padding: 8px 16px;
       border-radius: 999px;
       opacity: 0;
       pointer-events: none;
@@ -1304,20 +1298,17 @@
     /* ===== RESPONSIVE IOS & ANDROID ===== */
     @media (max-width: 1060px) {
       .npc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .play-2col, .story-split { grid-template-columns: 1fr; }
+      .system-2col { grid-template-columns: 1fr; }
       .board-grid { gap: 46px 24px; }
     }
 
     @media (max-width: 820px) {
       .hero-body { grid-template-columns: 1fr; }
-      .stamp-wrap { max-width: 270px; width: 100%; margin: 0 auto; }
-      .stamp-frame { transform: rotate(0deg); }
-      .cute-bow { display: none; }
+      .portrait-wrap { max-width: 295px; width: 100%; margin: 0 auto; }
       .events-3grid { grid-template-columns: 1fr; }
-      .hero-bottom-row { grid-template-columns: 1fr; }
+      .hero-footer-bar { grid-template-columns: 1fr; }
       .board-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 14px; }
       .wire-tag { font-size: 0.6rem; padding: 2px 6px; }
-      /* Chống iOS Safari tự phóng to khi bấm vào input */
       .b-input, .media-select { font-size: 16px !important; }
     }
 
@@ -1326,10 +1317,8 @@
       .btn-home { font-size: 0.74rem; padding: 6px 11px; }
       .ui-btn { font-size: 0.72rem; padding: 5px 9px; min-height: 33px; }
       .tab-bar { width: 100%; justify-content: center; }
-      .tab-btn { font-size: 0.75rem; padding: 6px 10px; flex: 1 1 auto; justify-content: center; }
-      .ed-row { grid-template-columns: 32px minmax(0, 1fr); }
-      .ed-rail span { font-size: 0.64rem; letter-spacing: 0.14em; }
-      .stats-grid, .npc-grid, .builder-form { grid-template-columns: 1fr; }
+      .tab-btn { font-size: 0.75rem; padding: 6px 10px; flex: 1 1 auto; text-align: center; }
+      .profile-spec-grid, .npc-grid, .builder-form { grid-template-columns: 1fr; }
       .board-grid { grid-template-columns: 1fr; gap: 34px; }
       .board-node { max-width: 310px; width: 100%; margin: 0 auto; }
       .wire-labels-layer { display: none; }
@@ -1338,20 +1327,13 @@
 </head>
 <body>
 
-  <!-- LỚP NỀN -->
   <div class="page-bg-fixed" aria-hidden="true">
     <img id="pageBgImg" class="page-bg-img" alt="" />
   </div>
-  <div class="page-paper-weave" aria-hidden="true"></div>
-
-  <div class="leaves-layer" aria-hidden="true">
-    <span class="leaf" style="left:9%; animation-duration:16s; animation-delay:0s;">🍂</span>
-    <span class="leaf" style="left:32%; animation-duration:20s; animation-delay:3s;">🦋</span>
-    <span class="leaf" style="left:58%; animation-duration:18s; animation-delay:5s;">🌸</span>
-    <span class="leaf" style="left:82%; animation-duration:21s; animation-delay:1s;">🍂</span>
-  </div>
+  <div class="water-caustics" aria-hidden="true"></div>
 
   <audio id="bgmAudio" loop preload="metadata" playsinline></audio>
+  <audio id="voiceAudio" preload="metadata" playsinline></audio>
 
   <!-- TOP BAR -->
   <header class="top-bar">
@@ -1362,25 +1344,23 @@
     <div class="top-controls">
       <button type="button" class="ui-btn" id="btnAudio">
         <span class="eq-bars" aria-hidden="true"><span></span><span></span><span></span></span>
-        <span id="audioLabel">Nhạc</span>
+        <span id="audioLabel">Nhạc nền</span>
       </button>
-      <button type="button" class="ui-btn" id="btnMute" title="Tắt / Bật tiếng" style="display:none;">🔊</button>
+      <button type="button" class="ui-btn" id="btnMute" style="display:none;">🔊</button>
       <button type="button" class="ui-btn" id="btnMediaDrawer">🖼 Ảnh &amp; Nhạc</button>
-      <button type="button" class="ui-btn" id="btnPalette" title="Đổi tông Lychee Pink / Sky Blue">🎨 Màu</button>
-      <button type="button" class="ui-btn" id="btnParticles" title="Bật / Tắt hiệu ứng rơi">🍂</button>
-      <button type="button" class="ui-btn" id="btnTheme">☾</button>
-      <button type="button" class="ui-btn" id="btnSnap">✂ Chụp</button>
+      <button type="button" class="ui-btn" id="btnTheme">☾ Tối</button>
+      <button type="button" class="ui-btn" id="btnSnap">✂ Chụp ảnh</button>
     </div>
   </header>
 
-  <!-- BẢNG CHỌN THỬ ẢNH & NHẠC -->
+  <!-- BẢNG THỬ ẢNH & ÂM THANH -->
   <div class="media-drawer" id="mediaDrawer">
     <div class="media-drawer-inner">
       <div class="media-pickers">
-        <select id="imgTarget" class="media-select" aria-label="Chọn mục thử ảnh">
-          <option value="avatar">👤 Ảnh Doãn Bách</option>
-          <option value="pageBg">🌄 Ảnh nền toàn trang</option>
-          <option value="blockBg">🪟 Ảnh mờ các khối</option>
+        <select id="imgTarget" class="media-select" aria-label="Chọn đối tượng thử ảnh">
+          <option value="avatar">Ảnh Doãn Bách</option>
+          <option value="pageBg">Ảnh nền toàn trang</option>
+          <option value="blockBg">Ảnh mờ các khối</option>
           <option value="npc-han">NPC: Lương Hân</option>
           <option value="npc-vien">NPC: Cao Viễn</option>
           <option value="npc-chinh">NPC: Doãn Chinh</option>
@@ -1398,306 +1378,304 @@
       </div>
 
       <div class="media-pickers">
-        <label for="pickAudio" class="ui-btn">🎵 Chọn nhạc (.mp3)</label>
+        <label for="pickAudio" class="ui-btn">🎵 Chọn nhạc nền (.mp3)</label>
         <input id="pickAudio" class="sr-file" type="file" accept="audio/*" />
+        <label for="pickVoice" class="ui-btn">🎙 Thử file ghi âm (.mp3)</label>
+        <input id="pickVoice" class="sr-file" type="file" accept="audio/*" />
       </div>
     </div>
   </div>
 
-  <!-- THANH CHUYỂN TAB -->
+  <!-- TAB CHUYỂN TRANG -->
   <div class="tab-bar-wrap">
     <div class="tab-bar" role="tablist">
-      <button type="button" class="tab-btn active" data-tab="tab-bach">🍂 Doãn Bách</button>
-      <button type="button" class="tab-btn" data-tab="tab-npc">👥 Hồ sơ NPC</button>
-      <button type="button" class="tab-btn" data-tab="tab-board">🕸 Sơ đồ Quan hệ</button>
+      <button type="button" class="tab-btn active" data-tab="tab-bach">Doãn Bách · SÈVE</button>
+      <button type="button" class="tab-btn" data-tab="tab-npc">Hồ sơ NPC</button>
+      <button type="button" class="tab-btn" data-tab="tab-board">Sơ đồ Quan hệ</button>
     </div>
   </div>
 
   <main class="page-shell">
 
     <!-- =====================================================
-         TAB 1: SCRAPBOOK DOÃN BÁCH
+         TAB 1: DOÃN BÁCH
          ===================================================== -->
     <section class="tab-panel active" id="tab-bach">
-      <div class="scrapbook-sheet">
+      <div class="glass-panel">
         <div class="block-bg-layer" id="bg-hero"></div>
         <div class="block-bg-scrim"></div>
 
         <div class="block-content">
-          <!-- DẢI GINGHAM ĐẦU TRANG -->
-          <div class="gingham-header">
-            • SHANGHAI AUTUMN SCRAPBOOK · CLASS 11-A1 •
+          <div class="menu-header-strip">
+            <span>SÈVE SPECIALTY LOUNGE × CLASS 11-A1</span>
+            <span>NO. 01 // YIN BAI · SHANGHAI AUTUMN</span>
           </div>
 
-          <!-- PHẦN HERO -->
+          <!-- HERO -->
           <div class="hero-body">
-            <!-- Nơ ruy băng SVG cute -->
-            <svg class="cute-bow" viewBox="0 0 80 54" fill="none" aria-hidden="true">
-              <path d="M38 25 C22 8, 6 12, 10 26 C13 36, 28 32, 38 25 Z" fill="var(--melon)" stroke="var(--cupid)" stroke-width="1.8"/>
-              <path d="M42 25 C58 8, 74 12, 70 26 C67 36, 52 32, 42 25 Z" fill="var(--melon)" stroke="var(--cupid)" stroke-width="1.8"/>
-              <path d="M37 28 L24 49 L32 45 L39 30" fill="var(--veranda)" opacity="0.85"/>
-              <path d="M43 28 L56 49 L48 45 L41 30" fill="var(--veranda)" opacity="0.85"/>
-              <circle cx="40" cy="26" r="5.5" fill="var(--cupid)"/>
-            </svg>
-
-            <!-- TEM THƯ CHÂN DUNG -->
-            <div class="stamp-wrap">
-              <div class="stamp-frame">
-                <div class="portrait-inner">
-                  <img id="charImg" src="./assets/doanbach.png" alt="Doãn Bách" />
-                  <div class="portrait-fallback" id="portraitFallback">
-                    <div class="hanzi-big">尹柏</div>
-                    <span class="pill p-veranda">DOÃN BÁCH · 11-A1</span>
-                    <small class="hint-upload">Đặt ảnh tại <b>./assets/doanbach.png</b><br>hoặc bấm <b>🖼 Ảnh &amp; Nhạc</b></small>
-                  </div>
-                  <a id="sourceLink" href="#" target="_blank" rel="noopener noreferrer" class="source-badge" style="display:none;">
-                    Nguồn ảnh ♐︎
-                  </a>
+            <!-- CỘT ẢNH + BLOCK TRONG SUỐT LINK ẢNH + SIGNATURE DRINK -->
+            <div class="portrait-wrap">
+              <div class="portrait-frame">
+                <img id="charImg" src="./assets/doanbach.png" alt="Doãn Bách" />
+                <div class="portrait-fallback" id="portraitFallback">
+                  <div class="hanzi-big">尹柏</div>
+                  <span class="pill p-veranda">DOÃN BÁCH · 11-A1</span>
+                  <small class="hint-upload">Đặt ảnh tại <b>./assets/doanbach.png</b><br>hoặc chọn qua <b>🖼 Ảnh &amp; Nhạc</b></small>
                 </div>
+
+                <!-- BLOCK NHỎ GẦN NHƯ TRONG SUỐT TRÊN ẢNH ĐỂ GẮN LINK -->
+                <a id="mainImgLink" href="#" target="_blank" rel="noopener noreferrer" class="img-link-overlay">
+                  <span id="mainImgLinkLabel">🔗 Cre / Link ảnh</span>
+                  <span>↗</span>
+                </a>
               </div>
-              <div class="polaroid-caption">Doãn Bách · Bàn cuối cạnh cửa sổ</div>
-              <div class="palette-strip">
-                <span class="swatch" style="background:#6BB1AD;" title="Veranda Blue"></span>
-                <span class="swatch" style="background:#A7BCBD;" title="Sky Cloud"></span>
-                <span class="swatch" style="background:#EDECDB;" title="Lychee"></span>
-                <span class="swatch" style="background:#E5A9A9;" title="Melon"></span>
-                <span class="swatch" style="background:#E6748E;" title="Cupid Pink"></span>
+
+              <!-- CONCEPT ĐỒ UỐNG / BARISTA -->
+              <div class="tasting-mini-card">
+                <div class="tasting-mini-head">
+                  <span>SIGNATURE INFUSION</span>
+                  <span>BARISTA @ SÈVE</span>
+                </div>
+                <div class="tasting-mini-title">Iced Mint Lime Soda — Less Ice</div>
+                <div class="tasting-mini-desc">Tầng hương chanh xanh, lá bạc hà và trà trắng thanh mát; pha chế Pour-over &amp; Espresso chuẩn xác, nhớ rõ khẩu vị từng khách quen.</div>
+                <div class="palette-strip" title="Veranda Blue · Sky Cloud · Lychee · Melon · Cupid Pink">
+                  <span class="swatch" style="background:#6BB1AD;"></span>
+                  <span class="swatch" style="background:#A7BCBD;"></span>
+                  <span class="swatch" style="background:#EDECDB;"></span>
+                  <span class="swatch" style="background:#E5A9A9;"></span>
+                  <span class="swatch" style="background:#E6748E;"></span>
+                </div>
               </div>
             </div>
 
-            <!-- THÔNG TIN -->
+            <!-- CỘT PHẢI: PROFILE DIỆN MẠO CHI TIẾT -->
             <div class="hero-info">
-              <div class="pill-row">
-                <span class="pill p-veranda">🍂 LỚP 11-A1 · CAO NHỊ</span>
-                <span class="pill p-sky">☕ BARISTA TẠI SÈVE</span>
-                <span class="pill p-melon">🏠 HÀNG XÓM TẦNG 12</span>
+              <div class="badge-strip">
+                <span class="pill p-veranda">17 TUỔI · LỚP 11-A1 (CAO NHỊ)</span>
+                <span class="pill p-sky">BARISTA TẠI SÈVE</span>
+                <span class="pill p-melon">HÀNG XÓM TẦNG 12</span>
               </div>
 
               <div class="hero-title-row">
                 <h1 class="hero-name">Doãn Bách</h1>
                 <span class="hero-hanzi">· 尹柏 ·</span>
               </div>
-              <p class="hero-role">Lớp trưởng lớp trọng điểm 11-A1 · Đứng đầu khối · Pha chế tại quán cà phê SÈVE</p>
+              <p class="hero-role">Lớp trưởng lớp trọng điểm 11-A1 · Đứng đầu khối · Pha chế tiếng Anh lưu loát tại quán cà phê SÈVE</p>
 
-              <blockquote class="quote-note">
+              <blockquote class="quote-glass">
                 “Tớ không sao đâu, chắc tại tối qua đọc thêm tài liệu chuẩn bị cho kỳ Xuân khảo Tiếng Anh nên hơi thiếu ngủ một chút... Cậu đừng lo cho tớ, làm thử câu hình học số 12 này trước đi.”
               </blockquote>
 
-              <div class="stats-grid">
-                <div class="stat-card">
-                  <div class="stat-ico p-veranda">🎓</div>
-                  <div>
-                    <span class="stat-k">Tuổi &amp; Vóc dáng</span>
-                    <span class="stat-v">17 tuổi · 1m82 · Dáng mảnh</span>
-                  </div>
+              <div class="spec-heading">PROFILE &amp; CHI TIẾT DIỆN MẠO</div>
+              <div class="profile-spec-grid">
+                <div class="spec-card">
+                  <span class="spec-label">Vóc dáng &amp; Làn da</span>
+                  <div class="spec-value">Cao <b>1m82</b>, dáng người cao gầy mảnh khảnh cân đối, bờ vai thẳng, xương quai xanh sắc nét. Làn da trắng lạnh, dưới nắng thu trông trong trẻo mà phảng phất nét mong manh.</div>
                 </div>
-                <div class="stat-card">
-                  <div class="stat-ico p-sky">👁️</div>
-                  <div>
-                    <span class="stat-k">Diện mạo</span>
-                    <span class="stat-v">Tóc đen · Mắt xám lục nhạt</span>
-                  </div>
+
+                <div class="spec-card">
+                  <span class="spec-label">Mái tóc &amp; Đôi mắt</span>
+                  <div class="spec-value">Mái tóc <b>màu đen</b> mềm mại rủ nhẹ qua trán. Đôi mắt dài hẹp màu <b>xám tro pha lục nhạt</b> tĩnh lặng; dưới bọng mắt có vệt hồng xám nhạt do thức khuya.</div>
                 </div>
-                <div class="stat-card">
-                  <div class="stat-ico p-melon">☕</div>
-                  <div>
-                    <span class="stat-k">Làm thêm</span>
-                    <span class="stat-v">Barista tại SÈVE · Tiếng Anh tốt</span>
-                  </div>
+
+                <div class="spec-card">
+                  <span class="spec-label">Dấu ấn nhận diện &amp; Trang phục</span>
+                  <div class="spec-value">Một <b>nốt ruồi nhỏ mờ</b> gần gò má trái dưới đuôi mắt; ngón tay thon dài, khớp xương rõ ràng. Áo sơ mi trắng đồng phục luôn phẳng phiu, chỉn chu.</div>
                 </div>
-                <div class="stat-card">
-                  <div class="stat-ico p-cupid">🌿</div>
-                  <div>
-                    <span class="stat-k">Mùi hương &amp; Dấu ấn</span>
-                    <span class="stat-v">Chanh xanh · Bạc hà · Trà trắng · Nốt ruồi mắt trái</span>
-                  </div>
+
+                <div class="spec-card">
+                  <span class="spec-label">Hương thơm &amp; Kỹ năng</span>
+                  <div class="spec-value">Chanh xanh pha lá bạc hà thanh mát cùng xà phòng trà trắng. Xuất sắc Toán &amp; Tiếng Anh; chữ viết tay thẳng hàng; pha chế Pour-over / Espresso điêu luyện.</div>
+                </div>
+
+                <div class="spec-card full">
+                  <span class="spec-label">Phong thái bề mặt</span>
+                  <div class="spec-value">Ôn hòa, chu đáo, giọng trầm nhẹ ổn định; luôn kiên nhẫn giải bài cho bạn cùng lớp nhưng rất kín tiếng về đời tư, luôn khéo léo mỉm cười chuyển hướng nếu ai hỏi chuyện riêng.</div>
                 </div>
               </div>
 
-              <div class="tags-colorful">
-                <span class="tag-c p-veranda">#HọcĐườngThượngHải</span>
-                <span class="tag-c p-melon">#Slowburn</span>
-                <span class="tag-c p-cupid">#NgượcTâmTrầmLắng</span>
-                <span class="tag-c p-sky">#LớpTrưởngHàngXóm</span>
-                <span class="tag-c p-veranda">#SliceOfLife</span>
-                <span class="tag-c p-melon">#TâmLýHọc</span>
-                <span class="tag-c p-cupid">#ThaoTúngTâmLý</span>
+              <div class="tags-row">
+                <span class="pill p-veranda">#HọcĐườngThượngHải</span>
+                <span class="pill p-melon">#Slowburn</span>
+                <span class="pill p-cupid">#NgượcTâmTrầmLắng</span>
+                <span class="pill p-sky">#LớpTrưởngHàngXóm</span>
+                <span class="pill p-veranda">#SliceOfLife</span>
+                <span class="pill p-melon">#TâmLýHọc</span>
+                <span class="pill p-cupid">#ThaoTúngTâmLý</span>
               </div>
 
-              <div class="hero-bottom-row">
-                <div class="warn-pill">
-                  <b>゛WARNING ˎˊ˗</b> 60% đời thường học đường · 40% tâm lý trầm lắng. Có yếu tố ngược tâm và thao túng tâm lý.
+              <div class="hero-footer-bar">
+                <div class="warn-glass">
+                  <b>WARNING //</b> Nhịp truyện chậm (60% đời thường học đường · 40% tâm lý trầm lắng). Có yếu tố ngược tâm và thao túng tâm lý.
                 </div>
                 <a id="playLink" href="#" target="_blank" rel="noopener noreferrer" class="cta-play" style="display:none;">
-                  Chơi ngay / Book hàng ➻❥
+                  Chơi ngay / Book hàng ↗
                 </a>
               </div>
             </div>
           </div>
 
-          <!-- DẢI 3 VÒNG TRÒN NGUYỆT QUẾ -->
-          <div class="wreath-band">
-            <div class="wreath-row">
-              <button type="button" class="wreath-btn active" data-wreath="Chậu bạc hà nhỏ xanh mướt trên bệ cửa sổ — mùi hương thanh mát quen thuộc mỗi khi lại gần Doãn Bách.">
-                <div class="wreath-circle">🌿</div>
-                <span class="wreath-label">Chậu bạc hà</span>
-              </button>
-              <button type="button" class="wreath-btn" data-wreath="“Here is your iced mint lime soda — less ice, just as you asked. Enjoy your evening.” — Giọng tiếng Anh trầm nhẹ tại SÈVE.">
-                <div class="wreath-circle">🥤</div>
-                <span class="wreath-label">SÈVE Barista</span>
-              </button>
-              <button type="button" class="wreath-btn" data-wreath="Nét chữ thanh mảnh thẳng hàng khoanh sẵn trọng tâm đề ôn Nguyệt khảo đặt gọn ở góc bàn cuối.">
-                <div class="wreath-circle">📓</div>
-                <span class="wreath-label">Ghi chú 11-A1</span>
-              </button>
+          <!-- GỢN SÓNG NƯỚC CHUYỂN TIẾP -->
+          <svg class="water-wave-sep" viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,12 C150,24 350,0 600,12 C850,24 1050,0 1200,12" fill="none" stroke="var(--veranda)" stroke-width="1.2"/>
+          </svg>
+
+          <!-- PHẦN 2: 3 TÌNH TIẾT TƯƠNG TÁC -->
+          <div class="section-block">
+            <div class="section-head">
+              <div>
+                <div class="section-eyebrow">01 — 03 // SỰ KIỆN &amp; TƯƠNG TÁC</div>
+                <h2 class="section-title">Ba điểm chạm giữa những ngày chưa thân</h2>
+              </div>
+              <span class="pill p-sky">Hàng xóm cùng khu · Chưa kết bạn WeChat</span>
             </div>
-            <div class="wreath-note-pop" id="wreathNote">
-              Chậu bạc hà nhỏ xanh mướt trên bệ cửa sổ — mùi hương thanh mát quen thuộc mỗi khi lại gần Doãn Bách.
+
+            <div class="events-3grid">
+              <article class="event-card bar-veranda">
+                <span class="ev-num">01 // PHÒNG Y TẾ</span>
+                <h3 class="ev-title">Khoảnh khắc sau tấm rèm</h3>
+                <p class="ev-text">Ngã trầy khuỷu tay giờ thể dục nên bạn xuống xin băng gạc lúc cô y tế đi vắng. Sau tấm rèm che nửa, vô tình thấy Bách cố với tay ra sau lưng dán vết thương. Giúp cậu dán xong, cả hai im lặng không nhắc thêm câu nào.</p>
+              </article>
+
+              <article class="event-card bar-melon">
+                <span class="ev-num">02 // HAI THÁNG TRƯỚC</span>
+                <h3 class="ev-title">Buổi chiều trong lễ tang</h3>
+                <p class="ev-text">Trong lễ tang mẹ Bách, giữa những lời xì xào thoáng qua bên ngoài, bạn lặng lẽ ngồi xuống cạnh an ủi cậu — và nhận ra ánh mắt màu xám tro pha lục nhạt của Bách ngày càng trầm lắng hơn.</p>
+              </article>
+
+              <article class="event-card bar-cupid">
+                <span class="ev-num">03 // TURN 1 · 16:20 THỨ SÁU</span>
+                <h3 class="ev-title">Chiếc bàn cuối cạnh cửa sổ</h3>
+                <p class="ev-text">Đợt đổi chỗ sau kỳ Nguyệt khảo đưa bạn về ngồi ngay cạnh Bách dưới tán lá ngô đồng. Cậu đứng sẵn đỡ lấy nửa chồng sách trên tay bạn, cùng đôi bạn bàn trên Lương Hân &amp; Cao Viễn quay lại chào đón.</p>
+              </article>
             </div>
           </div>
 
-          <!-- BỐ CỤC LƯỚI DỌC KIỂU SCRAPBOOK (EVENTS / INSTASTORY / SYSTEM) -->
-          <div class="editorial-grid">
+          <svg class="water-wave-sep" viewBox="0 0 1200 24" preserveAspectRatio="none" aria-hidden="true">
+            <path d="M0,12 C200,0 400,24 600,12 C800,0 1000,24 1200,12" fill="none" stroke="var(--melon)" stroke-width="1.2"/>
+          </svg>
 
-            <!-- HÀNG 1: EVENTS (3 TÌNH TIẾT TƯƠNG TÁC) -->
-            <div class="ed-row">
-              <div class="ed-rail"><span>EVENTS</span></div>
-              <div class="ed-body">
-                <div class="events-3grid">
-                  <article class="event-card bar-veranda">
-                    <span class="ev-num" style="color:var(--veranda-deep);">01 // PHÒNG Y TẾ</span>
-                    <h3 class="ev-title">Khoảnh khắc sau tấm rèm</h3>
-                    <p class="ev-text">Ngã trầy khuỷu tay giờ thể dục nên bạn xuống xin băng gạc lúc cô y tế vắng mặt. Sau tấm rèm che nửa, vô tình thấy Bách cố với tay ra sau lưng dán vết thương. Giúp cậu dán xong, cả hai im lặng không nhắc thêm câu nào.</p>
-                  </article>
-
-                  <article class="event-card bar-melon">
-                    <span class="ev-num" style="color:var(--cupid-deep);">02 // HAI THÁNG TRƯỚC</span>
-                    <h3 class="ev-title">Buổi chiều trong lễ tang</h3>
-                    <p class="ev-text">Trong lễ tang mẹ Bách, giữa những lời xì xào thoáng qua bên ngoài, bạn lặng lẽ ngồi xuống cạnh an ủi cậu — và nhận ra ánh mắt màu xám tro pha lục nhạt của Bách ngày càng trầm lắng hơn.</p>
-                  </article>
-
-                  <article class="event-card bar-cupid">
-                    <span class="ev-num" style="color:var(--cupid-deep);">03 // TURN 1 · 16:20 THỨ SÁU</span>
-                    <h3 class="ev-title">Chiếc bàn cuối cạnh cửa sổ</h3>
-                    <p class="ev-text">Đợt đổi chỗ sau kỳ Nguyệt khảo đưa bạn về ngồi ngay cạnh Bách dưới tán lá ngô đồng. Cậu đứng sẵn đỡ lấy nửa chồng sách trên tay bạn, cùng đôi bạn bàn trên Lương Hân &amp; Cao Viễn quay xuống chào đón.</p>
-                  </article>
-                </div>
+          <!-- PHẦN 3: BẢNG LỆNH CÓ COPY & CHI TIẾT HỒ SƠ USER -->
+          <div class="section-block">
+            <div class="section-head">
+              <div>
+                <div class="section-eyebrow">SYSTEM // LỆNH &amp; HỒ SƠ KHỞI TẠO</div>
+                <h2 class="section-title">Bảng lệnh tương tác &amp; Điền hồ sơ {{user}}</h2>
               </div>
+              <span class="pill p-veranda">Hỗ trợ Nữ &amp; Nam (Top / Bot / Switch)</span>
             </div>
 
-            <!-- HÀNG 2: INSTASTORY / WECHAT ARCH WINDOW -->
-            <div class="ed-row">
-              <div class="ed-rail"><span>WECHAT</span></div>
-              <div class="ed-body story-split">
-                <div class="story-quote-area">
-                  <h2 style="font-size:1.55rem; margin-bottom:6px; color:var(--veranda-deep);">Nhịp sống 60 / 40 &amp; Góc riêng trên WeChat</h2>
-                  <p style="font-size:1.03rem; color:var(--text-muted); margin-bottom:10px;">
-                    60% đời thường học đường Thượng Hải với kỳ <b>Tân Cao Khảo 3+3</b>, Nguyệt khảo, Đẳng cấp khảo, tiếng cười bàn trên và hộp cơm ấm từ nhà bạn; hòa cùng 40% chiều sâu tâm lý trầm lắng ẩn dưới nụ cười ôn hòa.
-                  </p>
-                  <p style="font-size:1.02rem; color:var(--text-main);">
-                    Hỗ trợ cả <b>{{user}} Nữ</b> lẫn <b>{{user}} Nam (Top / Bot / Switch)</b> — Doãn Bách tự động thích ứng vị trí tương ứng mà vẫn giữ trọn 100% tính cách gốc.
-                  </p>
-                  <div class="cute-sticker-cam">
-                    <span>📷</span>
-                    <span>Gõ <code>!wechat</code> trong game để xem Khoảnh khắc &amp; tin nhắn thực tế</span>
+            <div class="system-2col">
+              <!-- BẢNG LỆNH CÓ NÚT COPY TỪNG LỆNH -->
+              <div class="sys-box">
+                <div class="template-head">
+                  <span class="pill p-cupid">BẢNG LỆNH TRONG GAME</span>
+                  <button type="button" class="btn-mini-copy btn-copy-sheet" id="btnCopyAllCmd">Copy tất cả lệnh</button>
+                </div>
+
+                <div class="cmd-table">
+                  <div class="cmd-row">
+                    <div class="cmd-info">
+                      <code class="cmd-code">!tomtat</code>
+                      <div class="cmd-desc">Xuất biên bản ghi nhớ cốt truyện các sự kiện đã trải qua</div>
+                    </div>
+                    <button type="button" class="btn-mini-copy" data-copy="!tomtat">Copy</button>
+                  </div>
+
+                  <div class="cmd-row">
+                    <div class="cmd-info">
+                      <code class="cmd-code">!wechat</code>
+                      <div class="cmd-desc">Xem màn hình WeChat, danh bạ đã kết bạn &amp; Khoảnh khắc</div>
+                    </div>
+                    <button type="button" class="btn-mini-copy" data-copy="!wechat">Copy</button>
                   </div>
                 </div>
 
-                <!-- KHUNG VÒM CỬA SỔ GIỐNG ẢNH MẪU -->
-                <div class="arch-window">
-                  <div class="arch-header">WECHAT MOMENTS · 朋友圈</div>
-                  <div class="wechat-toggle-row">
-                    <button type="button" class="wc-btn active" data-wc="turn1">Turn 1</button>
-                    <button type="button" class="wc-btn" data-wc="added">Đã kết bạn</button>
-                  </div>
-                  <div class="wechat-card-inner" id="wechatPreview">
-                    🔒 <b>Chưa kết bạn cá nhân</b><br>
-                    <span style="color:var(--text-muted);">Ở Turn 1, bạn và Bách biết cửa nhà nhau nhưng chưa từng có WeChat hay số điện thoại riêng.</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- HÀNG 3: SYSTEM / LỆNH & TẠO HỒ SƠ -->
-            <div class="ed-row">
-              <div class="ed-rail"><span>SYSTEM</span></div>
-              <div class="ed-body play-2col">
-                <div class="play-box">
-                  <span class="pill p-cupid" style="font-family:'Be Vietnam Pro',sans-serif;">LỆNH TƯƠNG TÁC &amp; QUY TẮC</span>
-                  <p style="font-size:0.98rem; color:var(--text-muted); margin-top:8px;">
-                    Góc nhìn camera khách quan hoàn toàn (không đọc suy nghĩ). Xưng hô mặc định giữa bạn bè là <b>Tớ - Cậu</b>.
-                  </p>
-                  <div class="cmd-list">
-                    <div class="cmd-chip"><code>!tomtat</code> Biên bản cốt truyện</div>
-                    <div class="cmd-chip"><code>!wechat</code> Mở WeChat</div>
-                    <div class="cmd-chip"><code>Turn 1</code> 16:20 chiều thứ Sáu</div>
-                  </div>
-                </div>
-
-                <div class="play-box">
-                  <div class="template-head">
-                    <span class="pill p-veranda">📋 TẠO NHANH &amp; COPY HỒ SƠ {{USER}}</span>
-                    <button type="button" class="ui-btn btn-copy-sheet" id="btnCopy">📋 Copy mẫu</button>
-                  </div>
-
-                  <!-- FORM ĐIỀN NHANH LIVE PREVIEW -->
-                  <div class="builder-form">
-                    <div class="b-field">
-                      <label for="inName">Họ và tên</label>
-                      <input id="inName" class="b-input" type="text" placeholder="VD: Lâm Hạ" />
-                    </div>
-                    <div class="b-field">
-                      <label for="inGender">Giới tính &amp; Vị trí</label>
-                      <select id="inGender" class="b-input">
-                        <option value="female">Nữ</option>
-                        <option value="male-top">Nam · Top</option>
-                        <option value="male-bot">Nam · Bot</option>
-                        <option value="male-switch">Nam · Switch</option>
-                      </select>
-                    </div>
-                    <div class="b-field full">
-                      <label>Tổ hợp 3 môn tự chọn (Đẳng cấp khảo)</label>
-                      <div class="subj-pills" id="subjPills">
-                        <button type="button" class="subj-pill active" data-subj="Lý">Lý</button>
-                        <button type="button" class="subj-pill active" data-subj="Hóa">Hóa</button>
-                        <button type="button" class="subj-pill active" data-subj="Sinh">Sinh</button>
-                        <button type="button" class="subj-pill" data-subj="Sử">Sử</button>
-                        <button type="button" class="subj-pill" data-subj="Địa">Địa</button>
-                        <button type="button" class="subj-pill" data-subj="Chính trị">Chính trị</button>
-                      </div>
-                    </div>
-                    <div class="b-field">
-                      <label for="inLook">Ngoại hình &amp; Tính cách</label>
-                      <input id="inLook" class="b-input" type="text" placeholder="VD: Mái tóc ngắn, trầm tĩnh" />
-                    </div>
-                    <div class="b-field">
-                      <label for="inParents">Ba mẹ bạn</label>
-                      <input id="inParents" class="b-input" type="text" placeholder="VD: Bác sĩ, rất quý Bách" />
-                    </div>
-                  </div>
-
-                  <div class="template-code" id="templateBox"></div>
+                <div class="sys-note-box">
+                  <b>Quy tắc bối cảnh:</b><br>
+                  • Nhịp sống <b>60% học đường Thượng Hải</b> (Tân Cao Khảo 3+3, Nguyệt khảo, Đẳng cấp khảo, Vãn tự tập) &amp; <b>40% chiều sâu tâm lý</b>.<br>
+                  • Xưng hô mặc định: <b>Tớ - Cậu</b>. Ở Turn 1 hai người biết mặt nhưng chưa kết bạn WeChat / SĐT.<br>
+                  • Góc nhìn camera khách quan hoàn toàn, không tự đọc suy nghĩ nhân vật.
                 </div>
               </div>
-            </div>
 
+              <!-- CHI TIẾT HỒ SƠ ĐỂ ĐIỀN XONG COPY USER -->
+              <div class="sys-box">
+                <div class="template-head">
+                  <span class="pill p-veranda">HỒ SƠ HỌC SINH &amp; GIA ĐÌNH {{USER}}</span>
+                  <button type="button" class="ui-btn btn-copy-sheet" id="btnCopyProfile">📋 Copy hồ sơ đã điền</button>
+                </div>
+
+                <div class="builder-form">
+                  <div class="b-field">
+                    <label for="inName">Họ và tên</label>
+                    <input id="inName" class="b-input" type="text" placeholder="VD: Lâm Hạ" />
+                  </div>
+                  <div class="b-field">
+                    <label for="inGender">Giới tính &amp; Vị trí (Nam)</label>
+                    <select id="inGender" class="b-input">
+                      <option value="female">Nữ</option>
+                      <option value="male-top">Nam — Top (Bách theo Bot)</option>
+                      <option value="male-bot">Nam — Bot (Bách theo Top)</option>
+                      <option value="male-switch">Nam — Switch (Bách theo Switch)</option>
+                    </select>
+                  </div>
+
+                  <div class="b-field full">
+                    <label>Tổ hợp 3 môn tự chọn (Đẳng cấp khảo)</label>
+                    <div class="subj-pills" id="subjPills">
+                      <button type="button" class="subj-pill active" data-subj="Lý">Lý</button>
+                      <button type="button" class="subj-pill active" data-subj="Hóa">Hóa</button>
+                      <button type="button" class="subj-pill active" data-subj="Sinh">Sinh</button>
+                      <button type="button" class="subj-pill" data-subj="Sử">Sử</button>
+                      <button type="button" class="subj-pill" data-subj="Địa">Địa</button>
+                      <button type="button" class="subj-pill" data-subj="Chính trị">Chính trị</button>
+                    </div>
+                  </div>
+
+                  <div class="b-field">
+                    <label for="inLook">Ngoại hình &amp; Khí chất</label>
+                    <input id="inLook" class="b-input" type="text" placeholder="VD: Dáng vừa, mắt sáng, gọn gàng" />
+                  </div>
+                  <div class="b-field">
+                    <label for="inTrait">Tính cách</label>
+                    <input id="inTrait" class="b-input" type="text" placeholder="VD: Dịu dàng, tinh tế, thẳng thắn" />
+                  </div>
+
+                  <div class="b-field">
+                    <label for="inParentsInfo">Ba Mẹ (Tên, Nghề nghiệp, Ngoại hình)</label>
+                    <input id="inParentsInfo" class="b-input" type="text" placeholder="VD: Kiến trúc sư &amp; Giảng viên" />
+                  </div>
+                  <div class="b-field">
+                    <label for="inParentsFeel">Cảm nhận riêng với nhà họ Doãn</label>
+                    <input id="inParentsFeel" class="b-input" type="text" placeholder="VD: Thương Bách hiền lành, ít nói" />
+                  </div>
+                </div>
+
+                <div class="template-code" id="templateBox"></div>
+              </div>
+            </div>
           </div>
+
         </div>
       </div>
     </section>
 
     <!-- =====================================================
-         TAB 2: HỒ SƠ NPC
+         TAB 2: HỒ SƠ NPC (CÓ BLOCK TRONG SUỐT LINK ẢNH)
          ===================================================== -->
     <section class="tab-panel" id="tab-npc">
-      <div class="scrapbook-sheet">
+      <div class="glass-panel">
         <div class="block-bg-layer" id="bg-npc"></div>
         <div class="block-bg-scrim"></div>
 
         <div class="block-content">
-          <div class="gingham-header">• CAST DIRECTORY · NHÂN VẬT PHỤ •</div>
+          <div class="menu-header-strip">
+            <span>CAST DIRECTORY // SHANGHAI HIGH SCHOOL &amp; SÈVE</span>
+            <span>11 NHÂN VẬT PHỤ</span>
+          </div>
 
-          <div class="npc-body-wrap">
+          <div class="npc-wrap">
             <div class="npc-filter-row" id="npcFilters">
               <button type="button" class="filter-btn active" data-cat="all">Tất cả (11)</button>
               <button type="button" class="filter-btn" data-cat="friends">Bạn bè 11-A1</button>
@@ -1713,15 +1691,18 @@
     </section>
 
     <!-- =====================================================
-         TAB 3: SƠ ĐỒ NỐI DÂY NOTE MỐI QUAN HỆ
+         TAB 3: SƠ ĐỒ NỐI DÂY MỐI QUAN HỆ
          ===================================================== -->
     <section class="tab-panel" id="tab-board">
-      <div class="scrapbook-sheet">
+      <div class="glass-panel">
         <div class="block-bg-layer" id="bg-board"></div>
         <div class="block-bg-scrim"></div>
 
         <div class="block-content">
-          <div class="gingham-header">• RELATIONSHIP PINBOARD · SƠ ĐỒ NỐI DÂY •</div>
+          <div class="menu-header-strip">
+            <span>NETWORK MAP // SƠ ĐỒ NỐI DÂY MỐI QUAN HỆ</span>
+            <span>CHẠM THẺ ĐỂ LỌC DÂY NỐI</span>
+          </div>
 
           <div class="board-wrap">
             <div class="board-toolbar">
@@ -1739,7 +1720,6 @@
               <div class="wire-labels-layer" id="wireLabels"></div>
 
               <div class="board-grid" id="boardGrid">
-                <!-- HÀNG 1 -->
                 <div class="board-node" id="node-bame" data-label="Ba Mẹ {{user}}">
                   <span class="pin-dot" style="background:var(--melon);"></span>
                   <div class="node-thumb" data-thumb="bame">BM</div>
@@ -1767,7 +1747,6 @@
                   </div>
                 </div>
 
-                <!-- HÀNG 2 -->
                 <div class="board-node" id="node-user" data-label="{{user}}">
                   <span class="pin-dot" style="background:var(--cupid);"></span>
                   <div class="node-thumb" data-thumb="user">You</div>
@@ -1795,7 +1774,6 @@
                   </div>
                 </div>
 
-                <!-- HÀNG 3 -->
                 <div class="board-node" id="node-han" data-label="Lương Hân">
                   <span class="pin-dot" style="background:var(--melon);"></span>
                   <div class="node-thumb" data-thumb="han">梁欣</div>
@@ -1825,7 +1803,6 @@
               </div>
             </div>
 
-            <!-- Chi tiết mối quan hệ khi chạm node (rất tiện trên mobile) -->
             <div class="board-focus-detail" id="boardFocusDetail"></div>
           </div>
         </div>
@@ -1836,19 +1813,53 @@
       <a id="mainSiteBottom" href="https://vennelwyn-del.github.io/Baoungdoinhau/" class="btn-home">
         ← Quay về Website chính (Báo Ứng Đời Nhau)
       </a>
-      <span>Doãn Bách · Lớp 11-A1 Thượng Hải 🍂</span>
+      <span>Doãn Bách · Lớp 11-A1 &amp; SÈVE Specialty Coffee</span>
     </footer>
   </main>
 
-  <!-- POPUP CHI TIẾT NPC -->
+  <!-- NÚT GHI ÂM CHẠY NHỎ BÊN DƯỚI & THOẠI GIỌNG NÓI CHAR -->
+  <div class="voice-dock">
+    <div class="voice-transcript-card" id="voiceCard">
+      <div class="vt-head">
+        <div class="vt-title">
+          <span class="rec-dot" style="display:inline-block;"></span>
+          <span id="vtLabel">VOICE MEMO // DOÃN BÁCH</span>
+        </div>
+        <button type="button" class="btn-mini-copy" id="btnCloseVoice">✕ Đóng</button>
+      </div>
+
+      <p class="vt-quote" id="vtQuote"></p>
+
+      <div class="vt-progress-track">
+        <div class="vt-progress-fill" id="vtProgress"></div>
+      </div>
+
+      <div class="vt-controls">
+        <span id="vtTimer">0:00 / 0:14</span>
+        <div style="display:flex; gap:6px;">
+          <button type="button" class="btn-mini-copy" id="btnVoiceReplay">↻ Nghe lại</button>
+          <button type="button" class="btn-mini-copy" id="btnVoiceNext">Thoại tiếp (1/3) →</button>
+        </div>
+      </div>
+    </div>
+
+    <button type="button" class="voice-pill-bar" id="voicePillBtn" title="Ấn để nghe &amp; hiện thoại giọng nói của Doãn Bách">
+      <span class="rec-dot"></span>
+      <span class="voice-wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+      <span class="voice-pill-label" id="voicePillText">Ghi âm thoại · Doãn Bách</span>
+      <span class="voice-pill-time" id="voicePillTime">0:14</span>
+    </button>
+  </div>
+
+  <!-- MODAL NPC -->
   <div class="npc-modal" id="npcModal">
     <div class="npc-modal-card">
       <button type="button" class="modal-close" id="closeModal">✕</button>
-      <div class="npc-avatar-box" style="margin:0 auto 12px; width:110px;" id="modalAvatarBox"></div>
-      <h3 id="modalName" style="font-family:'EB Garamond',serif; font-size:1.7rem;"></h3>
-      <p id="modalRole" style="font-family:'Be Vietnam Pro',sans-serif; font-size:0.78rem; color:var(--veranda-deep); font-weight:600; margin:4px 0 10px;"></p>
-      <p id="modalDesc" style="font-size:1.05rem; color:var(--text-muted); margin-bottom:16px;"></p>
-      <button type="button" class="ui-btn" id="modalGoBoard">🕸 Xem trên Sơ đồ nối dây</button>
+      <div class="npc-avatar-box" style="margin:0 auto 12px; width:116px;" id="modalAvatarBox"></div>
+      <h3 id="modalName" style="font-family:'EB Garamond',serif; font-size:1.65rem;"></h3>
+      <p id="modalRole" style="font-family:'Be Vietnam Pro',sans-serif; font-size:0.76rem; color:var(--veranda-deep); font-weight:600; margin:4px 0 10px;"></p>
+      <p id="modalDesc" style="font-size:1.02rem; color:var(--text-muted); margin-bottom:16px;"></p>
+      <button type="button" class="ui-btn" id="modalGoBoard">Xem trên Sơ đồ nối dây ↗</button>
     </div>
   </div>
 
@@ -1857,14 +1868,18 @@
 
   <script>
     /* ==========================================================
-       CẤU HÌNH NHANH — DÁN LINK ẢNH, NPC & NHẠC TẠI ĐÂY
+       CẤU HÌNH NHANH — DÁN LINK ẢNH, LINK NGUỒN, NPC & AUDIO
        ========================================================== */
     const CHAR_CONFIG = {
       mainSiteUrl: "https://vennelwyn-del.github.io/Baoungdoinhau/",
       playUrl: "#",
-      avatarSourceUrl: "#",
 
+      // Ảnh nhân vật chính + Link gắn trên block trong suốt
       avatar: "./assets/doanbach.png",
+      avatarSourceUrl: "#",
+      avatarSourceLabel: "Cre / Link ảnh Doãn Bách",
+
+      // Ảnh nền trang & Ảnh mờ khối block
       pageBg: "./assets/bg.jpg",
       blockBgs: {
         hero: "./assets/doanbach.png",
@@ -1872,122 +1887,155 @@
         board: "./assets/block-board.jpg"
       },
 
+      // Nhạc nền
       audioUrl: "./assets/bgm.mp3",
-      audioTitle: "Gió thu 11-A1",
+      audioTitle: "SÈVE Lounge",
 
+      // Danh sách thoại ghi âm giọng nói của Doãn Bách (audioUrl có thể để "" nếu chỉ chạy text + sóng âm)
+      voices: [
+        {
+          label: "VOICE 01 // TRÊN LỚP 11-A1",
+          duration: 14,
+          audioUrl: "./assets/voice-1.mp3",
+          text: "“Tuần sau là kỳ Nguyệt khảo tháng Mười rồi, phần trọng tâm môn Toán thầy Phương vừa khoanh vùng tớ có ghi chú lại ở tờ giấy kẹp đầu quyển vở này. Cậu cứ cầm xem trước đi, chỗ nào chữ tớ viết nhanh khó nhìn thì bảo tớ nhé.”"
+        },
+        {
+          label: "VOICE 02 // ÔN THI XUÂN KHẢO",
+          duration: 13,
+          audioUrl: "./assets/voice-2.mp3",
+          text: "“Tớ không sao đâu, chắc tại tối qua đọc thêm tài liệu chuẩn bị cho kỳ Xuân khảo Tiếng Anh nên hơi thiếu ngủ một chút thôi... Cậu đừng lo cho tớ, làm thử câu hình học số 12 này trước đi, lát nữa thầy Phương sẽ gọi chữa đấy.”"
+        },
+        {
+          label: "VOICE 03 // QUẦY BAR SÈVE",
+          duration: 15,
+          audioUrl: "./assets/voice-3.mp3",
+          text: "“Here is your iced mint lime soda — less ice, just as you asked. Enjoy your evening... Sao hôm nay cậu lại đi qua tận đoạn đường này thế? Ngồi đợi tớ một lát nhé, tớ sắp hết ca rồi.”"
+        }
+      ],
+
+      // Danh sách NPC + Link gắn trên từng ảnh NPC
       npcs: [
         {
           id: "han", cat: "friends", boardId: "node-han",
           name: "Lương Hân", hanzi: "梁欣", short: "梁欣",
           role: "17 tuổi · Bạn thân từ cấp 2 · Ngồi bàn trên",
-          img: "./assets/npc-luonghan.png",
-          desc: "Tiểu thư nhà họ Lương, cao 1m67, tóc nâu trà uốn sóng kẹp bạc, hay khoác cardigan len kem. Hướng ngoại, sôi nổi và rất tinh ý để ý sắc mặt bạn bè; thanh mai trúc mã ở trọ chung căn hộ với Cao Viễn."
+          img: "./assets/npc-luonghan.png", sourceUrl: "#", sourceLabel: "Link ảnh",
+          desc: "Tiểu thư nhà họ Lương, cao 1m67, dáng thon thả, tóc nâu trà uốn sóng nhẹ kẹp gọn bằng kẹp bạc, mặc đồng phục khoác cardigan len kem. Hướng ngoại, sôi nổi, rất biết để ý sắc mặt bạn bè; thanh mai trúc mã ở trọ chung căn hộ với Cao Viễn."
         },
         {
           id: "vien", cat: "friends", boardId: "node-vien",
           name: "Cao Viễn", hanzi: "高远", short: "高远",
           role: "17 tuổi · Bạn thân từ cấp 2 · Ngồi bàn trên",
-          img: "./assets/npc-caovien.png",
-          desc: "Con trai nhà họ Cao, cao 1m85, dáng cầu thủ bóng rổ, tóc đen gọn. Hướng ngoại, ấm áp nhưng cực kỳ biết ý và tôn trọng bạn bè; thanh mai trúc mã ở trọ chung căn hộ với Lương Hân."
+          img: "./assets/npc-caovien.png", sourceUrl: "#", sourceLabel: "Link ảnh",
+          desc: "Con trai nhà họ Cao, cao 1m85, dáng vẻ khỏe khoắn của cầu thủ bóng rổ, tóc đen cắt ngắn gọn gàng, khoác đồng phục ngoài áo phông đen. Sôi nổi, ấm áp, cực kỳ biết ý và tôn trọng bạn bè; thanh mai trúc mã ở trọ chung căn hộ với Lương Hân."
         },
         {
           id: "chinh", cat: "family", boardId: "node-chinh",
           name: "Doãn Chinh", hanzi: "尹征", short: "尹征",
-          role: "46 tuổi · Bố của Doãn Bách",
-          img: "./assets/npc-doanchinh.png",
-          desc: "Giám đốc cấp cao ngành Truyền thông tại Thượng Hải, cao 1m81, kính gọng titan không viền, vest tối màu phẳng phiu. Trước mặt hàng xóm và người ngoài luôn lịch thiệp, điềm đạm."
+          role: "46 tuổi · Giám đốc Truyền thông · Bố của Bách",
+          img: "./assets/npc-doanchinh.png", sourceUrl: "#", sourceLabel: "Link ảnh",
+          desc: "Cao 1m81, gương mặt góc cạnh nghiêm nghị, đeo kính gọng titan không viền, tóc chải gọn gàng, mặc vest tối màu phẳng phiu. Trước mặt hàng xóm và người ngoài luôn là phụ huynh trí thức lịch thiệp, điềm đạm."
         },
         {
           id: "bame", cat: "family", boardId: "node-bame",
           name: "Ba Mẹ {{user}}", hanzi: "", short: "BM",
           role: "Hàng xóm lâu năm cùng khu chung cư tầng 12",
-          img: "./assets/npc-bame.png",
-          desc: "Gia đình khá giả, tâm lý và luôn lắng nghe con. Hai nhà quen biết từ lâu; ngoài mặt luôn niềm nở, ấm áp với Bách và thường bảo bạn mang đồ ăn, quà sang tặng."
+          img: "./assets/npc-bame.png", sourceUrl: "#", sourceLabel: "Link ảnh",
+          desc: "Gia đình khá giả, cực kỳ tâm lý, luôn lắng nghe và không để con chịu thiệt. Hai nhà biết nhau từ lâu; ngoài mặt luôn niềm nở, ấm áp với Bách và thường bảo bạn mang đồ ăn, quà cáp sang tặng."
         },
         {
           id: "phuong", cat: "school", boardId: "node-phuong",
           name: "Thầy Phương", hanzi: "方老师", short: "方",
           role: "42 tuổi · GVCN & Giáo viên Toán 11-A1",
-          img: "./assets/npc-thayphuong.png",
-          desc: "Giáo viên nghiêm túc, công tâm của lớp trọng điểm 11-A1. Rất tin tưởng giao việc quản lý lớp và thu bài Nguyệt khảo cho Lớp trưởng Doãn Bách."
+          img: "./assets/npc-thayphuong.png", sourceUrl: "#", sourceLabel: "Link ảnh",
+          desc: "Nghiêm túc, công tâm, rất tin tưởng giao phó việc quản lý lớp 11-A1 và thu bài thi Nguyệt khảo cho Lớp trưởng Doãn Bách."
         },
         {
           id: "ngo", cat: "seve", boardId: "node-seve",
           name: "Chị Ngô Thanh", hanzi: "吴青", short: "吴青",
-          role: "29 tuổi · Chủ quán cà phê SÈVE",
-          img: "./assets/npc-chingo.png",
-          desc: "Chủ quán SÈVE Specialty Coffee & Lounge sang trọng gần trường. Rất quý sự chăm chỉ, sạch sẽ và khả năng nói tiếng Anh lưu loát của Bách."
+          role: "29 tuổi · Chủ quán SÈVE Specialty Coffee & Lounge",
+          img: "./assets/npc-chingo.png", sourceUrl: "#", sourceLabel: "Link ảnh",
+          desc: "Chủ quán cà phê sang trọng, yên tĩnh gần trường, thường có khách nước ngoài lui tới. Rất quý sự chăm chỉ, gọn gàng và khả năng giao tiếp tiếng Anh trôi chảy của Bách."
         },
         {
           id: "minh", cat: "seve", boardId: "node-seve",
           name: "Tôn Minh", hanzi: "孙明", short: "孙明",
           role: "20 tuổi · Sinh viên làm thêm tại SÈVE",
-          img: "./assets/npc-tonminh.png",
-          desc: "Làm thêm cùng ca pha chế với Doãn Bách tại SÈVE. Thân thiện, hay trò chuyện và quý mến Bách trong những ca chiều muộn."
+          img: "./assets/npc-tonminh.png", sourceUrl: "#", sourceLabel: "Link ảnh",
+          desc: "Làm thêm cùng ca pha chế với Doãn Bách tại SÈVE. Thân thiện, hòa đồng và quý mến Bách trong những buổi làm việc cuối ngày."
         },
         {
           id: "man", cat: "friends", boardId: "node-class",
           name: "Trương Mẫn", hanzi: "张敏", short: "张敏",
           role: "17 tuổi · Ủy viên Học tập lớp 11-A1",
-          img: "./assets/npc-truongman.png",
-          desc: "Đeo kính tròn, tóc ngắn ngang vai, cẩn thận. Hay xuống bàn cuối đối chiếu danh sách bài tập và phát đề ôn tập Nguyệt khảo cùng Bách."
+          img: "./assets/npc-truongman.png", sourceUrl: "#", sourceLabel: "Link ảnh",
+          desc: "Đeo kính tròn, tóc ngắn ngang vai, tính cách cẩn thận. Thường xuống bàn của Bách đối chiếu danh sách bài tập và phát đề ôn tập."
         },
         {
           id: "khang", cat: "friends", boardId: "node-class",
           name: "Lưu Khang", hanzi: "刘康", short: "刘康",
           role: "17 tuổi · Bạn cùng lớp dãy giữa",
-          img: "./assets/npc-luukhang.png",
-          desc: "Xởi lởi, giỏi môn Lý nhưng yếu Tiếng Anh nên giờ ra chơi hay chạy sang bàn của Bách và Cao Viễn để hỏi bài."
+          img: "./assets/npc-luukhang.png", sourceUrl: "#", sourceLabel: "Link ảnh",
+          desc: "Tính tình xởi lởi, học giỏi môn Lý nhưng yếu Tiếng Anh nên giờ ra chơi hay sang bàn Bách và Cao Viễn hỏi bài."
         },
         {
           id: "vu", cat: "school", boardId: "node-class",
           name: "Hồ Tiểu Vũ", hanzi: "胡小雨", short: "小雨",
           role: "16 tuổi · Đàn em lớp 10 (Hội Học Sinh)",
-          img: "./assets/npc-tieuvu.png",
-          desc: "Nhỏ nhắn, lễ phép, thi thoảng mang sổ kế hoạch khối 10 lên tìm “Đàn anh Doãn Bách” xin chữ ký."
+          img: "./assets/npc-tieuvu.png", sourceUrl: "#", sourceLabel: "Link ảnh",
+          desc: "Nhỏ nhắn, lễ phép, thi thoảng mang sổ kế hoạch khối 10 lên tìm “Đàn anh Doãn Bách” để xin chữ ký."
         },
         {
           id: "vy", cat: "school", boardId: "node-class",
           name: "Phạm Vỹ", hanzi: "范伟", short: "范伟",
           role: "18 tuổi · Đàn anh lớp 12 (Chủ tịch Hội HS)",
-          img: "./assets/npc-phamvy.png",
-          desc: "Chững chạc, đang ôn thi Cao khảo, rất trọng dụng và tin tưởng giao phó công việc Hội Học Sinh cho Bách."
+          img: "./assets/npc-phamvy.png", sourceUrl: "#", sourceLabel: "Link ảnh",
+          desc: "Chững chạc, đang ôn thi Cao khảo, rất trọng dụng và tin tưởng giao việc Hội Học Sinh cho Bách."
         }
       ]
     };
 
-    /* ===== LINK CƠ BẢN ===== */
+    /* ===== LINK CHÍNH & LINK ẢNH TRONG SUỐT ===== */
     document.getElementById("mainSiteTop").href = CHAR_CONFIG.mainSiteUrl;
     document.getElementById("mainSiteBottom").href = CHAR_CONFIG.mainSiteUrl;
-    const sourceLink = document.getElementById("sourceLink");
-    if (CHAR_CONFIG.avatarSourceUrl && CHAR_CONFIG.avatarSourceUrl !== "#") {
-      sourceLink.href = CHAR_CONFIG.avatarSourceUrl;
-      sourceLink.style.display = "inline-block";
-    }
+
     const playLink = document.getElementById("playLink");
     if (CHAR_CONFIG.playUrl && CHAR_CONFIG.playUrl !== "#") {
       playLink.href = CHAR_CONFIG.playUrl;
       playLink.style.display = "inline-block";
     }
 
-    /* ===== ẢNH NHÂN VẬT & NỀN ===== */
+    function bindLinkOverlay(anchorEl, url, labelText) {
+      anchorEl.querySelector("span:first-child").textContent = `🔗 ${labelText || "Link ảnh"}`;
+      if (url && url !== "#") {
+        anchorEl.href = url;
+        anchorEl.classList.remove("is-empty");
+      } else {
+        anchorEl.href = "#";
+        anchorEl.classList.add("is-empty");
+        anchorEl.addEventListener("click", (e) => {
+          if (anchorEl.getAttribute("href") === "#") {
+            e.preventDefault();
+            showToast("Bạn có thể dán link ảnh vào CHAR_CONFIG");
+          }
+        });
+      }
+    }
+
+    const mainImgLink = document.getElementById("mainImgLink");
+    bindLinkOverlay(mainImgLink, CHAR_CONFIG.avatarSourceUrl, CHAR_CONFIG.avatarSourceLabel);
+
+    /* ===== ẢNH BÁCH & NỀN ===== */
     const charImg = document.getElementById("charImg");
     const portraitFallback = document.getElementById("portraitFallback");
     function setAvatar(src) {
-      if (!src) {
-        charImg.style.display = "none";
-        portraitFallback.style.display = "flex";
-        return;
-      }
+      if (!src) { charImg.style.display = "none"; portraitFallback.style.display = "flex"; return; }
       charImg.style.display = "block";
       portraitFallback.style.display = "none";
       charImg.src = src;
       updateBoardThumb("bach", src);
     }
-    charImg.onerror = () => {
-      charImg.style.display = "none";
-      portraitFallback.style.display = "flex";
-    };
+    charImg.onerror = () => { charImg.style.display = "none"; portraitFallback.style.display = "flex"; };
     setAvatar(CHAR_CONFIG.avatar);
 
     const pageBgImg = document.getElementById("pageBgImg");
@@ -2011,30 +2059,32 @@
     setBlockBg("bg-npc", CHAR_CONFIG.blockBgs.npc);
     setBlockBg("bg-board", CHAR_CONFIG.blockBgs.board);
 
-    /* ===== 3 VÒNG TRÒN NGUYỆT QUẾ ===== */
-    document.querySelectorAll(".wreath-btn").forEach((btn) => {
+    /* ===== COPY BẢNG LỆNH & HỒ SƠ CHI TIẾT ===== */
+    function copyString(str, okMsg) {
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(str).then(() => showToast(okMsg));
+      } else {
+        const ta = document.createElement("textarea");
+        ta.value = str;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+        showToast(okMsg);
+      }
+    }
+
+    document.querySelectorAll(".cmd-row .btn-mini-copy").forEach((btn) => {
       btn.addEventListener("click", () => {
-        document.querySelectorAll(".wreath-btn").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        document.getElementById("wreathNote").textContent = btn.dataset.wreath;
+        copyString(btn.dataset.copy, `Đã copy lệnh ${btn.dataset.copy}!`);
       });
     });
 
-    /* ===== WECHAT PREVIEW ===== */
-    document.querySelectorAll(".wc-btn").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".wc-btn").forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        const box = document.getElementById("wechatPreview");
-        if (btn.dataset.wc === "turn1") {
-          box.innerHTML = `🔒 <b>Chưa kết bạn cá nhân</b><br><span style="color:var(--text-muted);">Ở Turn 1, bạn và Bách biết cửa nhà nhau nhưng chưa từng có WeChat hay số điện thoại riêng.</span>`;
-        } else {
-          box.innerHTML = `🌿 <b>Khoảnh khắc (3 ngày gần nhất)</b><br><span style="color:var(--text-muted);">Trang cá nhân sạch sẽ, chỉ có 1 bức ảnh góc bàn học với chậu bạc hà xanh — không dòng trạng thái.</span>`;
-        }
-      });
+    document.getElementById("btnCopyAllCmd").addEventListener("click", () => {
+      copyString("!tomtat\n!wechat", "Đã copy toàn bộ lệnh (!tomtat, !wechat)!");
     });
 
-    /* ===== TRÌNH TẠO NHANH HỒ SƠ {{USER}} ===== */
+    /* HỒ SƠ CHI TIẾT {{USER}} */
     const selectedSubjects = new Set(["Lý", "Hóa", "Sinh"]);
     document.querySelectorAll("#subjPills .subj-pill").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -2044,10 +2094,7 @@
           selectedSubjects.delete(s);
           btn.classList.remove("active");
         } else {
-          if (selectedSubjects.size >= 3) {
-            showToast("Đẳng cấp khảo chọn tối đa 3 môn!");
-            return;
-          }
+          if (selectedSubjects.size >= 3) { showToast("Đẳng cấp khảo chọn tối đa 3 môn!"); return; }
           selectedSubjects.add(s);
           btn.classList.add("active");
         }
@@ -2063,8 +2110,10 @@
         g === "male-top" ? "Nam — Vị trí: Top (Doãn Bách tự động theo Bot)" :
         g === "male-bot" ? "Nam — Vị trí: Bot (Doãn Bách tự động theo Top)" :
         "Nam — Vị trí: Switch (Doãn Bách tự động theo Switch)";
-      const look = document.getElementById("inLook").value.trim() || "[Mô tả ngoại hình & tính cách]";
-      const parents = document.getElementById("inParents").value.trim() || "[Tên, nghề nghiệp, thái độ niềm nở với nhà họ Doãn]";
+      const look = document.getElementById("inLook").value.trim() || "[Mô tả ngoại hình của bạn]";
+      const trait = document.getElementById("inTrait").value.trim() || "[Mô tả tính cách của bạn]";
+      const pInfo = document.getElementById("inParentsInfo").value.trim() || "[Tự điền theo ý bạn]";
+      const pFeel = document.getElementById("inParentsFeel").value.trim() || "[Cảm nhận riêng nếu có]";
       const subjs = Array.from(selectedSubjects).join(" · ");
 
       document.getElementById("templateBox").textContent =
@@ -2072,17 +2121,25 @@
 - Họ và tên: ${name}
 - Tuổi: 17 tuổi (Lớp 11-A1 / Cao nhị)
 - Giới tính & Vị trí: ${genderText}
-- Ngoại hình & Tính cách: ${look}
-- Tổ hợp 3 môn (Đẳng cấp khảo): Học sinh bình thường | ${subjs}
-- Ba Mẹ của bạn (Hàng xóm lâu năm): ${parents}`;
+- Ngoại hình & Khí chất: ${look}
+- Tính cách: ${trait}
+- Học lực & Tổ hợp môn tự chọn (Đẳng cấp khảo): Học sinh bình thường trong lớp trọng điểm | ${subjs}
+- Thiết lập Ba Mẹ của bạn (Hàng xóm lâu năm với nhà họ Doãn):
+  + Họ tên, Nghề nghiệp & Ngoại hình Ba Mẹ: ${pInfo}
+  + Không khí gia đình: Gia đình khá giả, ba mẹ cực kỳ tâm lý, luôn lắng nghe và không để con chịu thiệt.
+  + Thái độ với nhà họ Doãn & Bách: Hai nhà biết nhau từ lâu. ${pFeel}, nhưng ngoài mặt luôn niềm nở, ấm áp với Bách và thường xuyên bảo bạn đem đồ ăn, quà cáp sang tặng nhà Bách.`;
     }
 
-    ["inName", "inGender", "inLook", "inParents"].forEach((id) => {
+    ["inName", "inGender", "inLook", "inTrait", "inParentsInfo", "inParentsFeel"].forEach((id) => {
       document.getElementById(id).addEventListener("input", updateTemplateText);
     });
     updateTemplateText();
 
-    /* ===== RENDER TAB NPC + FILTER + MODAL ===== */
+    document.getElementById("btnCopyProfile").addEventListener("click", () => {
+      copyString(document.getElementById("templateBox").innerText, "Đã copy chi tiết hồ sơ của bạn!");
+    });
+
+    /* ===== RENDER TAB NPC ===== */
     function updateBoardThumb(npcId, src) {
       const thumb = document.querySelector(`.node-thumb[data-thumb="${npcId}"]`);
       if (!thumb || !src) return;
@@ -2105,6 +2162,10 @@
               <span>${npc.short}</span>
               <small class="hint-upload">Chưa có ảnh</small>
             </div>
+            <a class="img-link-overlay" id="link-npc-${npc.id}" href="#" target="_blank" rel="noopener noreferrer">
+              <span>🔗 ${npc.sourceLabel || "Link ảnh"}</span>
+              <span>↗</span>
+            </a>
           </div>
           <div class="npc-body">
             <div class="npc-name">${npc.name}${npc.hanzi ? `<span class="npc-hanzi">${npc.hanzi}</span>` : ""}</div>
@@ -2114,6 +2175,10 @@
         `;
         card.addEventListener("click", () => openNpcModal(npc));
         grid.appendChild(card);
+
+        const linkEl = document.getElementById(`link-npc-${npc.id}`);
+        linkEl.addEventListener("click", (e) => e.stopPropagation());
+        bindLinkOverlay(linkEl, npc.sourceUrl, npc.sourceLabel || "Link ảnh");
 
         const imgEl = document.getElementById(`img-npc-${npc.id}`);
         const fbEl = document.getElementById(`fb-npc-${npc.id}`);
@@ -2145,7 +2210,7 @@
       if (srcImg && srcImg.style.display !== "none" && srcImg.complete && srcImg.naturalWidth > 0) {
         box.innerHTML = `<img src="${srcImg.src}" alt="${npc.name}" />`;
       } else {
-        box.innerHTML = `<div class="npc-fallback" style="display:flex;"><span>${npc.short}</span></div>`;
+        box.innerHTML = `<div class="npc-fallback" style="display:flex; padding-bottom:6px;"><span>${npc.short}</span></div>`;
       }
       document.getElementById("npcModal").classList.add("open");
     }
@@ -2182,7 +2247,6 @@
     ];
 
     let focusedNodeId = null;
-
     function drawBoardWires() {
       const canvas = document.getElementById("boardCanvas");
       const svg = document.getElementById("wiresSvg");
@@ -2218,8 +2282,7 @@
 
         if (focusedNodeId && isRelated) {
           const otherId = edge.from === focusedNodeId ? edge.to : edge.from;
-          const otherLabel = document.getElementById(otherId).dataset.label;
-          relatedNotes.push(`<b>${otherLabel}</b> (${edge.label})`);
+          relatedNotes.push(`<b>${document.getElementById(otherId).dataset.label}</b> (${edge.label})`);
         }
 
         const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
@@ -2249,8 +2312,7 @@
       });
 
       if (focusedNodeId && relatedNotes.length) {
-        const focusName = document.getElementById(focusedNodeId).dataset.label;
-        detailBox.innerHTML = `📌 <b>${focusName}</b> đang nối dây tới: ${relatedNotes.join(" · ")}`;
+        detailBox.innerHTML = `📌 <b>${document.getElementById(focusedNodeId).dataset.label}</b> — kết nối với: ${relatedNotes.join(" · ")}`;
         detailBox.classList.add("show");
       } else {
         detailBox.classList.remove("show");
@@ -2282,7 +2344,107 @@
       btn.addEventListener("click", () => switchTab(btn.dataset.tab));
     });
 
-    /* ===== ÂM THANH + MUTE ===== */
+    /* ===== NÚT GHI ÂM THOẠI GIỌNG NÓI CHAR ===== */
+    const voiceAudio = document.getElementById("voiceAudio");
+    const voiceCard = document.getElementById("voiceCard");
+    const voicePillBtn = document.getElementById("voicePillBtn");
+    const vtLabel = document.getElementById("vtLabel");
+    const vtQuote = document.getElementById("vtQuote");
+    const vtProgress = document.getElementById("vtProgress");
+    const vtTimer = document.getElementById("vtTimer");
+    const btnVoiceNext = document.getElementById("btnVoiceNext");
+    const voicePillTime = document.getElementById("voicePillTime");
+
+    let voiceIdx = 0;
+    let voiceTickTimer = null;
+    let voiceElapsed = 0;
+    let customVoiceUrl = null;
+
+    function fmtSec(s) {
+      const sec = Math.max(0, Math.floor(s));
+      const m = Math.floor(sec / 60);
+      const r = sec % 60;
+      return `${m}:${r < 10 ? "0" : ""}${r}`;
+    }
+
+    function stopVoicePlayback() {
+      clearInterval(voiceTickTimer);
+      voiceAudio.pause();
+      voicePillBtn.classList.remove("playing");
+    }
+
+    function playVoiceAt(idx) {
+      stopVoicePlayback();
+      const item = CHAR_CONFIG.voices[idx];
+      vtLabel.textContent = item.label;
+      vtQuote.textContent = item.text;
+      btnVoiceNext.textContent = `Thoại tiếp (${idx + 1}/${CHAR_CONFIG.voices.length}) →`;
+      voiceCard.classList.add("open");
+      voicePillBtn.classList.add("playing");
+
+      const total = item.duration || 14;
+      voiceElapsed = 0;
+      vtProgress.style.width = "0%";
+      vtTimer.textContent = `0:00 / ${fmtSec(total)}`;
+      voicePillTime.textContent = fmtSec(total);
+
+      const srcToPlay = customVoiceUrl || item.audioUrl;
+      let usingRealAudio = false;
+
+      if (srcToPlay) {
+        voiceAudio.src = srcToPlay;
+        voiceAudio.currentTime = 0;
+        voiceAudio.play().then(() => {
+          usingRealAudio = true;
+        }).catch(() => {
+          usingRealAudio = false;
+        });
+      }
+
+      voiceTickTimer = setInterval(() => {
+        if (usingRealAudio && !voiceAudio.paused && voiceAudio.duration) {
+          const cur = voiceAudio.currentTime;
+          const dur = voiceAudio.duration;
+          vtProgress.style.width = `${Math.min(100, (cur / dur) * 100)}%`;
+          vtTimer.textContent = `${fmtSec(cur)} / ${fmtSec(dur)}`;
+          voicePillTime.textContent = fmtSec(dur - cur);
+        } else {
+          voiceElapsed += 0.25;
+          const pct = Math.min(100, (voiceElapsed / total) * 100);
+          vtProgress.style.width = `${pct}%`;
+          vtTimer.textContent = `${fmtSec(voiceElapsed)} / ${fmtSec(total)}`;
+          voicePillTime.textContent = fmtSec(Math.max(0, total - voiceElapsed));
+          if (voiceElapsed >= total) {
+            stopVoicePlayback();
+            voicePillTime.textContent = fmtSec(total);
+          }
+        }
+      }, 250);
+    }
+
+    voiceAudio.addEventListener("ended", () => stopVoicePlayback());
+
+    voicePillBtn.addEventListener("click", () => {
+      if (voiceCard.classList.contains("open") && voicePillBtn.classList.contains("playing")) {
+        stopVoicePlayback();
+        voiceCard.classList.remove("open");
+      } else {
+        playVoiceAt(voiceIdx);
+      }
+    });
+
+    document.getElementById("btnCloseVoice").addEventListener("click", () => {
+      stopVoicePlayback();
+      voiceCard.classList.remove("open");
+    });
+
+    document.getElementById("btnVoiceReplay").addEventListener("click", () => playVoiceAt(voiceIdx));
+    btnVoiceNext.addEventListener("click", () => {
+      voiceIdx = (voiceIdx + 1) % CHAR_CONFIG.voices.length;
+      playVoiceAt(voiceIdx);
+    });
+
+    /* ===== NHẠC NỀN BGM ===== */
     const bgmAudio = document.getElementById("bgmAudio");
     const btnAudio = document.getElementById("btnAudio");
     const btnMute = document.getElementById("btnMute");
@@ -2294,13 +2456,13 @@
       hasAudioError = true;
       btnAudio.classList.remove("is-playing");
       btnMute.style.display = "none";
-      audioLabel.textContent = "Nhạc";
+      audioLabel.textContent = "Nhạc nền";
     });
     bgmAudio.addEventListener("canplay", () => { hasAudioError = false; });
 
     btnAudio.addEventListener("click", async () => {
       if (!bgmAudio.src || hasAudioError) {
-        showToast("Chưa có file nhạc · Đặt ./assets/bgm.mp3 hoặc bấm 🖼 Ảnh & Nhạc");
+        showToast("Chưa có file nhạc · Đặt ./assets/bgm.mp3 hoặc chọn qua 🖼 Ảnh & Nhạc");
         document.getElementById("mediaDrawer").classList.add("open");
         return;
       }
@@ -2325,7 +2487,7 @@
       btnMute.textContent = bgmAudio.muted ? "🔇" : "🔊";
     });
 
-    /* ===== THỬ ẢNH & NHẠC TRỰC TIẾP ===== */
+    /* ===== THỬ ẢNH & FILE ÂM THANH TỪ MÁY ===== */
     document.getElementById("btnMediaDrawer").addEventListener("click", () => {
       document.getElementById("mediaDrawer").classList.toggle("open");
     });
@@ -2373,24 +2535,22 @@
         audioLabel.textContent = file.name.replace(/\.[^/.]+$/, "").slice(0, 12);
         showToast("Đang phát nhạc nền!");
       } catch {
-        showToast("Đã nạp nhạc · Bấm nút Nhạc để phát");
+        showToast("Đã nạp nhạc nền!");
       }
     });
 
-    /* ===== ĐỔI TÔNG MÀU, SÁNG TỐI, LÁ BAY, CHỤP ẢNH ===== */
-    document.getElementById("btnPalette").addEventListener("click", () => {
-      document.body.classList.toggle("sky-theme");
-      showToast(document.body.classList.contains("sky-theme") ? "Đã chuyển sang tông Sky Blue" : "Đã chuyển về tông Lychee Pink");
+    document.getElementById("pickVoice").addEventListener("change", (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      customVoiceUrl = URL.createObjectURL(file);
+      playVoiceAt(voiceIdx);
+      showToast("Đang phát file ghi âm của bạn!");
     });
 
-    document.getElementById("btnParticles").addEventListener("click", () => {
-      document.body.classList.toggle("no-particles");
-      showToast(document.body.classList.contains("no-particles") ? "Đã tắt hiệu ứng rơi" : "Đã bật hiệu ứng rơi");
-    });
-
+    /* ===== SÁNG / TỐI & CHỤP ẢNH ===== */
     const btnTheme = document.getElementById("btnTheme");
     function updateThemeBtn() {
-      btnTheme.textContent = document.body.classList.contains("dark-mode") ? "☀" : "☾";
+      btnTheme.textContent = document.body.classList.contains("dark-mode") ? "☀ Sáng" : "☾ Tối";
     }
     if (localStorage.getItem("doanbach_theme") === "dark") document.body.classList.add("dark-mode");
     updateThemeBtn();
@@ -2416,29 +2576,13 @@
       if (e.key === "Escape" && document.body.classList.contains("snap-mode")) toggleSnap(true);
     });
 
-    /* ===== COPY HỒ SƠ ===== */
-    document.getElementById("btnCopy").addEventListener("click", () => {
-      const text = document.getElementById("templateBox").innerText;
-      if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(text).then(() => showToast("Đã copy hồ sơ của bạn!"));
-      } else {
-        const ta = document.createElement("textarea");
-        ta.value = text;
-        document.body.appendChild(ta);
-        ta.select();
-        document.execCommand("copy");
-        document.body.removeChild(ta);
-        showToast("Đã copy hồ sơ của bạn!");
-      }
-    });
-
     let toastTimer;
     function showToast(msg) {
       const el = document.getElementById("toastMsg");
       el.textContent = msg;
       el.classList.add("show");
       clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => el.classList.remove("show"), 2400);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2500);
     }
   </script>
 </body>
