@@ -3,68 +3,72 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <title>Doãn Bách (尹柏) · Hồ sơ &amp; Nhân vật 11-A1</title>
+  <title>Doãn Bách (尹柏) · Hồ sơ Chi tiết &amp; Nhân vật 11-A1</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500;1,700&family=Dancing+Script:wght@600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
   <style>
     :root {
-      /* BẢNG MÀU CHÍNH */
-      --veranda: #6BB1AD;
-      --veranda-deep: #357773;
-      --sky-cloud: #A7BCBD;
-      --lychee: #EDECDB;
-      --melon: #E5A9A9;
-      --cupid: #E6748E;
-      --cupid-deep: #C24663;
+      /* CONCEPT MÀU: TRỜI XANH NẮNG SỚM & BONG BÓNG TRONG VEO */
+      --sky-deep: #2573A8;
+      --sky-azure: #58ACE2;
+      --sky-ice: #9FD9F8;
+      --aqua-spark: #53C6CF;
+      --cloud-white: #F6FBFF;
+      --prism-tint: #DDF3FF;
 
-      /* CHẾ ĐỘ SÁNG: LỚP KÍNH MỜ MẶC ĐỊNH LÀM NỔI CHỮ */
-      --bg-base: #EDECDB;
+      /* CHẾ ĐỘ SÁNG: KÍNH MỜ MẶC ĐỊNH LÀM NỔI CHỮ */
+      --bg-base: #E8F6FE;
       --page-overlay: linear-gradient(
-        135deg,
-        rgba(107, 177, 173, 0.34) 0%,
-        rgba(167, 188, 189, 0.28) 32%,
-        rgba(237, 236, 219, 0.58) 56%,
-        rgba(229, 169, 169, 0.38) 80%,
-        rgba(230, 116, 142, 0.34) 100%
+        140deg,
+        rgba(88, 172, 226, 0.36) 0%,
+        rgba(159, 217, 248, 0.34) 35%,
+        rgba(246, 251, 255, 0.56) 62%,
+        rgba(83, 198, 207, 0.28) 100%
       );
 
-      --scrim-block: rgba(237, 236, 219, 0.72);
-      --glass-card: rgba(255, 255, 252, 0.66);
-      --glass-topbar: rgba(237, 236, 219, 0.78);
-      --border-soft: rgba(107, 177, 173, 0.40);
-      --border-pink: rgba(230, 116, 142, 0.38);
-      --grid-line: rgba(107, 177, 173, 0.11);
+      --scrim-block: rgba(244, 250, 255, 0.72);
+      --glass-card: rgba(255, 255, 255, 0.68);
+      --glass-topbar: rgba(242, 249, 255, 0.80);
+      --border-soft: rgba(88, 172, 226, 0.36);
+      --border-aqua: rgba(83, 198, 207, 0.45);
+      --grid-line: rgba(88, 172, 226, 0.09);
 
-      --text-main: #1E2E30;
-      --text-muted: #495F61;
-      --shadow-card: 0 18px 42px rgba(45, 76, 75, 0.13);
-      --grad-accent: linear-gradient(135deg, #6BB1AD 0%, #E5A9A9 55%, #E6748E 100%);
-      --grad-title: linear-gradient(135deg, #357773 0%, #6BB1AD 45%, #E6748E 100%);
+      --text-main: #152D3D;
+      --text-muted: #42647B;
+      --warn-text: #B84A62;
+      --warn-bg: rgba(235, 134, 158, 0.14);
+      --warn-border: rgba(235, 134, 158, 0.42);
+      --shadow-card: 0 18px 42px rgba(37, 115, 168, 0.12);
+      --grad-accent: linear-gradient(135deg, #3A92CF 0%, #58ACE2 50%, #53C6CF 100%);
+      --grad-title: linear-gradient(135deg, #1A5C8E 0%, #3E9BDB 52%, #3BB9C4 100%);
     }
 
     body.dark-mode {
-      --bg-base: #101C1E;
+      /* CHẾ ĐỘ TỐI: BẦU TRỜI ĐÊM & ÁNH NƯỚC LẤP LÁNH */
+      --bg-base: #0A1622;
       --page-overlay: linear-gradient(
-        135deg,
-        rgba(16, 33, 35, 0.84) 0%,
-        rgba(24, 41, 44, 0.78) 50%,
-        rgba(48, 26, 34, 0.80) 100%
+        140deg,
+        rgba(10, 25, 39, 0.86) 0%,
+        rgba(16, 40, 61, 0.80) 52%,
+        rgba(13, 46, 56, 0.82) 100%
       );
 
-      --scrim-block: rgba(16, 28, 30, 0.74);
-      --glass-card: rgba(22, 39, 42, 0.68);
-      --glass-topbar: rgba(16, 28, 30, 0.80);
-      --border-soft: rgba(107, 177, 173, 0.32);
-      --border-pink: rgba(229, 169, 169, 0.30);
-      --grid-line: rgba(167, 188, 189, 0.06);
+      --scrim-block: rgba(12, 26, 40, 0.76);
+      --glass-card: rgba(18, 38, 56, 0.70);
+      --glass-topbar: rgba(10, 22, 34, 0.82);
+      --border-soft: rgba(121, 198, 245, 0.28);
+      --border-aqua: rgba(108, 217, 224, 0.32);
+      --grid-line: rgba(159, 217, 248, 0.05);
 
-      --text-main: #EDECDB;
-      --text-muted: #A7BCBD;
-      --veranda-deep: #85D0CC;
-      --cupid-deep: #F493A9;
-      --shadow-card: 0 20px 48px rgba(0, 0, 0, 0.48);
-      --grad-title: linear-gradient(135deg, #6BB1AD 0%, #EDECDB 50%, #E6748E 100%);
+      --text-main: #EFF8FF;
+      --text-muted: #9DC4DE;
+      --sky-deep: #7AC8F5;
+      --warn-text: #FF9EB4;
+      --warn-bg: rgba(255, 128, 158, 0.12);
+      --warn-border: rgba(255, 128, 158, 0.35);
+      --shadow-card: 0 20px 48px rgba(0, 0, 0, 0.50);
+      --grad-title: linear-gradient(135deg, #8FD6FF 0%, #FFFFFF 52%, #7CE7EE 100%);
     }
 
     * {
@@ -83,7 +87,7 @@
       font-family: "Be Vietnam Pro", -apple-system, BlinkMacSystemFont, sans-serif;
       background-color: var(--bg-base);
       color: var(--text-main);
-      line-height: 1.6;
+      line-height: 1.62;
       overflow-x: hidden;
       min-height: 100vh;
       min-height: 100dvh;
@@ -91,7 +95,7 @@
       transition: color 0.3s ease, background-color 0.3s ease;
     }
 
-    /* ===== LỚP ẢNH NỀN TOÀN TRANG (CHUẨN IOS & ANDROID) ===== */
+    /* ===== NỀN TOÀN TRANG (CHUẨN IOS & ANDROID) ===== */
     .page-bg-fixed {
       position: fixed;
       inset: 0;
@@ -99,10 +103,18 @@
       pointer-events: none;
       overflow: hidden;
       background:
-        radial-gradient(circle at 12% 14%, rgba(107, 177, 173, 0.50) 0%, transparent 45%),
-        radial-gradient(circle at 86% 18%, rgba(230, 116, 142, 0.42) 0%, transparent 45%),
-        radial-gradient(circle at 75% 84%, rgba(229, 169, 169, 0.46) 0%, transparent 48%),
-        radial-gradient(circle at 18% 86%, rgba(167, 188, 189, 0.48) 0%, transparent 45%),
+        radial-gradient(circle at 14% 16%, rgba(88, 172, 226, 0.48) 0%, transparent 46%),
+        radial-gradient(circle at 86% 14%, rgba(159, 217, 248, 0.58) 0%, transparent 45%),
+        radial-gradient(circle at 78% 82%, rgba(83, 198, 207, 0.42) 0%, transparent 48%),
+        radial-gradient(circle at 18% 85%, rgba(255, 255, 255, 0.65) 0%, transparent 44%),
+        var(--bg-base);
+    }
+
+    body.dark-mode .page-bg-fixed {
+      background:
+        radial-gradient(circle at 14% 16%, rgba(58, 146, 207, 0.28) 0%, transparent 46%),
+        radial-gradient(circle at 86% 14%, rgba(83, 198, 207, 0.22) 0%, transparent 45%),
+        radial-gradient(circle at 75% 84%, rgba(88, 172, 226, 0.22) 0%, transparent 48%),
         var(--bg-base);
     }
 
@@ -130,7 +142,8 @@
       background-size: 100% 100%, 34px 34px, 34px 34px;
     }
 
-    .leaves-layer {
+    /* ===== BONG BÓNG XÀ PHÒNG TRONG VEO BAY NHẸ ===== */
+    .bubbles-layer {
       position: fixed;
       inset: 0;
       pointer-events: none;
@@ -138,19 +151,30 @@
       z-index: 0;
     }
 
-    .leaf {
+    .bubble {
       position: absolute;
-      top: -10%;
-      font-size: 1.2rem;
-      opacity: 0.45;
-      animation: fallLeaf linear infinite;
+      bottom: -140px;
+      border-radius: 50%;
+      background: radial-gradient(
+        circle at 30% 28%,
+        rgba(255, 255, 255, 0.85) 0%,
+        rgba(159, 217, 248, 0.22) 32%,
+        rgba(83, 198, 207, 0.10) 64%,
+        rgba(221, 205, 255, 0.24) 86%,
+        rgba(255, 255, 255, 0.68) 100%
+      );
+      box-shadow:
+        inset 0 0 12px rgba(255, 255, 255, 0.68),
+        0 6px 18px rgba(88, 172, 226, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.55);
+      animation: floatBubble linear infinite;
     }
 
-    @keyframes fallLeaf {
-      0% { transform: translateY(-10vh) translateX(0) rotate(0deg); opacity: 0; }
-      15% { opacity: 0.55; }
-      85% { opacity: 0.5; }
-      100% { transform: translateY(110dvh) translateX(55px) rotate(300deg); opacity: 0; }
+    @keyframes floatBubble {
+      0% { transform: translateY(0) translateX(0) scale(0.95); opacity: 0; }
+      12% { opacity: 0.72; }
+      85% { opacity: 0.65; }
+      100% { transform: translateY(-118dvh) translateX(36px) scale(1.06); opacity: 0; }
     }
 
     /* ===== TOP BAR ===== */
@@ -181,9 +205,9 @@
       font-weight: 700;
       padding: 8px 15px;
       border-radius: 999px;
-      background: linear-gradient(135deg, var(--veranda), var(--sky-cloud));
+      background: var(--grad-accent);
       color: #fff;
-      box-shadow: 0 4px 14px rgba(107, 177, 173, 0.35);
+      box-shadow: 0 5px 16px rgba(58, 146, 207, 0.30);
       white-space: nowrap;
       transition: transform 0.15s ease, opacity 0.2s ease;
     }
@@ -218,9 +242,7 @@
       transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
     }
 
-    .radio-btn:hover {
-      border-color: var(--cupid);
-    }
+    .radio-btn:hover { border-color: var(--sky-azure); }
 
     .vinyl-disc {
       width: 26px;
@@ -229,9 +251,9 @@
       flex-shrink: 0;
       position: relative;
       background:
-        radial-gradient(circle at center, #EDECDB 0 18%, #E6748E 19% 38%, transparent 39%),
-        repeating-radial-gradient(circle at center, #1d282a 0 2px, #354a4d 2px 4px);
-      box-shadow: 0 2px 7px rgba(0, 0, 0, 0.24);
+        radial-gradient(circle at center, #F6FBFF 0 18%, #58ACE2 19% 38%, transparent 39%),
+        repeating-radial-gradient(circle at center, #142636 0 2px, #254866 2px 4px);
+      box-shadow: 0 2px 7px rgba(21, 45, 61, 0.25);
       animation: spinDisc 3.8s linear infinite;
       animation-play-state: paused;
     }
@@ -241,18 +263,16 @@
       position: absolute;
       inset: 0;
       border-radius: 50%;
-      background: linear-gradient(125deg, rgba(255, 255, 255, 0.35) 0%, transparent 48%, rgba(255, 255, 255, 0.16) 100%);
+      background: linear-gradient(125deg, rgba(255, 255, 255, 0.36) 0%, transparent 48%, rgba(255, 255, 255, 0.16) 100%);
     }
 
     .radio-btn.is-playing {
-      border-color: var(--cupid);
-      background: linear-gradient(135deg, rgba(107, 177, 173, 0.22), rgba(230, 116, 142, 0.24));
-      box-shadow: 0 4px 16px rgba(230, 116, 142, 0.24);
+      border-color: var(--aqua-spark);
+      background: linear-gradient(135deg, rgba(88, 172, 226, 0.22), rgba(83, 198, 207, 0.24));
+      box-shadow: 0 4px 16px rgba(88, 172, 226, 0.26);
     }
 
-    .radio-btn.is-playing .vinyl-disc {
-      animation-play-state: running;
-    }
+    .radio-btn.is-playing .vinyl-disc { animation-play-state: running; }
 
     @keyframes spinDisc {
       from { transform: rotate(0deg); }
@@ -261,7 +281,7 @@
 
     .radio-status {
       font-size: 0.72rem;
-      color: var(--cupid-deep);
+      color: var(--sky-deep);
       font-weight: 700;
     }
 
@@ -286,7 +306,7 @@
     }
 
     .ui-btn:hover {
-      border-color: var(--cupid);
+      border-color: transparent;
       background: var(--grad-accent);
       color: #fff;
     }
@@ -310,7 +330,7 @@
       -webkit-backdrop-filter: blur(16px);
       backdrop-filter: blur(16px);
       border: 1px solid var(--border-soft);
-      box-shadow: 0 8px 24px rgba(45, 76, 75, 0.08);
+      box-shadow: 0 8px 24px rgba(37, 115, 168, 0.08);
     }
 
     .tab-btn {
@@ -332,13 +352,13 @@
 
     .tab-btn:hover {
       color: var(--text-main);
-      background: rgba(107, 177, 173, 0.14);
+      background: rgba(88, 172, 226, 0.14);
     }
 
     .tab-btn.active {
       background: var(--grad-accent);
       color: #fff;
-      box-shadow: 0 6px 16px rgba(230, 116, 142, 0.28);
+      box-shadow: 0 6px 16px rgba(58, 146, 207, 0.28);
     }
 
     /* ===== CONTAINER ===== */
@@ -365,7 +385,7 @@
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* ===== LỚP KÍNH MỜ MẶC ĐỊNH CHO TẤT CẢ CÁC KHỐI ===== */
+    /* ===== LỚP KÍNH MỜ MẶC ĐỊNH CHO TẤT CẢ KHỐI ===== */
     .glass-block {
       position: relative;
       overflow: hidden;
@@ -380,8 +400,8 @@
       inset: 0;
       background-size: cover;
       background-position: center;
-      filter: blur(20px) saturate(1.15);
-      -webkit-filter: blur(20px) saturate(1.15);
+      filter: blur(20px) saturate(1.12);
+      -webkit-filter: blur(20px) saturate(1.12);
       transform: scale(1.12);
       z-index: 0;
       pointer-events: none;
@@ -403,7 +423,6 @@
 
     .block-content { position: relative; z-index: 2; }
 
-    /* Class kính mờ dùng chung cho mọi thẻ con */
     .frosted-card {
       background: var(--glass-card);
       -webkit-backdrop-filter: blur(14px);
@@ -422,12 +441,13 @@
       display: inline-block;
     }
 
-    .p-veranda { background: rgba(107, 177, 173, 0.22); color: var(--veranda-deep); border: 1px solid rgba(107, 177, 173, 0.45); }
-    .p-sky     { background: rgba(167, 188, 189, 0.26); color: var(--text-main); border: 1px solid rgba(167, 188, 189, 0.50); }
-    .p-melon   { background: rgba(229, 169, 169, 0.28); color: var(--cupid-deep); border: 1px solid rgba(229, 169, 169, 0.55); }
-    .p-cupid   { background: rgba(230, 116, 142, 0.20); color: var(--cupid-deep); border: 1px solid rgba(230, 116, 142, 0.45); }
+    .p-azure { background: rgba(88, 172, 226, 0.20); color: var(--sky-deep); border: 1px solid rgba(88, 172, 226, 0.42); }
+    .p-ice   { background: rgba(159, 217, 248, 0.30); color: var(--text-main); border: 1px solid rgba(159, 217, 248, 0.55); }
+    .p-aqua  { background: rgba(83, 198, 207, 0.22); color: var(--sky-deep); border: 1px solid rgba(83, 198, 207, 0.48); }
+    .p-cloud { background: rgba(255, 255, 255, 0.55); color: var(--text-main); border: 1px solid rgba(88, 172, 226, 0.35); }
+    body.dark-mode .p-cloud { background: rgba(30, 58, 82, 0.55); }
 
-    /* ===== TAB 1: HERO & SỰ KIỆN + LỆNH ===== */
+    /* ===== HERO ===== */
     .hero-panel { padding: clamp(18px, 3.4vw, 40px); }
 
     .hero-topbar-strip {
@@ -447,7 +467,7 @@
       display: grid;
       grid-template-columns: minmax(250px, 325px) minmax(0, 1fr);
       gap: clamp(22px, 4vw, 48px);
-      align-items: center;
+      align-items: start;
     }
 
     .polaroid-col { min-width: 0; }
@@ -457,10 +477,10 @@
       background: var(--glass-card);
       -webkit-backdrop-filter: blur(14px);
       backdrop-filter: blur(14px);
-      border: 1px solid rgba(167, 188, 189, 0.55);
+      border: 1px solid rgba(159, 217, 248, 0.65);
       border-radius: 14px;
       padding: 13px 13px 16px;
-      box-shadow: 0 18px 38px rgba(45, 76, 75, 0.16);
+      box-shadow: 0 18px 38px rgba(37, 115, 168, 0.16);
       transform: rotate(-1.3deg);
       transition: transform 0.25s ease;
     }
@@ -474,9 +494,9 @@
       top: -10px;
       left: 50%;
       transform: translateX(-50%) rotate(2deg);
-      background: linear-gradient(90deg, rgba(107, 177, 173, 0.78), rgba(229, 169, 169, 0.82), rgba(230, 116, 142, 0.78));
-      border-left: 2px dotted rgba(255, 255, 255, 0.75);
-      border-right: 2px dotted rgba(255, 255, 255, 0.75);
+      background: linear-gradient(90deg, rgba(88, 172, 226, 0.78), rgba(159, 217, 248, 0.85), rgba(83, 198, 207, 0.78));
+      border-left: 2px dotted rgba(255, 255, 255, 0.8);
+      border-right: 2px dotted rgba(255, 255, 255, 0.8);
       z-index: 3;
     }
 
@@ -486,7 +506,7 @@
       aspect-ratio: 3 / 4;
       border-radius: 10px;
       overflow: hidden;
-      background: linear-gradient(155deg, rgba(107, 177, 173, 0.28), rgba(237, 236, 219, 0.75), rgba(229, 169, 169, 0.38));
+      background: linear-gradient(155deg, rgba(88, 172, 226, 0.28), rgba(246, 251, 255, 0.85), rgba(83, 198, 207, 0.30));
       display: flex;
       align-items: center;
       justify-content: center;
@@ -524,8 +544,8 @@
       font-weight: 600;
       padding: 4px 10px;
       border-radius: 999px;
-      background: rgba(20, 34, 36, 0.76);
-      color: #EDECDB;
+      background: rgba(16, 40, 61, 0.76);
+      color: #EFF8FF;
       text-decoration: none;
     }
 
@@ -550,7 +570,7 @@
       height: 20px;
       border-radius: 50%;
       border: 2px solid #fff;
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.16);
+      box-shadow: 0 2px 6px rgba(21, 45, 61, 0.16);
     }
 
     .hero-info { min-width: 0; }
@@ -591,27 +611,27 @@
       -webkit-backdrop-filter: blur(14px);
       backdrop-filter: blur(14px);
       border: 1px solid var(--border-soft);
-      border-left: 4px solid var(--cupid);
+      border-left: 4px solid var(--sky-azure);
       font-family: "Cormorant Garamond", serif;
       font-style: italic;
       font-size: 1.2rem;
       line-height: 1.45;
       color: var(--text-main);
-      margin-bottom: 16px;
+      margin-bottom: 15px;
     }
 
     .stats-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 10px;
-      margin-bottom: 15px;
+      margin-bottom: 14px;
     }
 
     .stat-card {
       border-radius: 12px;
       padding: 10px 13px;
       display: flex;
-      align-items: center;
+      align-items: flex-start;
       gap: 10px;
       min-width: 0;
     }
@@ -624,6 +644,7 @@
       place-items: center;
       font-size: 1rem;
       flex-shrink: 0;
+      margin-top: 2px;
     }
 
     .stat-k {
@@ -635,13 +656,13 @@
     }
 
     .stat-v {
-      font-size: 0.84rem;
+      font-size: 0.82rem;
       font-weight: 600;
       color: var(--text-main);
-      word-break: break-word;
+      line-height: 1.45;
     }
 
-    .tags-colorful { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 15px; }
+    .tags-colorful { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
     .tag-c { font-size: 0.75rem; font-weight: 500; padding: 4px 10px; border-radius: 999px; }
 
     .hero-bottom-row {
@@ -654,15 +675,15 @@
     .warn-pill {
       padding: 10px 14px;
       border-radius: 12px;
-      background: var(--glass-card);
-      -webkit-backdrop-filter: blur(14px);
-      backdrop-filter: blur(14px);
-      border: 1px solid var(--border-pink);
+      background: var(--warn-bg);
+      -webkit-backdrop-filter: blur(12px);
+      backdrop-filter: blur(12px);
+      border: 1px solid var(--warn-border);
       font-size: 0.78rem;
       color: var(--text-main);
     }
 
-    .warn-pill b { color: var(--cupid-deep); font-family: "JetBrains Mono", monospace; }
+    .warn-pill b { color: var(--warn-text); font-family: "JetBrains Mono", monospace; }
 
     .cta-play {
       text-decoration: none;
@@ -672,12 +693,12 @@
       color: #fff;
       font-weight: 700;
       font-size: 0.84rem;
-      box-shadow: 0 10px 22px rgba(230, 116, 142, 0.30);
+      box-shadow: 0 10px 22px rgba(58, 146, 207, 0.30);
       white-space: nowrap;
       text-align: center;
     }
 
-    /* KHỐI SỰ KIỆN & LỆNH */
+    /* ===== SECTION CHUNG ===== */
     .sub-block { margin-top: 24px; padding: clamp(18px, 3vw, 28px); }
 
     .section-head {
@@ -686,14 +707,14 @@
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 10px;
-      margin-bottom: 14px;
+      margin-bottom: 16px;
     }
 
     .section-sub {
       font-family: "JetBrains Mono", monospace;
       font-size: 0.73rem;
       font-weight: 600;
-      color: var(--veranda-deep);
+      color: var(--sky-deep);
       text-transform: uppercase;
       letter-spacing: 0.06em;
     }
@@ -705,6 +726,146 @@
       line-height: 1.15;
     }
 
+    /* ===== MỤC VOICE (PHÁT GIỌNG NÓI NHÂN VẬT) ===== */
+    .voice-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .voice-card {
+      border-radius: 16px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .voice-card.is-playing {
+      border-color: var(--aqua-spark);
+      box-shadow: 0 10px 26px rgba(83, 198, 207, 0.22);
+    }
+
+    .voice-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .voice-meta { min-width: 0; }
+    .voice-tag {
+      font-family: "JetBrains Mono", monospace;
+      font-size: 0.68rem;
+      color: var(--sky-deep);
+      font-weight: 600;
+    }
+    .voice-title {
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .voice-play-btn {
+      flex-shrink: 0;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      min-height: 36px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: var(--grad-accent);
+      color: #fff;
+      font-family: inherit;
+      font-size: 0.74rem;
+      font-weight: 600;
+      cursor: pointer;
+      box-shadow: 0 4px 12px rgba(58, 146, 207, 0.24);
+    }
+
+    .voice-wave {
+      display: inline-flex;
+      align-items: center;
+      gap: 2.5px;
+      height: 12px;
+    }
+
+    .voice-wave span {
+      width: 2.5px;
+      height: 5px;
+      border-radius: 2px;
+      background: #fff;
+    }
+
+    .voice-card.is-playing .voice-wave span {
+      animation: wavePulse 0.65s ease-in-out infinite alternate;
+    }
+    .voice-card.is-playing .voice-wave span:nth-child(2) { animation-delay: 0.15s; }
+    .voice-card.is-playing .voice-wave span:nth-child(3) { animation-delay: 0.30s; }
+    .voice-card.is-playing .voice-wave span:nth-child(4) { animation-delay: 0.45s; }
+
+    @keyframes wavePulse {
+      from { height: 4px; }
+      to { height: 13px; }
+    }
+
+    .voice-line {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      font-style: italic;
+      line-height: 1.58;
+      padding-left: 11px;
+      border-left: 2px solid var(--sky-ice);
+    }
+
+    /* ===== CHI TIẾT TÍNH CÁCH, SỞ THÍCH & HỌC ĐƯỜNG ===== */
+    .detail-2grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .detail-card {
+      border-radius: 16px;
+      padding: 18px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .detail-card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 4px;
+    }
+    .bar-azure::before { background: var(--sky-azure); }
+    .bar-aqua::before  { background: var(--aqua-spark); }
+
+    .detail-title {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--text-main);
+    }
+
+    .detail-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      line-height: 1.58;
+    }
+
+    .detail-list li strong {
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    /* ===== 3 SỰ KIỆN TƯƠNG TÁC ===== */
     .events-3grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -724,21 +885,20 @@
       top: 0; left: 0; right: 0;
       height: 4px;
     }
-    .bar-veranda::before { background: var(--veranda); }
-    .bar-melon::before   { background: var(--melon); }
-    .bar-cupid::before   { background: var(--cupid); }
 
     .ev-num {
       font-family: "JetBrains Mono", monospace;
       font-size: 0.71rem;
       font-weight: 600;
+      color: var(--sky-deep);
       margin-bottom: 5px;
       display: block;
     }
 
     .ev-title { font-size: 1rem; font-weight: 700; margin-bottom: 6px; }
-    .ev-text  { font-size: 0.83rem; color: var(--text-muted); line-height: 1.58; }
+    .ev-text  { font-size: 0.83rem; color: var(--text-muted); line-height: 1.6; }
 
+    /* ===== LỆNH & MẪU HỒ SƠ ===== */
     .play-2col {
       display: grid;
       grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
@@ -753,23 +913,24 @@
 
     .cmd-list {
       display: flex;
-      flex-wrap: wrap;
+      flex-direction: column;
       gap: 8px;
       margin-top: 12px;
     }
 
     .cmd-chip {
-      font-size: 0.78rem;
-      padding: 7px 12px;
+      font-size: 0.81rem;
+      padding: 9px 12px;
       border-radius: 10px;
       background: var(--glass-card);
       border: 1px solid var(--border-soft);
+      line-height: 1.5;
     }
 
     .cmd-chip code {
       font-family: "JetBrains Mono", monospace;
       font-weight: 600;
-      color: var(--cupid-deep);
+      color: var(--sky-deep);
     }
 
     .template-head {
@@ -778,11 +939,11 @@
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 8px;
-      margin-bottom: 10px;
+      margin-bottom: 8px;
     }
 
     .template-note {
-      font-size: 0.75rem;
+      font-size: 0.76rem;
       color: var(--text-muted);
       margin-bottom: 8px;
     }
@@ -790,13 +951,13 @@
     .template-code {
       font-family: "JetBrains Mono", monospace;
       font-size: 0.73rem;
-      line-height: 1.55;
+      line-height: 1.56;
       white-space: pre-wrap;
       overflow-wrap: anywhere;
       word-break: break-word;
       user-select: all;
       -webkit-user-select: all;
-      padding: 13px 14px;
+      padding: 14px;
       border-radius: 12px;
       background: var(--glass-card);
       border: 1px dashed var(--border-soft);
@@ -822,7 +983,7 @@
       transition: transform 0.2s ease, border-color 0.2s ease;
     }
 
-    .npc-card:hover { transform: translateY(-2px); border-color: var(--cupid); }
+    .npc-card:hover { transform: translateY(-2px); border-color: var(--aqua-spark); }
 
     .npc-avatar-box {
       width: 82px;
@@ -831,7 +992,7 @@
       overflow: hidden;
       flex-shrink: 0;
       border: 1.5px solid var(--border-soft);
-      background: linear-gradient(145deg, rgba(107, 177, 173, 0.28), rgba(229, 169, 169, 0.34));
+      background: linear-gradient(145deg, rgba(88, 172, 226, 0.28), rgba(246, 251, 255, 0.72), rgba(83, 198, 207, 0.28));
       display: flex;
       align-items: center;
       justify-content: center;
@@ -851,15 +1012,15 @@
       font-family: "Cormorant Garamond", serif;
       font-size: 1.5rem;
       font-weight: 700;
-      color: var(--veranda-deep);
+      color: var(--sky-deep);
       line-height: 1.1;
     }
 
     .npc-body { min-width: 0; flex: 1; }
     .npc-name { font-size: 0.98rem; font-weight: 700; color: var(--text-main); line-height: 1.25; }
     .npc-hanzi { font-size: 0.82rem; font-weight: 500; color: var(--text-muted); margin-left: 4px; }
-    .npc-meta { font-size: 0.72rem; color: var(--veranda-deep); font-weight: 600; margin: 4px 0 6px; }
-    .npc-desc { font-size: 0.79rem; color: var(--text-muted); line-height: 1.52; }
+    .npc-meta { font-size: 0.72rem; color: var(--sky-deep); font-weight: 600; margin: 4px 0 6px; }
+    .npc-desc { font-size: 0.79rem; color: var(--text-muted); line-height: 1.55; }
 
     /* ===== TAB 3: SƠ ĐỒ NỐI DÂY NOTE MỐI QUAN HỆ ===== */
     .board-panel { padding: clamp(18px, 3vw, 30px); }
@@ -885,7 +1046,7 @@
       background-color: var(--glass-card);
       -webkit-backdrop-filter: blur(14px);
       backdrop-filter: blur(14px);
-      background-image: radial-gradient(rgba(107, 177, 173, 0.22) 1.2px, transparent 1.2px);
+      background-image: radial-gradient(rgba(88, 172, 226, 0.24) 1.2px, transparent 1.2px);
       background-size: 20px 20px;
       overflow: hidden;
     }
@@ -929,7 +1090,7 @@
       backdrop-filter: blur(8px);
       color: var(--text-main);
       border: 1px solid var(--border-soft);
-      box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+      box-shadow: 0 3px 10px rgba(21, 45, 61, 0.08);
       white-space: nowrap;
       transition: opacity 0.25s ease, transform 0.25s ease;
     }
@@ -950,7 +1111,7 @@
       position: relative;
       border-radius: 14px;
       padding: 15px 13px 12px;
-      box-shadow: 0 10px 24px rgba(32, 49, 51, 0.10);
+      box-shadow: 0 10px 24px rgba(37, 115, 168, 0.11);
       cursor: pointer;
       display: flex;
       align-items: center;
@@ -959,15 +1120,15 @@
       transition: transform 0.2s ease, opacity 0.25s ease, box-shadow 0.2s ease;
     }
 
-    .board-node:hover { transform: translateY(-2px); box-shadow: 0 14px 28px rgba(32, 49, 51, 0.16); }
+    .board-node:hover { transform: translateY(-2px); box-shadow: 0 14px 28px rgba(37, 115, 168, 0.18); }
 
     .board-node.center-node {
-      border: 2px solid var(--cupid);
-      background: linear-gradient(145deg, rgba(107, 177, 173, 0.22), var(--glass-card), rgba(229, 169, 169, 0.24));
+      border: 2px solid var(--sky-azure);
+      background: linear-gradient(145deg, rgba(88, 172, 226, 0.22), var(--glass-card), rgba(83, 198, 207, 0.24));
     }
 
     .board-node.dimmed { opacity: 0.34; }
-    .board-node.focused { border-color: var(--cupid); box-shadow: 0 0 0 3px rgba(230, 116, 142, 0.24); }
+    .board-node.focused { border-color: var(--aqua-spark); box-shadow: 0 0 0 3px rgba(83, 198, 207, 0.26); }
 
     .pin-dot {
       position: absolute;
@@ -978,7 +1139,7 @@
       height: 14px;
       border-radius: 50%;
       border: 2px solid #fff;
-      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
+      box-shadow: 0 2px 5px rgba(21, 45, 61, 0.25);
     }
 
     .node-thumb {
@@ -987,8 +1148,8 @@
       border-radius: 50%;
       overflow: hidden;
       flex-shrink: 0;
-      border: 2px solid var(--veranda);
-      background: linear-gradient(135deg, var(--veranda), var(--melon));
+      border: 2px solid var(--sky-azure);
+      background: linear-gradient(135deg, var(--sky-azure), var(--aqua-spark));
       display: flex;
       align-items: center;
       justify-content: center;
@@ -1060,7 +1221,7 @@
     /* ===== RESPONSIVE IOS & ANDROID ===== */
     @media (max-width: 1080px) {
       .npc-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .play-2col { grid-template-columns: 1fr; }
+      .play-2col, .detail-2grid, .voice-grid { grid-template-columns: 1fr; }
       .board-grid { gap: 48px 26px; }
     }
 
@@ -1097,16 +1258,19 @@
   </div>
   <div class="page-bg-overlay" aria-hidden="true"></div>
 
-  <!-- LÁ RƠI NHẸ -->
-  <div class="leaves-layer" aria-hidden="true">
-    <span class="leaf" style="left:8%; animation-duration:16s; animation-delay:0s;">🍂</span>
-    <span class="leaf" style="left:26%; animation-duration:20s; animation-delay:3s;">🌸</span>
-    <span class="leaf" style="left:48%; animation-duration:17s; animation-delay:5s;">🍃</span>
-    <span class="leaf" style="left:69%; animation-duration:21s; animation-delay:1s;">🍂</span>
-    <span class="leaf" style="left:88%; animation-duration:18s; animation-delay:4s;">🌸</span>
+  <!-- BONG BÓNG TRONG VEO BAY NHẸ -->
+  <div class="bubbles-layer" aria-hidden="true">
+    <span class="bubble" style="left:7%; width:38px; height:38px; animation-duration:15s; animation-delay:0s;"></span>
+    <span class="bubble" style="left:21%; width:22px; height:22px; animation-duration:19s; animation-delay:4s;"></span>
+    <span class="bubble" style="left:38%; width:54px; height:54px; animation-duration:22s; animation-delay:2s;"></span>
+    <span class="bubble" style="left:59%; width:28px; height:28px; animation-duration:16s; animation-delay:6s;"></span>
+    <span class="bubble" style="left:76%; width:46px; height:46px; animation-duration:20s; animation-delay:1s;"></span>
+    <span class="bubble" style="left:90%; width:24px; height:24px; animation-duration:17s; animation-delay:5s;"></span>
   </div>
 
+  <!-- ÂM THANH: RADIO + VOICE -->
   <audio id="bgmAudio" loop preload="metadata" playsinline></audio>
+  <audio id="voiceAudio" preload="metadata" playsinline></audio>
 
   <!-- TOP BAR -->
   <header class="top-bar">
@@ -1129,7 +1293,7 @@
   <!-- THANH CHUYỂN TAB -->
   <div class="tab-bar-wrap">
     <div class="tab-bar" role="tablist">
-      <button type="button" class="tab-btn active" data-tab="tab-bach">🍂 Doãn Bách</button>
+      <button type="button" class="tab-btn active" data-tab="tab-bach">🫧 Doãn Bách</button>
       <button type="button" class="tab-btn" data-tab="tab-npc">👥 Hồ sơ NPC</button>
       <button type="button" class="tab-btn" data-tab="tab-board">🕸 Sơ đồ Quan hệ</button>
     </div>
@@ -1138,11 +1302,11 @@
   <main class="page-shell">
 
     <!-- =====================================================
-         TAB 1: DOÃN BÁCH
+         TAB 1: HỒ SƠ CHI TIẾT DOÃN BÁCH + VOICE + SỰ KIỆN + LỆNH
          ===================================================== -->
     <section class="tab-panel active" id="tab-bach">
 
-      <!-- HERO -->
+      <!-- 1. HERO CHI TIẾT -->
       <div class="glass-block hero-panel">
         <div class="block-bg-layer"></div>
         <div class="block-bg-scrim"></div>
@@ -1150,11 +1314,11 @@
         <div class="block-content">
           <div class="hero-topbar-strip">
             <div class="pill-group">
-              <span class="pill p-veranda">🍂 LỚP 11-A1 · CAO NHỊ</span>
-              <span class="pill p-sky">☕ BARISTA TẠI SÈVE</span>
-              <span class="pill p-melon">🏠 HÀNG XÓM TẦNG 12</span>
+              <span class="pill p-azure">🫧 LỚP 11-A1 · CAO NHỊ</span>
+              <span class="pill p-aqua">☕ BARISTA TẠI SÈVE</span>
+              <span class="pill p-ice">🏠 CHUNG CƯ TẦNG 12</span>
             </div>
-            <span class="pill p-cupid">SHANGHAI AUTUMN ᰔᩚ</span>
+            <span class="pill p-cloud">SHANGHAI AUTUMN ᰔᩚ</span>
           </div>
 
           <div class="hero-grid">
@@ -1165,7 +1329,7 @@
                   <img id="charImg" src="./assets/doanbach.png" alt="Doãn Bách" />
                   <div class="portrait-fallback" id="portraitFallback">
                     <div class="hanzi-big">尹柏</div>
-                    <span class="pill p-veranda">DOÃN BÁCH · 11-A1</span>
+                    <span class="pill p-azure">DOÃN BÁCH · 11-A1</span>
                   </div>
                   <a id="sourceLink" href="#" target="_blank" rel="noopener noreferrer" class="source-badge" style="display:none;">
                     Nguồn ảnh ♐︎
@@ -1174,12 +1338,12 @@
                 <div class="polaroid-caption">Doãn Bách · Bàn cuối cạnh cửa sổ</div>
               </div>
 
-              <div class="palette-strip" title="Veranda Blue · Sky Cloud · Lychee · Melon · Cupid Pink">
-                <span class="swatch" style="background:#6BB1AD;"></span>
-                <span class="swatch" style="background:#A7BCBD;"></span>
-                <span class="swatch" style="background:#EDECDB;"></span>
-                <span class="swatch" style="background:#E5A9A9;"></span>
-                <span class="swatch" style="background:#E6748E;"></span>
+              <div class="palette-strip" title="Bảng màu Trời xanh & Bong bóng">
+                <span class="swatch" style="background:#2573A8;"></span>
+                <span class="swatch" style="background:#58ACE2;"></span>
+                <span class="swatch" style="background:#9FD9F8;"></span>
+                <span class="swatch" style="background:#53C6CF;"></span>
+                <span class="swatch" style="background:#F6FBFF;"></span>
               </div>
             </div>
 
@@ -1188,7 +1352,7 @@
                 <h1 class="hero-name">Doãn Bách</h1>
                 <span class="hero-hanzi">· 尹柏 ·</span>
               </div>
-              <p class="hero-role">𐚁. Lớp trưởng 11-A1 · Đứng đầu khối · Làm thêm pha chế tại quán cà phê SÈVE</p>
+              <p class="hero-role">𐚁. Lớp trưởng lớp trọng điểm 11-A1 · Đứng đầu khối · Làm thêm pha chế tại quán cà phê SÈVE</p>
 
               <blockquote class="quote-note">
                 “Tớ không sao đâu, chắc tại tối qua đọc thêm tài liệu chuẩn bị cho kỳ Xuân khảo Tiếng Anh nên hơi thiếu ngủ một chút... Cậu đừng lo cho tớ, làm thử câu hình học số 12 này trước đi.”
@@ -1196,43 +1360,43 @@
 
               <div class="stats-grid">
                 <div class="stat-card frosted-card">
-                  <div class="stat-ico p-veranda">🎓</div>
+                  <div class="stat-ico p-azure">🎓</div>
                   <div>
-                    <span class="stat-k">Tuổi &amp; Vóc dáng</span>
-                    <span class="stat-v">17 tuổi · 1m82 · Dáng mảnh</span>
+                    <span class="stat-k">Vóc dáng &amp; Làn da</span>
+                    <span class="stat-v">17 tuổi · Cao 1m82, dáng cao gầy mảnh cân đối, vai thẳng, xương quai xanh sắc nét, da trắng lạnh</span>
                   </div>
                 </div>
                 <div class="stat-card frosted-card">
-                  <div class="stat-ico p-sky">👁️</div>
+                  <div class="stat-ico p-ice">👁️</div>
                   <div>
-                    <span class="stat-k">Diện mạo</span>
-                    <span class="stat-v">Tóc đen · Mắt xám lục nhạt</span>
+                    <span class="stat-k">Gương mặt &amp; Đường nét</span>
+                    <span class="stat-v">Tóc đen mềm hơi rối rủ nhẹ qua trán, mắt dài hẹp màu xám tro pha lục nhạt, vệt hồng xám nhạt dưới bọng mắt, nốt ruồi nhỏ mờ gần gò má trái dưới đuôi mắt</span>
                   </div>
                 </div>
                 <div class="stat-card frosted-card">
-                  <div class="stat-ico p-melon">☕</div>
+                  <div class="stat-ico p-aqua">☕</div>
                   <div>
-                    <span class="stat-k">Nghề làm thêm</span>
-                    <span class="stat-v">Barista tại SÈVE · Tiếng Anh lưu loát</span>
+                    <span class="stat-k">Học tập &amp; Nghề làm thêm</span>
+                    <span class="stat-v">Top 1 khối (giỏi Toán &amp; Tiếng Anh), chữ viết tay thanh mảnh. Barista tại SÈVE — pha Pour-over, Espresso điêu luyện &amp; nói tiếng Anh trôi chảy</span>
                   </div>
                 </div>
                 <div class="stat-card frosted-card">
-                  <div class="stat-ico p-cupid">🌿</div>
+                  <div class="stat-ico p-cloud">🌿</div>
                   <div>
-                    <span class="stat-k">Mùi hương &amp; Dấu ấn</span>
-                    <span class="stat-v">Chanh xanh · Bạc hà · Trà trắng · Nốt ruồi dưới mắt trái</span>
+                    <span class="stat-k">Mùi hương &amp; Trang phục</span>
+                    <span class="stat-v">Hương chanh xanh pha lá bạc hà thanh mát, mùi xà phòng hương trà trắng trên áo sơ mi trắng đồng phục phẳng phiu; ngón tay thon dài rõ khớp</span>
                   </div>
                 </div>
               </div>
 
               <div class="tags-colorful">
-                <span class="tag-c p-veranda">#HọcĐườngThượngHải</span>
-                <span class="tag-c p-melon">#Slowburn</span>
-                <span class="tag-c p-cupid">#NgượcTâmTrầmLắng</span>
-                <span class="tag-c p-sky">#LớpTrưởngHàngXóm</span>
-                <span class="tag-c p-veranda">#SliceOfLife</span>
-                <span class="tag-c p-melon">#TâmLýHọc</span>
-                <span class="tag-c p-cupid">#ThaoTúngTâmLý</span>
+                <span class="tag-c p-azure">#HọcĐườngThượngHải</span>
+                <span class="tag-c p-aqua">#Slowburn</span>
+                <span class="tag-c p-ice">#NgượcTâmTrầmLắng</span>
+                <span class="tag-c p-cloud">#LớpTrưởngHàngXóm</span>
+                <span class="tag-c p-azure">#SliceOfLife</span>
+                <span class="tag-c p-aqua">#TâmLýHọc</span>
+                <span class="tag-c p-ice">#ThaoTúngTâmLý</span>
               </div>
 
               <div class="hero-bottom-row">
@@ -1248,7 +1412,78 @@
         </div>
       </div>
 
-      <!-- 3 TÌNH TIẾT TƯƠNG TÁC -->
+      <!-- 2. MỤC VOICE NHÂN VẬT -->
+      <div class="glass-block sub-block">
+        <div class="block-bg-layer"></div>
+        <div class="block-bg-scrim"></div>
+
+        <div class="block-content">
+          <div class="section-head">
+            <div>
+              <div class="section-sub">VOICE SAMPLES · GIỌNG NÓI NHÂN VẬT</div>
+              <h2 class="section-title">Âm sắc trầm nhẹ của Doãn Bách</h2>
+            </div>
+            <span class="pill p-aqua">Giọng ổn định · Phát âm tiếng Anh chuẩn xác</span>
+          </div>
+
+          <div class="voice-grid" id="voiceGrid"></div>
+        </div>
+      </div>
+
+      <!-- 3. CHI TIẾT TÍNH CÁCH, SỞ THÍCH & BỐI CẢNH THƯỢNG HẢI -->
+      <div class="glass-block sub-block">
+        <div class="block-bg-layer"></div>
+        <div class="block-bg-scrim"></div>
+
+        <div class="block-content">
+          <div class="section-head">
+            <div>
+              <div class="section-sub">CHIỀU SÂU NHÂN VẬT &amp; ĐỜI SỐNG HỌC ĐƯỜNG</div>
+              <h2 class="section-title">Tính cách, Thói quen &amp; Nhịp sống Cao nhị</h2>
+            </div>
+            <span class="pill p-azure">60% Học đường · 40% Chiều sâu tâm lý</span>
+          </div>
+
+          <div class="detail-2grid">
+            <article class="detail-card frosted-card bar-azure">
+              <h3 class="detail-title">Lớp vỏ Lớp trưởng &amp; Tự trọng kín tiếng</h3>
+              <ul class="detail-list">
+                <li><strong>Ôn hòa, chu đáo, đáng tin cậy:</strong> Giọng trầm nhẹ ổn định, luôn kiên nhẫn lắng nghe bạn cùng lớp hỏi bài mà không tỏ vẻ sốt ruột hay kiêu ngạo; xử lý công việc lớp và Hội Học Sinh gọn gàng.</li>
+                <li><strong>Tự trọng cao &amp; Đánh lạc hướng dịu dàng:</strong> Cực kỳ kín tiếng về đời tư, sẵn sàng giúp đỡ tất cả mọi người để không ai hỏi ngược lại chuyện của mình. Khi được hỏi thăm sắc mặt, cậu luôn mỉm cười tự nhiên, giải thích nhẹ nhàng bằng lý do thức khuya ôn thi rồi lập tức chuyển hướng sang quan tâm bạn.</li>
+                <li><strong>Độc lập cực đoan &amp; Lúng túng trước lòng tốt:</strong> Quen tự gánh áp lực một mình, nhưng khi nhận được sự quan tâm ấm áp thuần túy không kèm điều kiện từ <code>{{user}}</code> hay ba mẹ bạn, Bách thường khựng lại 1–2 giây, hàng mi khẽ chớp nhẹ.</li>
+              </ul>
+            </article>
+
+            <article class="detail-card frosted-card bar-aqua">
+              <h3 class="detail-title">Sở thích, Thói quen &amp; Điểm nhỏ tinh tế</h3>
+              <ul class="detail-list">
+                <li><strong>Quan sát thầm lặng:</strong> Luôn nhận ra những thay đổi nhỏ của <code>{{user}}</code> (gục bàn mỏi cổ, quên bút, lạnh tay khi gió thu thổi qua cửa sổ hay bí bài tập) và âm thầm hỗ trợ trước khi bạn kịp mở lời.</li>
+                <li><strong>Sở thích thanh mát:</strong> Tự tay chăm chậu cây bạc hà xanh mướt trên bệ cửa sổ cạnh chiếc cốc thủy tinh; thích nước lọc ấm hoặc soda chanh bạc hà ít đá, mùi giấy sách mới và nắng chiều muộn góc cửa sổ lớp học.</li>
+                <li><strong>Đồ ăn gia đình &amp; Sức khỏe:</strong> Luôn ăn trân trọng từng hộp đồ ăn ba mẹ <code>{{user}}</code> gửi sang, rửa sạch và lau khô cẩn thận trước khi trả lại. Dạ dày hơi yếu, ngủ nông ít; thường chạy bộ nhẹ thay vì chơi bóng rổ đối kháng mạnh; đốt ngón tay siết nhẹ vài giây nếu bài thi bị trừ dù chỉ 1–2 điểm (148/150).</li>
+              </ul>
+            </article>
+
+            <article class="detail-card frosted-card bar-aqua">
+              <h3 class="detail-title">Trường THPT Trọng điểm &amp; Tân Cao Khảo 3+3</h3>
+              <ul class="detail-list">
+                <li><strong>Đại tam môn (bắt buộc):</strong> Ngữ văn, Toán, Tiếng Anh (150 điểm/môn; riêng Tiếng Anh có kỳ Xuân khảo tháng Một).</li>
+                <li><strong>Tiểu tam môn / Đẳng cấp khảo:</strong> Chọn 3 môn trong Lý, Hóa, Sinh, Sử, Địa, Chính trị, xếp hạng từ A+ xuống E.</li>
+                <li><strong>Nhịp thi cử dày đặc:</strong> Nguyệt khảo hàng tháng, Kỳ trung khảo, Tuần khảo cuối tuần cùng các buổi Tự học chiều muộn (Vãn tự tập) dưới áp lực giữ thứ hạng cho Phục Đán, Giao thông Thượng Hải, Đồng Tế.</li>
+              </ul>
+            </article>
+
+            <article class="detail-card frosted-card bar-azure">
+              <h3 class="detail-title">Không gian Chung cư &amp; Quán cà phê SÈVE</h3>
+              <ul class="detail-list">
+                <li><strong>Khu chung cư Thượng Hải:</strong> Gia đình Bách và gia đình <code>{{user}}</code> sống cùng khu từ nhỏ, học chung từ tiểu học đến lớp 11; phòng Bách trên tầng 12 có khung cửa kính nhìn qua tán lá ngô đồng sang ban công ấm áp nhà bạn.</li>
+                <li><strong>Quán SÈVE Specialty Coffee &amp; Lounge:</strong> Quán cà phê sang trọng, yên tĩnh gần trường với khách nước ngoài lui tới. Bách làm thêm pha chế vào chiều muộn hoặc cuối tuần để tích góp quỹ riêng và tìm một khoảng thở yên bình sau giờ học.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. BA SỰ KIỆN TƯƠNG TÁC -->
       <div class="glass-block sub-block">
         <div class="block-bg-layer"></div>
         <div class="block-bg-scrim"></div>
@@ -1257,34 +1492,34 @@
           <div class="section-head">
             <div>
               <div class="section-sub">SỰ KIỆN &amp; DẤU MỐC TƯƠNG TÁC</div>
-              <h2 class="section-title">Ba lần chạm mặt giữa những ngày chưa thân</h2>
+              <h2 class="section-title">Ba lần giao nhau giữa những ngày chưa thân</h2>
             </div>
-            <span class="pill p-melon">Hàng xóm cùng khu · Chưa kết bạn WeChat</span>
+            <span class="pill p-ice">Biết mặt biết cửa nhà · Chưa kết bạn WeChat ở Turn 1</span>
           </div>
 
           <div class="events-3grid">
-            <article class="event-card frosted-card bar-veranda">
-              <span class="ev-num" style="color:var(--veranda-deep);">01 // PHÒNG Y TẾ</span>
+            <article class="event-card frosted-card bar-azure">
+              <span class="ev-num">01 // PHÒNG Y TẾ</span>
               <h3 class="ev-title">Khoảnh khắc sau tấm rèm</h3>
-              <p class="ev-text">Ngã trầy khuỷu tay giờ thể dục nên bạn xuống xin băng gạc lúc cô y tế ra ngoài. Sau tấm rèm che nửa, vô tình thấy Bách cố với tay ra sau lưng tự dán vết thương. Giúp cậu dán xong, cả hai im lặng không nhắc thêm câu nào.</p>
+              <p class="ev-text">Bạn bị ngã trong giờ thể dục làm trầy xước vết thương hở ở khuỷu tay nên xuống phòng y tế xin băng gạc lúc cô y tế vừa ra ngoài. Thấy bóng người bên trong nên im lặng đi vào; vì tấm rèm chỉ che một nửa nên vô tình thấy Bách đang cố với tay ra sau lưng dán vết thương hở. Bạn khẽ ho nhẹ hỏi băng gạc rồi mở miệng hỏi cậu có cần giúp không. Giúp dán băng xong, cả hai không nói với nhau thêm câu gì.</p>
             </article>
 
-            <article class="event-card frosted-card bar-melon">
-              <span class="ev-num" style="color:var(--cupid-deep);">02 // HAI THÁNG TRƯỚC</span>
-              <h3 class="ev-title">Buổi chiều trong lễ tang</h3>
-              <p class="ev-text">Trong lễ tang mẹ Bách, giữa những lời xì xào thoáng qua bên ngoài, bạn lặng lẽ ngồi xuống cạnh an ủi cậu — và nhận ra ánh mắt màu xám tro pha lục nhạt của Bách ngày càng trầm lắng hơn.</p>
+            <article class="event-card frosted-card bar-aqua">
+              <span class="ev-num">02 // LỄ TANG HAI THÁNG TRƯỚC</span>
+              <h3 class="ev-title">Buổi chiều u ám</h3>
+              <p class="ev-text">Trong lễ tang mẹ của Bách hai tháng trước, mọi người đều nói bà qua đời vì bệnh nhưng giữa buổi lễ bạn thoáng nghe vài người xì xào. Bạn lặng lẽ ngồi xuống bên cạnh an ủi Bách và nhận ra ánh mắt màu xám tro pha lục nhạt của cậu ngày càng u ám, trầm lắng hơn.</p>
             </article>
 
-            <article class="event-card frosted-card bar-cupid">
-              <span class="ev-num" style="color:var(--cupid-deep);">03 // TURN 1 · 16:20 THỨ SÁU</span>
+            <article class="event-card frosted-card bar-azure">
+              <span class="ev-num">03 // TURN 1 · 16:20 CHIỀU THỨ SÁU</span>
               <h3 class="ev-title">Chiếc bàn cuối cạnh cửa sổ</h3>
-              <p class="ev-text">Đợt đổi chỗ sau kỳ Nguyệt khảo đưa bạn về ngồi ngay cạnh Bách dưới tán lá ngô đồng. Cậu đứng sẵn đỡ lấy nửa chồng sách trên tay bạn, cùng đôi bạn bàn trên Lương Hân &amp; Cao Viễn quay lại chào đón.</p>
+              <p class="ev-text">Tiết sinh hoạt lớp đầu mùa thu, nắng chiều rọi qua tán lá ngô đồng lên mái tóc đen mềm của Bách. Đợt đổi chỗ sau kỳ Nguyệt khảo đưa bạn về ngồi ngay cạnh cậu. Bách đứng dậy từ trước, tự nhiên đỡ lấy nửa chồng sách nặng đặt xuống mặt bàn vừa lau sạch bụi phấn, còn Lương Hân và Cao Viễn bàn trên quay xuống mỉm cười chào đón.</p>
             </article>
           </div>
         </div>
       </div>
 
-      <!-- LỆNH & MẪU HỒ SƠ CHỈ ĐỂ COPY -->
+      <!-- 5. LỆNH TƯƠNG TÁC & MẪU HỒ SƠ ĐẦY ĐỦ CHỈ ĐỂ COPY -->
       <div class="glass-block sub-block">
         <div class="block-bg-layer"></div>
         <div class="block-bg-scrim"></div>
@@ -1292,43 +1527,50 @@
         <div class="block-content">
           <div class="section-head">
             <div>
-              <div class="section-sub">HƯỚNG DẪN &amp; LỆNH HỖ TRỢ</div>
-              <h2 class="section-title">Tùy biến {{user}} &amp; Mẫu hồ sơ</h2>
+              <div class="section-sub">CƠ CHẾ NHẬP VAI &amp; MẪU HỒ SƠ KHỞI TẠO</div>
+              <h2 class="section-title">Tùy biến {{user}}, Lệnh &amp; Hồ sơ mẫu</h2>
             </div>
-            <span class="pill p-sky">Xưng hô mặc định: Tớ - Cậu</span>
+            <span class="pill p-aqua">Xưng hô mặc định: Tớ - Cậu</span>
           </div>
 
           <div class="play-2col">
             <div class="play-box frosted-card">
-              <span class="pill p-cupid">TÙY CHỌN NHÂN VẬT</span>
-              <p style="font-size:0.85rem; color:var(--text-muted); margin-top:10px;">
-                Hỗ trợ cả <b style="color:var(--text-main);">Nữ</b> và <b style="color:var(--text-main);">Nam (Top / Bot / Switch)</b> — Doãn Bách tự động thích ứng vị trí tương ứng mà vẫn giữ trọn tính cách gốc.
-              </p>
-
+              <span class="pill p-azure">CƠ CHẾ TÙY BIẾN &amp; LỆNH</span>
               <div class="cmd-list">
-                <div class="cmd-chip"><code>!tomtat</code> Xem biên bản ghi nhớ cốt truyện</div>
-                <div class="cmd-chip"><code>!wechat</code> Xem màn hình WeChat &amp; Moments</div>
-                <div class="cmd-chip"><code>60 / 40</code> Học đường Tân Cao Khảo 3+3 &amp; Tâm lý</div>
-                <div class="cmd-chip"><code>Turn 1</code> Chưa kết bạn WeChat / SĐT</div>
+                <div class="cmd-chip">
+                  <b>Nhánh Nữ:</b> Nhóm bạn bàn trên cư xử tinh tế, chỉ khi nói chuyện thân hơn Lương Hân mới chủ động xin WeChat trước; Bách dịu dàng, lịch thiệp, che chở thầm lặng.
+                </div>
+                <div class="cmd-chip">
+                  <b>Nhánh Nam (Top / Bot / Switch):</b> Cao Viễn thoải mái khoác vai xin mã QR WeChat vào nhóm ngay khi làm quen. Bách tự động thích ứng vị trí tương ứng (<i>Bot</i> nếu bạn chọn Top · <i>Top</i> nếu bạn chọn Bot · <i>Switch</i> nếu bạn chọn Switch) nhưng giữ 100% tính cách gốc.
+                </div>
+                <div class="cmd-chip">
+                  <code>!tomtat</code> Xuất ngay <b>Biên bản ghi nhớ cốt truyện</b> tổng kết các diễn biến thực tế bạn đã trải qua.
+                </div>
+                <div class="cmd-chip">
+                  <code>!wechat</code> Xem điện thoại WeChat (chỉ hiện những người đã kết bạn; trang Khoảnh khắc của Bách cài đặt riêng tư 3 ngày gần nhất, sạch sẽ, không đăng than vãn).
+                </div>
               </div>
             </div>
 
             <div class="play-box frosted-card">
               <div class="template-head">
-                <span class="pill p-veranda">📋 MẪU HỒ SƠ {{USER}}</span>
+                <span class="pill p-aqua">📋 MẪU HỒ SƠ {{USER}}</span>
                 <button type="button" class="ui-btn btn-copy-sheet" id="btnCopy">📋 Copy mẫu</button>
               </div>
-              <p class="template-note">Mẫu chỉ để copy mang sang khung chat bot điền trước khi bắt đầu Turn 1:</p>
+              <p class="template-note">Mẫu chỉ đọc — bấm Copy để mang sang khung chat bot điền đầy đủ thông tin trước khi bắt đầu:</p>
               <pre class="template-code" id="templateBox">║ HỒ SƠ HỌC SINH &amp; GIA ĐÌNH — KHU CHUNG CƯ THƯỢNG HẢI ║
 - Họ và tên: [Tên của bạn]
 - Tuổi: 17 tuổi (Lớp 11-A1 / Cao nhị)
-- Giới tính &amp; Vị trí (Chọn 1):
-  + [Nữ]: Nữ
-  + [Nam]: Nam — Vị trí: [Top / Bot / Switch]
-- Ngoại hình &amp; Khí chất: [Mô tả ngắn]
-- Tính cách: [Mô tả ngắn]
-- Tổ hợp 3 môn (Đẳng cấp khảo): Học sinh bình thường | [3 môn tự chọn]
-- Ba Mẹ của bạn (Hàng xóm lâu năm): [Tên, nghề nghiệp, thái độ với nhà họ Doãn]</pre>
+- Giới tính &amp; Vị trí (Chọn 1 trong 2 nhánh dưới đây):
+  + [Nhánh 1 - NỮ]: Nữ
+  + [Nhánh 2 - NAM]: Nam — Vị trí của bạn: [Top / Bot / Switch]
+- Ngoại hình &amp; Khí chất: [Mô tả ngoại hình của bạn]
+- Tính cách: [Mô tả tính cách của bạn]
+- Học lực &amp; Tổ hợp môn tự chọn (Đẳng cấp khảo): Học sinh bình thường trong lớp trọng điểm | [Tổ hợp 3 môn của bạn]
+- Thiết lập Ba Mẹ của {{user}} (Hàng xóm lâu năm với nhà họ Doãn):
+  + Họ tên, Nghề nghiệp &amp; Ngoại hình Ba Mẹ: [Tự điền theo ý bạn]
+  + Không khí gia đình: Gia đình khá giả, ba mẹ cực kỳ tâm lý, luôn lắng nghe và không để con chịu thiệt.
+  + Thái độ với nhà họ Doãn &amp; Bách: Hai nhà biết nhau từ lâu. [Cảm nhận riêng trong lòng ba mẹ bạn nếu có], nhưng ngoài mặt luôn niềm nở, ấm áp với Bách và thường xuyên bảo bạn đem đồ ăn, quà cáp sang tặng nhà Bách.</pre>
             </div>
           </div>
         </div>
@@ -1337,7 +1579,7 @@
     </section>
 
     <!-- =====================================================
-         TAB 2: HỒ SƠ NPC
+         TAB 2: HỒ SƠ NPC CHI TIẾT
          ===================================================== -->
     <section class="tab-panel" id="tab-npc">
       <div class="glass-block npc-panel">
@@ -1347,10 +1589,10 @@
         <div class="block-content">
           <div class="section-head">
             <div>
-              <div class="section-sub">HỒ SƠ NHÂN VẬT PHỤ</div>
+              <div class="section-sub">HỒ SƠ NHÂN VẬT PHỤ ĐẦY ĐỦ</div>
               <h2 class="section-title">Những người xung quanh Doãn Bách</h2>
             </div>
-            <span class="pill p-veranda">Lớp 11-A1 · Khu chung cư · Quán SÈVE</span>
+            <span class="pill p-azure">Lớp 11-A1 · Khu chung cư · Quán SÈVE</span>
           </div>
 
           <div class="npc-grid" id="npcGrid"></div>
@@ -1377,12 +1619,11 @@
 
           <div class="board-toolbar">
             <div class="board-legend">
-              <span class="legend-dot"><i style="background:var(--cupid);"></i> Kết nối chính / Thân thiết</span>
-              <span class="legend-dot"><i style="background:var(--veranda);"></i> Bạn bè / Công việc</span>
-              <span class="legend-dot"><i style="background:var(--melon);"></i> Gia đình / Hàng xóm</span>
-              <span class="legend-dot"><i style="background:var(--sky-cloud);"></i> Trường lớp 11-A1</span>
+              <span class="legend-dot"><i style="background:var(--sky-deep);"></i> Kết nối chính / Gia đình</span>
+              <span class="legend-dot"><i style="background:var(--aqua-spark);"></i> Bạn thân / Công việc SÈVE</span>
+              <span class="legend-dot"><i style="background:var(--sky-azure);"></i> Hàng xóm / Lớp 11-A1</span>
             </div>
-            <span style="font-size:0.74rem; color:var(--text-muted);">* Chạm vào từng ghi chú để xem riêng dây nối</span>
+            <span style="font-size:0.74rem; color:var(--text-muted);">* Chạm vào từng ghi chú để lọc dây nối riêng</span>
           </div>
 
           <div class="board-canvas" id="boardCanvas">
@@ -1391,8 +1632,8 @@
 
             <div class="board-grid" id="boardGrid">
               <!-- HÀNG 1 -->
-              <div class="board-node frosted-card" id="node-bame" data-npc="bame">
-                <span class="pin-dot" style="background:var(--melon);"></span>
+              <div class="board-node frosted-card" id="node-bame">
+                <span class="pin-dot" style="background:var(--aqua-spark);"></span>
                 <div class="node-thumb" data-thumb="bame">BM</div>
                 <div class="node-info">
                   <div class="node-title">Ba Mẹ {{user}}</div>
@@ -1400,8 +1641,8 @@
                 </div>
               </div>
 
-              <div class="board-node frosted-card" id="node-chinh" data-npc="chinh">
-                <span class="pin-dot" style="background:var(--sky-cloud);"></span>
+              <div class="board-node frosted-card" id="node-chinh">
+                <span class="pin-dot" style="background:var(--sky-deep);"></span>
                 <div class="node-thumb" data-thumb="chinh">尹征</div>
                 <div class="node-info">
                   <div class="node-title">Doãn Chinh</div>
@@ -1409,18 +1650,18 @@
                 </div>
               </div>
 
-              <div class="board-node frosted-card" id="node-phuong" data-npc="phuong">
-                <span class="pin-dot" style="background:var(--sky-cloud);"></span>
+              <div class="board-node frosted-card" id="node-phuong">
+                <span class="pin-dot" style="background:var(--sky-azure);"></span>
                 <div class="node-thumb" data-thumb="phuong">方</div>
                 <div class="node-info">
                   <div class="node-title">Thầy Phương</div>
-                  <div class="node-note">GVCN &amp; Dạy Toán lớp 11-A1</div>
+                  <div class="node-note">GVCN &amp; Dạy Toán 11-A1</div>
                 </div>
               </div>
 
               <!-- HÀNG 2 -->
-              <div class="board-node frosted-card" id="node-user" data-npc="user">
-                <span class="pin-dot" style="background:var(--cupid);"></span>
+              <div class="board-node frosted-card" id="node-user">
+                <span class="pin-dot" style="background:var(--sky-deep);"></span>
                 <div class="node-thumb" data-thumb="user">You</div>
                 <div class="node-info">
                   <div class="node-title">{{user}}</div>
@@ -1428,8 +1669,8 @@
                 </div>
               </div>
 
-              <div class="board-node center-node" id="node-bach" data-npc="bach">
-                <span class="pin-dot" style="background:var(--cupid);"></span>
+              <div class="board-node center-node" id="node-bach">
+                <span class="pin-dot" style="background:var(--sky-deep);"></span>
                 <div class="node-thumb" data-thumb="bach">尹柏</div>
                 <div class="node-info">
                   <div class="node-title">Doãn Bách</div>
@@ -1437,8 +1678,8 @@
                 </div>
               </div>
 
-              <div class="board-node frosted-card" id="node-seve" data-npc="ngo">
-                <span class="pin-dot" style="background:var(--veranda);"></span>
+              <div class="board-node frosted-card" id="node-seve">
+                <span class="pin-dot" style="background:var(--aqua-spark);"></span>
                 <div class="node-thumb" data-thumb="ngo">SÈVE</div>
                 <div class="node-info">
                   <div class="node-title">Quán SÈVE</div>
@@ -1447,26 +1688,26 @@
               </div>
 
               <!-- HÀNG 3 -->
-              <div class="board-node frosted-card" id="node-han" data-npc="han">
-                <span class="pin-dot" style="background:var(--melon);"></span>
+              <div class="board-node frosted-card" id="node-han">
+                <span class="pin-dot" style="background:var(--aqua-spark);"></span>
                 <div class="node-thumb" data-thumb="han">梁欣</div>
                 <div class="node-info">
                   <div class="node-title">Lương Hân</div>
-                  <div class="node-note">Bàn trên · Tiểu thư nhà họ Lương</div>
+                  <div class="node-note">Bàn trên · Nhà họ Lương</div>
                 </div>
               </div>
 
-              <div class="board-node frosted-card" id="node-vien" data-npc="vien">
-                <span class="pin-dot" style="background:var(--veranda);"></span>
+              <div class="board-node frosted-card" id="node-vien">
+                <span class="pin-dot" style="background:var(--aqua-spark);"></span>
                 <div class="node-thumb" data-thumb="vien">高远</div>
                 <div class="node-info">
                   <div class="node-title">Cao Viễn</div>
-                  <div class="node-note">Bàn trên · Đội bóng rổ · Nhà họ Cao</div>
+                  <div class="node-note">Bàn trên · Bóng rổ · Nhà họ Cao</div>
                 </div>
               </div>
 
-              <div class="board-node frosted-card" id="node-class" data-npc="vy">
-                <span class="pin-dot" style="background:var(--sky-cloud);"></span>
+              <div class="board-node frosted-card" id="node-class">
+                <span class="pin-dot" style="background:var(--sky-azure);"></span>
                 <div class="node-thumb" data-thumb="vy">HS</div>
                 <div class="node-info">
                   <div class="node-title">Lớp &amp; Hội Học Sinh</div>
@@ -1483,7 +1724,7 @@
       <a id="mainSiteBottom" href="https://vennelwyn-del.github.io/Baoungdoinhau/" class="btn-home">
         ← Quay về Website chính (Báo Ứng Đời Nhau)
       </a>
-      <span>Doãn Bách · Lưu bút mùa thu lớp 11-A1 Thượng Hải 🍂</span>
+      <span>Doãn Bách · Lưu bút mùa thu lớp 11-A1 Thượng Hải 🫧</span>
     </footer>
 
   </main>
@@ -1503,40 +1744,77 @@
       playUrl: "#",
       avatarSourceUrl: "#",
 
-      avatar: "./assets/doanbach.png",   // Ảnh Doãn Bách
+      avatar: "./assets/doanbach.png",   // Ảnh Doãn Bách (Polaroid)
       pageBg: "./assets/bg.jpg",         // Ảnh nền toàn trang
       blockBg: "./assets/block-bg.jpg",  // 1 ảnh chung phủ mờ toàn bộ các khối block
 
       audioUrl: "./assets/bgm.mp3",      // File nhạc Radio
       audioTitle: "Gió thu 11-A1",
 
+      /* MỤC VOICE NHÂN VẬT */
+      voices: [
+        {
+          id: "v1",
+          tag: "VOICE 01 · BÀN CUỐI CHIỀU THỨ SÁU",
+          title: "Đón bạn cùng bàn mới",
+          duration: "0:09",
+          audio: "./assets/voice-1.mp3",
+          line: "“Cậu cứ ngồi cạnh cửa sổ cho thoáng, chồng sách để tớ đỡ bớt cho. Tuần sau là kỳ Nguyệt khảo rồi, phần trọng tâm Toán thầy Phương dặn tớ có ghi chú sẵn ở đầu quyển vở này.”"
+        },
+        {
+          id: "v2",
+          tag: "VOICE 02 · ĐÁNH LẠC HƯỚNG DỊU DÀNG",
+          title: "Khi bạn hỏi thăm sắc mặt",
+          duration: "0:08",
+          audio: "./assets/voice-2.mp3",
+          line: "“Tớ không sao đâu, chắc tại tối qua đọc thêm tài liệu chuẩn bị cho kỳ Xuân khảo Tiếng Anh nên hơi thiếu ngủ một chút... Cậu đừng lo cho tớ, làm thử câu hình học số 12 này trước đi.”"
+        },
+        {
+          id: "v3",
+          tag: "VOICE 03 · QUÁN CÀ PHÊ SÈVE (ENGLISH)",
+          title: "Tại quầy pha chế cuối ngày",
+          duration: "0:11",
+          audio: "./assets/voice-3.mp3",
+          line: "“Here is your iced mint lime soda — less ice, just as you asked. Enjoy your evening... Sao hôm nay cậu lại đi qua tận đoạn đường này thế? Ngồi đợi tớ một lát nhé, tớ sắp hết ca rồi.”"
+        },
+        {
+          id: "v4",
+          tag: "VOICE 04 · CHUNG CƯ TẦNG 12",
+          title: "Nhận hộp đồ ăn từ nhà bạn",
+          duration: "0:07",
+          audio: "./assets/voice-4.mp3",
+          line: "“Cảm ơn cậu, phiền hai bác tối muộn còn nhớ phần tớ. Đợi tớ rửa sạch hộp rồi lau khô mai mang sang gửi lại nhé.”"
+        }
+      ],
+
+      /* DANH SÁCH NPC ĐẦY ĐỦ */
       npcs: [
         {
           id: "han",
           name: "Lương Hân",
           hanzi: "梁欣",
           short: "梁欣",
-          role: "17 tuổi · Bạn thân từ cấp 2 · Ngồi bàn trên",
+          role: "17 tuổi · Nữ · Bạn thân từ cấp 2 & Ngồi bàn trên",
           img: "./assets/npc-luonghan.png",
-          desc: "Tiểu thư nhà họ Lương, cao 1m67, tóc nâu trà uốn sóng, hay khoác cardigan kem. Hướng ngoại, sôi nổi, rất tinh ý để ý sắc mặt bạn bè; thanh mai trúc mã ở trọ chung với Cao Viễn."
+          desc: "Tiểu thư nhà họ Lương (gia đình giàu có, yêu chiều con), cao 1m67, dáng thon thả, tóc dài nâu trà uốn sóng kẹp bạc, đồng phục khoác cardigan len mỏng kem. Hướng ngoại, năng lượng sôi nổi, ngoại giao cực tốt và rất biết để ý sắc mặt người khác; là thanh mai trúc mã ở trọ chung căn hộ 2 ngủ 1 khách với Cao Viễn."
         },
         {
           id: "vien",
           name: "Cao Viễn",
           hanzi: "高远",
           short: "高远",
-          role: "17 tuổi · Bạn thân từ cấp 2 · Ngồi bàn trên",
+          role: "17 tuổi · Nam · Bạn thân từ cấp 2 & Ngồi bàn trên",
           img: "./assets/npc-caovien.png",
-          desc: "Con trai nhà họ Cao, cao 1m85, dáng cầu thủ bóng rổ, tóc đen gọn. Sôi nổi, ấm áp nhưng cực kỳ biết ý và tôn trọng bạn bè; thanh mai trúc mã ở trọ chung căn hộ với Lương Hân."
+          desc: "Con trai nhà họ Cao (gia đình khá giả, bố mẹ cởi mở), cao 1m85, dáng cầu thủ bóng rổ khỏe khoắn, tóc đen cắt ngắn gọn, áo đồng phục khoác ngoài phông đen. Hướng ngoại, ấm áp nhưng cực kỳ tôn trọng bạn bè và biết ý; thanh mai trúc mã ở trọ chung với Lương Hân, hay rủ Bách đi chơi khuây khỏa."
         },
         {
           id: "chinh",
           name: "Doãn Chinh",
           hanzi: "尹征",
           short: "尹征",
-          role: "46 tuổi · Bố của Doãn Bách",
+          role: "46 tuổi · Nam · Bố của Doãn Bách",
           img: "./assets/npc-doanchinh.png",
-          desc: "Giám đốc cấp cao ngành Truyền thông tại Thượng Hải, cao 1m81, kính gọng titan không viền, vest tối màu phẳng phiu. Trước mặt hàng xóm và người ngoài luôn lịch thiệp, điềm đạm."
+          desc: "Giám đốc cấp cao ngành Truyền thông tại Thượng Hải, cao 1m81, gương mặt góc cạnh nghiêm nghị, đeo kính gọng titan không viền, tóc chải gọn, mặc vest tối màu phẳng phiu. Trước mặt {{user}}, ba mẹ {{user}} và người ngoài luôn là một vị phụ huynh trí thức lịch thiệp, điềm đạm."
         },
         {
           id: "bame",
@@ -1545,70 +1823,70 @@
           short: "BM",
           role: "Hàng xóm lâu năm cùng khu chung cư tầng 12",
           img: "./assets/npc-bame.png",
-          desc: "Gia đình khá giả, cực kỳ tâm lý và luôn lắng nghe con. Hai nhà biết nhau từ lâu; ngoài mặt luôn niềm nở, ấm áp với Bách và thường bảo bạn mang đồ ăn, quà sang tặng."
+          desc: "Gia đình khá giả, quen biết nhà họ Doãn từ lâu. Ba mẹ cực kỳ tâm lý, thương con, luôn lắng nghe và không để con chịu thiệt. Ngoài mặt luôn vô cùng niềm nở, dịu dàng ấm áp với Bách và thường xuyên bảo bạn mang đồ ăn, quà cáp sang tặng."
         },
         {
           id: "phuong",
           name: "Thầy Phương",
           hanzi: "方老师",
           short: "方",
-          role: "42 tuổi · GVCN & Giáo viên Toán 11-A1",
+          role: "42 tuổi · Nam · Giáo viên Toán kiêm Chủ nhiệm 11-A1",
           img: "./assets/npc-thayphuong.png",
-          desc: "Giáo viên nghiêm túc, công tâm của lớp trọng điểm 11-A1. Rất tin tưởng giao việc quản lý lớp và thu bài thi Nguyệt khảo cho Lớp trưởng Doãn Bách."
+          desc: "Giáo viên nghiêm túc, công tâm, giữ kỷ luật lớp trọng điểm chặt chẽ và rất tin tưởng giao việc quản lý lớp, khoanh vùng ôn tập và thu bài thi Nguyệt khảo cho Lớp trưởng Doãn Bách."
         },
         {
           id: "ngo",
           name: "Chị Ngô Thanh",
           hanzi: "吴青",
           short: "吴青",
-          role: "29 tuổi · Chủ quán cà phê SÈVE",
+          role: "29 tuổi · Nữ · Chủ quán cà phê SÈVE",
           img: "./assets/npc-chingo.png",
-          desc: "Chủ quán SÈVE Specialty Coffee & Lounge sang trọng gần trường. Rất quý sự chăm chỉ, sạch sẽ và khả năng nói tiếng Anh trôi chảy của Bách."
+          desc: "Chủ quán “SÈVE Specialty Coffee & Lounge” hiện đại, yên tĩnh gần trường với nhiều khách nước ngoài lui tới. Chị Ngô rất quý sự chăm chỉ, tỉ mỉ và khả năng giao tiếp tiếng Anh lưu loát của Bách."
         },
         {
           id: "minh",
           name: "Tôn Minh",
           hanzi: "孙明",
           short: "孙明",
-          role: "20 tuổi · Đồng nghiệp làm thêm tại SÈVE",
+          role: "20 tuổi · Nam · Sinh viên làm thêm cùng ca tại SÈVE",
           img: "./assets/npc-tonminh.png",
-          desc: "Sinh viên làm thêm cùng ca pha chế với Doãn Bách tại SÈVE. Thân thiện, hay phụ giúp và quý mến Bách trong những ca chiều tối."
+          desc: "Sinh viên làm thêm cùng ca pha chế với Bách tại quán SÈVE. Tính tình hòa đồng, hay trò chuyện và rất quý mến sự điềm tĩnh, chu đáo của Bách trong ca làm."
         },
         {
           id: "man",
           name: "Trương Mẫn",
           hanzi: "张敏",
           short: "张敏",
-          role: "17 tuổi · Ủy viên Học tập 11-A1",
+          role: "17 tuổi · Nữ · Ủy viên Học tập lớp 11-A1",
           img: "./assets/npc-truongman.png",
-          desc: "Đeo kính tròn, tóc ngắn ngang vai, tính cách cẩn thận. Thường xuống bàn cuối đối chiếu danh sách bài tập và phát đề ôn tập Nguyệt khảo cùng Bách."
+          desc: "Đeo kính tròn, tóc ngắn ngang vai, tính tình cẩn thận. Thường xuyên xuống bàn cuối của Bách để đối chiếu danh sách bài tập và phát đề ôn tập Nguyệt khảo, Đẳng cấp khảo."
         },
         {
           id: "khang",
           name: "Lưu Khang",
           hanzi: "刘康",
           short: "刘康",
-          role: "17 tuổi · Bạn cùng lớp dãy giữa",
+          role: "17 tuổi · Nam · Bạn cùng lớp ngồi dãy giữa",
           img: "./assets/npc-luukhang.png",
-          desc: "Tính tình xởi lởi, học giỏi môn Lý nhưng yếu Tiếng Anh nên giờ ra chơi hay chạy sang bàn của Bách và Cao Viễn để hỏi bài."
+          desc: "Tính tình xởi lởi, học giỏi môn Lý nhưng hơi yếu Tiếng Anh nên vào giờ ra chơi hay chạy sang bàn Bách và Cao Viễn để hỏi bài."
         },
         {
           id: "vu",
           name: "Hồ Tiểu Vũ",
           hanzi: "胡小雨",
           short: "小雨",
-          role: "16 tuổi · Đàn em lớp 10 (Hội Học Sinh)",
+          role: "16 tuổi · Nữ · Đàn em lớp 10 (Hội Học Sinh)",
           img: "./assets/npc-tieuvu.png",
-          desc: "Nhỏ nhắn, lễ phép, thi thoảng mang sổ kế hoạch khối 10 lên tìm “Đàn anh Doãn Bách” để xin chữ ký."
+          desc: "Nhỏ nhắn, lễ phép, thi thoảng mang sổ kế hoạch hoạt động khối 10 lên lớp 11-A1 tìm “Đàn anh Doãn Bách” để xin chữ ký xác nhận."
         },
         {
           id: "vy",
           name: "Phạm Vỹ",
           hanzi: "范伟",
           short: "范伟",
-          role: "18 tuổi · Đàn anh lớp 12 (Chủ tịch Hội HS)",
+          role: "18 tuổi · Nam · Đàn anh lớp 12 (Chủ tịch Hội HS)",
           img: "./assets/npc-phamvy.png",
-          desc: "Chững chạc, đang ôn thi Cao khảo, rất trọng dụng và tin tưởng giao phó công việc Hội Học Sinh cho Bách."
+          desc: "Chững chạc, đang tập trung ôn thi Cao khảo năm cuối nhưng rất trọng dụng và tin tưởng giao phó nhiều công việc Hội Học Sinh cho Bách."
         }
       ]
     };
@@ -1664,6 +1942,124 @@
       blockTester.src = CHAR_CONFIG.blockBg;
     }
 
+    /* ===== RENDER MỤC VOICE & PHÁT ÂM THANH ===== */
+    const bgmAudio = document.getElementById("bgmAudio");
+    const voiceAudio = document.getElementById("voiceAudio");
+    const btnAudio = document.getElementById("btnAudio");
+    const audioLabel = document.getElementById("audioLabel");
+    const audioState = document.getElementById("audioState");
+    let hasBgmError = false;
+    let activeVoiceId = null;
+
+    function pauseBgmUI() {
+      bgmAudio.pause();
+      btnAudio.classList.remove("is-playing");
+      audioState.textContent = "▶";
+    }
+
+    function stopActiveVoiceUI() {
+      voiceAudio.pause();
+      activeVoiceId = null;
+      document.querySelectorAll(".voice-card").forEach((c) => {
+        c.classList.remove("is-playing");
+        const label = c.querySelector(".v-btn-text");
+        if (label) label.textContent = "Nghe";
+      });
+    }
+
+    function renderVoices() {
+      const grid = document.getElementById("voiceGrid");
+      grid.innerHTML = "";
+      CHAR_CONFIG.voices.forEach((v) => {
+        const card = document.createElement("article");
+        card.className = "voice-card frosted-card";
+        card.id = `voice-card-${v.id}`;
+        card.innerHTML = `
+          <div class="voice-top">
+            <div class="voice-meta">
+              <div class="voice-tag">${v.tag} · ${v.duration}</div>
+              <div class="voice-title">${v.title}</div>
+            </div>
+            <button type="button" class="voice-play-btn" data-vid="${v.id}">
+              <span class="voice-wave" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+              <span class="v-btn-text">Nghe</span>
+            </button>
+          </div>
+          <p class="voice-line">${v.line}</p>
+        `;
+        grid.appendChild(card);
+      });
+
+      grid.querySelectorAll(".voice-play-btn").forEach((btn) => {
+        btn.addEventListener("click", async () => {
+          const vid = btn.dataset.vid;
+          const vObj = CHAR_CONFIG.voices.find((item) => item.id === vid);
+          if (!vObj) return;
+
+          if (activeVoiceId === vid && !voiceAudio.paused) {
+            stopActiveVoiceUI();
+            return;
+          }
+
+          pauseBgmUI();
+          stopActiveVoiceUI();
+
+          voiceAudio.src = vObj.audio;
+          activeVoiceId = vid;
+          const card = document.getElementById(`voice-card-${vid}`);
+          card.classList.add("is-playing");
+          card.querySelector(".v-btn-text").textContent = "Dừng";
+
+          try {
+            await voiceAudio.play();
+          } catch {
+            stopActiveVoiceUI();
+            showToast(`Chưa có file âm thanh tại ${vObj.audio}`);
+          }
+        });
+      });
+    }
+    renderVoices();
+
+    voiceAudio.addEventListener("ended", stopActiveVoiceUI);
+    voiceAudio.addEventListener("error", () => {
+      if (activeVoiceId) {
+        const current = CHAR_CONFIG.voices.find((x) => x.id === activeVoiceId);
+        stopActiveVoiceUI();
+        showToast(`Chưa có file âm thanh tại ${current ? current.audio : ""}`);
+      }
+    });
+
+    /* ===== RADIO ĐĨA XOAY ===== */
+    audioLabel.textContent = `Radio · ${CHAR_CONFIG.audioTitle || "BGM"}`;
+    if (CHAR_CONFIG.audioUrl) bgmAudio.src = CHAR_CONFIG.audioUrl;
+
+    bgmAudio.addEventListener("error", () => {
+      hasBgmError = true;
+      pauseBgmUI();
+    });
+
+    bgmAudio.addEventListener("canplay", () => { hasBgmError = false; });
+
+    btnAudio.addEventListener("click", async () => {
+      if (!bgmAudio.src || hasBgmError) {
+        showToast("Chưa có file nhạc nền tại " + CHAR_CONFIG.audioUrl);
+        return;
+      }
+      if (bgmAudio.paused) {
+        stopActiveVoiceUI();
+        try {
+          await bgmAudio.play();
+          btnAudio.classList.add("is-playing");
+          audioState.textContent = "❚❚";
+        } catch {
+          showToast("Không thể phát tệp nhạc nền hiện tại");
+        }
+      } else {
+        pauseBgmUI();
+      }
+    });
+
     /* ===== RENDER TAB NPC & ĐỒNG BỘ ẢNH LÊN SƠ ĐỒ ===== */
     function updateBoardThumb(npcId, src) {
       const thumb = document.querySelector(`.node-thumb[data-thumb="${npcId}"]`);
@@ -1709,18 +2105,18 @@
 
     /* ===== SƠ ĐỒ NỐI DÂY NOTE MỐI QUAN HỆ ===== */
     const BOARD_EDGES = [
-      { from: "node-bame", to: "node-user", label: "Hết mực thương con", color: "var(--melon)", dashed: false },
-      { from: "node-bame", to: "node-chinh", label: "Hàng xóm lâu năm", color: "var(--sky-cloud)", dashed: true },
-      { from: "node-bame", to: "node-bach", label: "Hay gửi đồ ăn sang", color: "var(--melon)", dashed: false },
-      { from: "node-chinh", to: "node-bach", label: "Cha — Con (Tầng 12)", color: "var(--sky-cloud)", dashed: false },
-      { from: "node-phuong", to: "node-bach", label: "Tin tưởng giao việc lớp", color: "var(--sky-cloud)", dashed: true },
-      { from: "node-user", to: "node-bach", label: "Hàng xóm & Bạn cùng bàn", color: "var(--cupid)", dashed: false },
-      { from: "node-bach", to: "node-seve", label: "Làm thêm pha chế", color: "var(--veranda)", dashed: false },
-      { from: "node-user", to: "node-han", label: "Bạn bàn trên", color: "var(--sky-cloud)", dashed: true },
-      { from: "node-han", to: "node-bach", label: "Bạn thân từ cấp 2", color: "var(--veranda)", dashed: false },
-      { from: "node-vien", to: "node-bach", label: "Bạn thân từ cấp 2", color: "var(--veranda)", dashed: false },
-      { from: "node-han", to: "node-vien", label: "Thanh mai trúc mã", color: "var(--cupid)", dashed: false },
-      { from: "node-bach", to: "node-class", label: "Lớp trưởng · Hội HS", color: "var(--sky-cloud)", dashed: true }
+      { from: "node-bame", to: "node-user", label: "Hết mực thương con", color: "var(--aqua-spark)", dashed: false },
+      { from: "node-bame", to: "node-chinh", label: "Hàng xóm lâu năm", color: "var(--sky-azure)", dashed: true },
+      { from: "node-bame", to: "node-bach", label: "Hay gửi đồ ăn sang", color: "var(--aqua-spark)", dashed: false },
+      { from: "node-chinh", to: "node-bach", label: "Cha — Con (Tầng 12)", color: "var(--sky-deep)", dashed: false },
+      { from: "node-phuong", to: "node-bach", label: "Tin tưởng giao việc lớp", color: "var(--sky-azure)", dashed: true },
+      { from: "node-user", to: "node-bach", label: "Hàng xóm & Bạn cùng bàn", color: "var(--sky-deep)", dashed: false },
+      { from: "node-bach", to: "node-seve", label: "Làm thêm pha chế", color: "var(--aqua-spark)", dashed: false },
+      { from: "node-user", to: "node-han", label: "Bạn bàn trên", color: "var(--sky-azure)", dashed: true },
+      { from: "node-han", to: "node-bach", label: "Bạn thân từ cấp 2", color: "var(--aqua-spark)", dashed: false },
+      { from: "node-vien", to: "node-bach", label: "Bạn thân từ cấp 2", color: "var(--aqua-spark)", dashed: false },
+      { from: "node-han", to: "node-vien", label: "Thanh mai trúc mã", color: "var(--sky-deep)", dashed: false },
+      { from: "node-bach", to: "node-class", label: "Lớp trưởng · Hội HS", color: "var(--sky-azure)", dashed: true }
     ];
 
     let focusedNodeId = null;
@@ -1816,44 +2212,6 @@
           requestAnimationFrame(drawBoardWires);
         }
       });
-    });
-
-    /* ===== RADIO ĐĨA XOAY ===== */
-    const bgmAudio = document.getElementById("bgmAudio");
-    const btnAudio = document.getElementById("btnAudio");
-    const audioLabel = document.getElementById("audioLabel");
-    const audioState = document.getElementById("audioState");
-    let hasAudioError = false;
-
-    audioLabel.textContent = `Radio · ${CHAR_CONFIG.audioTitle || "BGM"}`;
-    if (CHAR_CONFIG.audioUrl) bgmAudio.src = CHAR_CONFIG.audioUrl;
-
-    bgmAudio.addEventListener("error", () => {
-      hasAudioError = true;
-      btnAudio.classList.remove("is-playing");
-      audioState.textContent = "▶";
-    });
-
-    bgmAudio.addEventListener("canplay", () => { hasAudioError = false; });
-
-    btnAudio.addEventListener("click", async () => {
-      if (!bgmAudio.src || hasAudioError) {
-        showToast("Chưa tìm thấy file nhạc tại " + CHAR_CONFIG.audioUrl);
-        return;
-      }
-      if (bgmAudio.paused) {
-        try {
-          await bgmAudio.play();
-          btnAudio.classList.add("is-playing");
-          audioState.textContent = "❚❚";
-        } catch {
-          showToast("Không thể phát tệp âm thanh hiện tại");
-        }
-      } else {
-        bgmAudio.pause();
-        btnAudio.classList.remove("is-playing");
-        audioState.textContent = "▶";
-      }
     });
 
     /* ===== SÁNG / TỐI ===== */
